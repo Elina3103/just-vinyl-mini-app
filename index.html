@@ -3,77 +3,91 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#111214" />
+  <meta name="theme-color" content="#101113" />
+  <meta name="description" content="JUST VINYL — каталог защитных и цветных автомобильных плёнок." />
   <title>JUST VINYL — каталог плёнок</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <meta property="og:image" content="https://bolt.new/static/og_default.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <div class="brand-mark" aria-label="Just Vinyl">
-        <span class="brand-star">✦</span>
-        <span class="brand-name">JUST <b>VINYL</b></span>
-      </div>
-      <button class="icon-button" id="favoritesButton" aria-label="Избранное">♡ <span id="favoritesCount">0</span></button>
+      <a class="brand-mark" href="#" aria-label="JUST VINYL — главная">
+        <span class="brand-symbol">JV<span>®</span></span>
+        <span class="brand-name">JUST <b>VINYL</b><small>ПЛЁНКИ ДЛЯ АВТОМОБИЛЕЙ</small></span>
+      </a>
+      <button class="icon-button" id="favoritesButton" aria-label="Избранное">
+        <span class="heart">♡</span><span id="favoritesCount">0</span>
+      </button>
     </header>
 
     <main>
       <section class="hero">
-        <p class="eyebrow">ПЛЁНКИ ДЛЯ АВТОМОБИЛЕЙ</p>
-        <h1>Найди свой<br><em>идеальный</em> оттенок</h1>
-        <p class="hero-copy">Каталог защитных и цветных плёнок Just Vinyl.</p>
-        <div class="hero-line"><span></span><small>COLLECTION / 2026</small></div>
+        <div class="hero-copy-wrap">
+          <p class="eyebrow"><span></span> АВТОМОБИЛЬНАЯ ЭСТЕТИКА И ЗАЩИТА</p>
+          <h1>Характер.<br><em>В каждом</em> оттенке.</h1>
+          <p class="hero-copy">Защитные и цветные полиуретановые плёнки для тех, кто ценит безупречный внешний вид и внимание к деталям.</p>
+          <a class="hero-cta" href="#collections">СМОТРЕТЬ КОЛЛЕКЦИИ <span>↘</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+          <div class="art-panel"></div><div class="art-shine"></div>
+          <div class="art-caption"><span>JUST VINYL</span><small>FINISH YOUR STYLE</small></div>
+          <div class="art-index">01 — 07</div>
+        </div>
+        <div class="hero-bottom"><span>DESIGNED TO PROTECT</span><span>COLLECTION / 2026</span></div>
       </section>
 
-      <section class="catalog-section">
+      <section class="catalog-section" id="collections">
         <div class="section-heading">
-          <div><p class="eyebrow">КОЛЛЕКЦИИ</p><h2>Каталог плёнок</h2></div>
+          <div><p class="eyebrow">01 / НАШ АССОРТИМЕНТ</p><h2>Коллекции <i>плёнок</i></h2></div>
           <span class="section-count">07 ЛИНЕЕК</span>
         </div>
+        <p class="section-intro">Выберите направление, чтобы познакомиться с материалами и доступными решениями.</p>
         <label class="search">
           <span>⌕</span>
-          <input id="searchInput" type="search" placeholder="Поиск по коллекции или названию" />
+          <input id="searchInput" type="search" placeholder="Найти коллекцию или плёнку" />
+          <kbd>⌕</kbd>
         </label>
         <div class="category-grid" id="categoryGrid"></div>
       </section>
 
       <section class="products-section" id="productsSection">
         <div class="section-heading">
-          <div><p class="eyebrow">ВЫБРАННАЯ КОЛЛЕКЦИЯ</p><h2 id="productsTitle">Все коллекции</h2></div>
-          <button class="text-button" id="showAllButton">Сбросить</button>
+          <div><p class="eyebrow">02 / КАТАЛОГ</p><h2 id="productsTitle">Все коллекции</h2></div>
+          <button class="text-button" id="showAllButton">СБРОСИТЬ ФИЛЬТРЫ ↗</button>
         </div>
         <div class="filter-row">
-          <button class="filter-chip active" data-filter="all">Все</button>
+          <button class="filter-chip active" data-filter="all">Все материалы</button>
           <button class="filter-chip" data-filter="gloss">Глянец</button>
           <button class="filter-chip" data-filter="matte">Матовая</button>
           <button class="filter-chip" data-filter="color">Цветная</button>
         </div>
         <div class="product-grid" id="productGrid">
-          <div class="empty-state">Выбери коллекцию выше — здесь появятся товары.</div>
+          <div class="empty-state">Выберите коллекцию выше — здесь появятся позиции каталога.</div>
         </div>
+        <p class="catalog-note">Каталог находится в процессе наполнения. Актуальные оттенки, характеристики и наличие уточняйте у менеджера.</p>
       </section>
     </main>
 
     <footer>
-      <div class="footer-brand">JUST <b>VINYL</b></div>
-      <p>Каталог плёнок · Информация уточняется у менеджера</p>
-      <small>© JUST VINYL</small>
+      <div class="footer-top"><div class="footer-brand">JUST <b>VINYL</b></div><span>FINISH YOUR STYLE</span></div>
+      <p>Каталог защитных и цветных автомобильных плёнок.</p>
+      <small>© JUST VINYL · 2026</small>
     </footer>
   </div>
 
   <dialog id="productDialog" class="product-dialog">
     <button class="dialog-close" id="dialogClose" aria-label="Закрыть">×</button>
-    <div class="dialog-visual" id="dialogVisual"><span>JUST VINYL</span></div>
+    <div class="dialog-visual" id="dialogVisual"><span>JV / MATERIAL STUDY</span></div>
     <p class="eyebrow" id="dialogCollection"></p>
     <h2 id="dialogName"></h2>
     <p id="dialogDescription" class="dialog-description"></p>
-    <button class="gold-button" id="requestButton">Уточнить наличие</button>
+    <button class="gold-button" id="requestButton">УТОЧНИТЬ НАЛИЧИЕ <span>↗</span></button>
   </dialog>
-
   <script type="module" src="app.js"></script>
 </body>
 </html>
