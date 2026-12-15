@@ -10,13 +10,104 @@ const collections = [
 
 // Демонстрационные позиции. Перед публикацией ассортимент и характеристики нужно сверить с каталогами поставщиков.
 const products = [
-  {id:"formula-gloss",collection:"formula",name:"Formula PPF Gloss",type:"gloss",description:"Глянцевая защитная полиуретановая плёнка. Точные характеристики и наличие уточняются по конкретной позиции."},
-  {id:"formula-matte",collection:"formula",name:"Formula PPF Matte",type:"matte",description:"Матовая защитная полиуретановая плёнка. Точные характеристики и наличие уточняются по конкретной позиции."},
-  {id:"crystal-gloss",collection:"crystal",name:"Crystal Gloss",type:"gloss",description:"Прозрачная глянцевая защитная плёнка. Характеристики уточняются по конкретной позиции."},
-  {id:"spectroll-satin",collection:"spectroll",name:"Spectroll Satin",type:"matte",description:"Сатиновая защитная плёнка. Характеристики уточняются по конкретной позиции."},
-  {id:"oversall-color",collection:"oversall",name:"Oversall Color PPF",type:"color",description:"Цветная полиуретановая плёнка. Доступные оттенки добавим после сверки каталога."},
-  {id:"carlas-color",collection:"carlas",name:"Carlas Color TPU",type:"color",description:"Цветная TPU-плёнка. Палитру добавим после проверки ассортимента."},
-  {id:"nar-color",collection:"nar-color",name:"Nar Color",type:"color",description:"Цветная коллекция. Точные варианты добавим после проверки ассортимента."}
+  {
+    id:"formula-gloss",
+    collection:"formula",
+    name:"Formula PPF Gloss",
+    type:"gloss",
+    article:"",
+    color:"Прозрачная",
+    finish:"Глянцевая",
+    thickness:"",
+    roll:"",
+    material:"Полиуретан",
+    image:"",
+    description:"Глянцевая защитная полиуретановая плёнка. Точные характеристики уточняются."
+  },
+  {
+    id:"formula-matte",
+    collection:"formula",
+    name:"Formula PPF Matte",
+    type:"matte",
+    article:"",
+    color:"Прозрачная",
+    finish:"Матовая",
+    thickness:"",
+    roll:"",
+    material:"Полиуретан",
+    image:"",
+    description:"Матовая защитная полиуретановая плёнка. Точные характеристики уточняются."
+  },
+  {
+    id:"crystal-gloss",
+    collection:"crystal",
+    name:"Crystal Gloss",
+    type:"gloss",
+    article:"",
+    color:"Прозрачная",
+    finish:"Глянцевая",
+    thickness:"",
+    roll:"",
+    material:"PPF",
+    image:"",
+    description:"Прозрачная глянцевая защитная плёнка."
+  },
+  {
+    id:"spectroll-satin",
+    collection:"spectroll",
+    name:"Spectroll Satin",
+    type:"matte",
+    article:"",
+    color:"",
+    finish:"Сатиновая",
+    thickness:"",
+    roll:"",
+    material:"PPF",
+    image:"",
+    description:"Сатиновая защитная плёнка."
+  },
+  {
+    id:"oversall-color",
+    collection:"oversall",
+    name:"Oversall Color PPF",
+    type:"color",
+    article:"",
+    color:"",
+    finish:"",
+    thickness:"",
+    roll:"",
+    material:"Цветной PPF",
+    image:"",
+    description:"Цветная полиуретановая плёнка. Палитра уточняется."
+  },
+  {
+    id:"carlas-color",
+    collection:"carlas",
+    name:"Carlas Color TPU",
+    type:"color",
+    article:"",
+    color:"",
+    finish:"",
+    thickness:"",
+    roll:"",
+    material:"TPU",
+    image:"",
+    description:"Цветная TPU-плёнка. Палитра уточняется."
+  },
+  {
+    id:"nar-color",
+    collection:"nar-color",
+    name:"Nar Color",
+    type:"color",
+    article:"",
+    color:"",
+    finish:"",
+    thickness:"",
+    roll:"",
+    material:"PPF",
+    image:"",
+    description:"Цветная коллекция. Ассортимент уточняется."
+  }
 ];
 
 const categoryGrid=document.querySelector("#categoryGrid");
