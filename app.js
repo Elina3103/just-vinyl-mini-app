@@ -249,7 +249,6 @@ function renderProducts(){
   bindProductCards();
 }
 
-
 function updateFavorites(){
   document.querySelector("#favoritesCount").textContent=favorites.size;
   document.querySelector("#favoritesButton").classList.toggle("is-active",favoritesOnly);
