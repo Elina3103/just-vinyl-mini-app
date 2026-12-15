@@ -673,3 +673,187 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
+/* JUST VINYL — MATERIAL LIGHT ENGINE */
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #ffffff24;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #242a32, #0b0e12);
+  box-shadow:
+    0 14px 35px #000b,
+    inset 0 1px #ffffff20;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.product-visual {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #14191f;
+}
+
+.product-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    125deg,
+    transparent 20%,
+    #ffffff0b 42%,
+    #ffffff27 50%,
+    #ffffff08 57%,
+    transparent 75%
+  );
+  opacity: .65;
+}
+
+.product-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    #ffffff20,
+    transparent 65%
+  );
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .65s ease, filter .65s ease;
+}
+
+/* GLOSS */
+
+.finish-gloss {
+  background:
+    linear-gradient(145deg, #59636e, #151a20 60%, #080a0d);
+}
+
+.finish-gloss::before {
+  opacity: .95;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    #ffffff05 38%,
+    #ffffff65 48%,
+    #ffffff10 53%,
+    transparent 68%
+  );
+}
+
+/* MATTE */
+
+.finish-matte {
+  background:
+    radial-gradient(ellipse at 40% 20%, #59616a, #242a31 55%, #101317);
+}
+
+.finish-matte::before {
+  opacity: .25;
+  background: radial-gradient(
+    ellipse at 50% 35%,
+    #ffffff25,
+    transparent 70%
+  );
+}
+
+/* COLOR */
+
+.finish-color {
+  background:
+    radial-gradient(ellipse at 50% 0%, #6c4e5830, transparent 65%),
+    linear-gradient(145deg, #34323a, #11151a);
+}
+
+.finish-color::before {
+  opacity: .8;
+}
+
+/* IMAGE DEPTH */
+
+.product-card:hover .product-image {
+  transform: scale(1.055);
+  filter: contrast(1.1) saturate(1.12);
+}
+
+.product-card:active {
+  transform: scale(.985);
+}
+
+/* METALLIC FRAME */
+
+.product-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid #ffffff12;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  border-color: #b78b4880;
+  box-shadow:
+    0 20px 45px #000c,
+    0 0 24px #b78b4820,
+    inset 0 1px #ffffff25;
+}
+
+/* PRODUCT TEXT */
+
+.product-info {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(180deg, #20262e, #11151a);
+  border-top: 1px solid #ffffff14;
+}
+
+.product-info small {
+  color: #c39a5a;
+  letter-spacing: .14em;
+}
+
+.product-info h3 {
+  color: #f1f2f3;
+}
+
+.product-info p {
+  color: #929ba5;
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .product-card {
+    border-radius: 10px;
+  }
+
+  .product-card:hover {
+    transform: none;
+  }
+
+  .product-visual::before {
+    opacity: .45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .product-image {
+    transition: none;
+  }
+}
+
