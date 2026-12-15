@@ -113,3 +113,13 @@ document.querySelector("#favoritesButton").addEventListener("click",()=>{
 });
 if(window.Telegram?.WebApp){window.Telegram.WebApp.ready();window.Telegram.WebApp.expand();}
 renderCategories();renderProducts();updateFavorites();
+// JUST VINYL SPLASH SCREEN
+window.addEventListener("load", () => {
+  const splash = document.getElementById("splashScreen");
+
+  if (splash) {
+    setTimeout(() => {
+      splash.remove();
+    }, 3200);
+  }
+});
