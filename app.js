@@ -101,7 +101,7 @@ const products = [
   color:"Desert Yellow",
   finish:"Глянцевая",
   material:"TPU",
-  image:"",
+  image:"https://static.tildacdn.com/stor3132-3938-4466-a630-373866363338/afbe659b55a4c0036def0a5cfa80677d.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
 },
 {
@@ -113,7 +113,7 @@ const products = [
   color:"Francesca Green",
   finish:"Глянцевая",
   material:"TPU",
-  image:"",
+  image:"https://static.tildacdn.com/stor6239-3538-4333-b638-376564363736/c9b2bde07a0f7c000f088330bfbfffae.png",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
 },
 {
@@ -125,7 +125,7 @@ const products = [
   color:"Nardo Gray",
   finish:"Глянцевая",
   material:"TPU",
-  image:"",
+  image:"https://static.tildacdn.com/stor6261-3833-4162-b432-336663373835/be55db789e3b55bf7c1c4afce94ad795.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
 },
 {
