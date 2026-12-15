@@ -433,7 +433,15 @@ function openProduct(p){
     `).join("");
 
   dialog.showModal();
-}
+
+requestAnimationFrame(() => {
+  dialog.scrollTop = 0;
+
+  const content = dialog.querySelector(".dialog-content");
+  if(content) content.scrollTop = 0;
+
+  window.scrollTo({ top: 0, behavior: "instant" });
+});
 function updateFavorites(){
   document.querySelector("#favoritesCount").textContent=favorites.size;
   document.querySelector("#favoritesButton").classList.toggle("is-active",favoritesOnly);
