@@ -248,6 +248,7 @@ function renderProducts(){
   productGrid.innerHTML=list.length?list.map(productCard).join(""):'<div class="empty-state">Пока нет позиций для отображения. Добавим проверенный ассортимент и фотографии на следующем этапе.</div>';
   bindProductCards();
 }
+const dialog=document.querySelector("#productDialog");
 function openProduct(p){
   if(!p)return;
 
