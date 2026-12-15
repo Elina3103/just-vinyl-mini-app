@@ -152,3 +152,39 @@ footer{border-top:1px solid var(--line);padding:28px 0 38px;color:var(--muted);f
   text-align:right;
   font-weight:500;
 }
+/* FIX: PRODUCT DIALOG POSITION */
+
+.product-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  width: min(450px, calc(100vw - 28px));
+  max-width: 450px;
+  max-height: 85dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+  background: #191b1e;
+  color: var(--text);
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.product-dialog .dialog-visual {
+  height: clamp(110px, 20dvh, 160px);
+}
+
+max-width: 520px {
+  .product-dialog {
+    max-height: 85dvh;
+  }
+
+  .product-dialog .dialog-visual {
+    height: 125px;
+  }
+}
