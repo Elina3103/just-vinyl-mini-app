@@ -47,15 +47,21 @@ function renderCategories(query=""){
 
 function productCard(p){
   const c=collections.find(x=>x.id===p.collection);
+
   return `<article class="product-card" data-id="${p.id}">
     <div class="product-visual finish-${p.type}">
-      <span class="visual-code">${c?.number || "00"} / ${p.type.toUpperCase()}</span>
-      <span class="visual-wordmark">JV</span>
-      <span class="visual-corner">MATERIAL<br>PREVIEW</span>
+      ${p.image
+        ? `<img class="product-image" src="${p.image}" alt="${p.name}" loading="lazy">`
+        : `<span class="visual-code">${c?.number || "00"} / ${p.type.toUpperCase()}</span>
+           <span class="visual-wordmark">JV</span>
+           <span class="visual-corner">MATERIAL
+PREVIEW</span>`
+      }
     </div>
     <div class="product-info">
-      <small>${c?.name || "COLLECTION"}</small><h3>${p.name}</h3>
-      <p>${p.type==="gloss"?"Глянец":p.type==="matte"?"Матовая":"Цветная"} <span>·</span> Подробнее ↗</p>
+      <small>${c?.name || "COLLECTION"}</small>
+      <h3>${p.name}</h3>
+      <p>${p.article ? "Артикул: "+p.article+" · " : ""}${p.type==="gloss"?"Глянец":p.type==="matte"?"Матовая":p.type==="color"?"Цветная":"Защитная"} <span>·</span> Подробнее ↗</p>
     </div>
   </article>`;
 }
