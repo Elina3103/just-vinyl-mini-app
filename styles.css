@@ -152,260 +152,57 @@ footer{border-top:1px solid var(--line);padding:28px 0 38px;color:var(--muted);f
   text-align:right;
   font-weight:500;
 }
-/* FIX: PRODUCT DIALOG POSITION */
 
-.product-dialog {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  right: auto;
-  bottom: auto;
-  transform: translate(-50%, -50%);
-  margin: 0;
-  width: min(450px, calc(100vw - 28px));
-  max-width: 450px;
-  max-height: 85dvh;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  -webkit-overflow-scrolling: touch;
-  box-sizing: border-box;
-  background: #191b1e;
-  color: var(--text);
-  padding: 18px;
-  border-radius: 12px;
-}
+/* JUST VINYL — LAYOUT REPAIR */
 
-.product-dialog .dialog-visual {
-  height: clamp(110px, 20dvh, 160px);
-}
+/* Main application */
 
-max-width: 520px {
-  .product-dialog {
-    max-height: 85dvh;
-  }
-
-  .product-dialog .dialog-visual {
-    height: 125px;
-  }
-}
-
-/* =================================
-   JUST VINYL 2.0 — PREMIUM VISUAL
-================================= */
-
-:root {
-  --bg: #101317;
-  --panel: #1b2026;
-  --panel2: #272e36;
-  --text: #f5f5f2;
-  --muted: #a5abb2;
-  --gold: #e7bd68;
-  --line: #3b434d;
-  --silver: #d5dce3;
-}
-
-/* GLOBAL BACKGROUND */
-
+html,
 body {
-  background:
-    radial-gradient(ellipse at 50% 0%, #29323d 0%, transparent 48%),
-    linear-gradient(180deg, #14191f, #0d1014 75%);
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: hidden;
 }
 
 .app-shell {
-  position: relative;
+  width: 100%;
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 34px;
+  padding-right: 34px;
+  box-sizing: border-box;
 }
 
-/* HEADER */
-
-.topbar {
-  border-bottom: 1px solid #ffffff18;
-  box-shadow: 0 8px 25px #0003;
-}
-
-.brand-logo {
-  filter: drop-shadow(0 0 12px #e7bd6825);
-}
-
-/* HERO */
-
-.hero {
-  background:
-    radial-gradient(ellipse at 78% 45%, #ffffff0b, transparent 48%),
-    linear-gradient(120deg, #ffffff05, transparent);
-}
-
-.hero h1 {
-  text-shadow: 0 8px 35px #0009;
-}
-
-.hero h1 em {
-  color: #e7bd68;
-}
-
-.hero-cta {
-  background: linear-gradient(135deg, #292f36, #171b20);
-  border: 1px solid #cba65d;
-  box-shadow: 0 7px 22px #0006, inset 0 1px #ffffff18;
-  border-radius: 5px;
-}
-
-.hero-cta:hover {
-  background: linear-gradient(135deg, #66502c, #29231a);
-  transform: translateY(-2px);
-  box-shadow: 0 10px 28px #e7bd6825;
-}
-
-/* CATEGORY CARDS */
-
-.category-card {
-  border-radius: 12px;
-  background:
-    linear-gradient(145deg, #343d47, #1c2229 65%, #13171c);
-  border: 1px solid #ffffff20;
-  box-shadow:
-    0 12px 28px #0006,
-    inset 0 1px 1px #ffffff18,
-    inset 0 -15px 25px #0003;
-  transition: .28s ease;
-}
-
-.category-card:hover,
-.category-card.selected {
-  border-color: var(--gold);
-  box-shadow:
-    0 15px 35px #0008,
-    0 0 20px #e7bd6820,
-    inset 0 1px #ffffff25;
-  transform: translateY(-5px);
-}
-
-.category-card strong {
-  text-shadow: 0 2px 12px #0008;
-}
-
-.category-orbit {
-  box-shadow:
-    0 0 18px #ffffff12,
-    0 0 0 12px #ffffff07,
-    0 0 0 25px #ffffff04;
-}
-
-/* SEARCH */
-
-.search {
-  border-radius: 10px;
-  background: linear-gradient(145deg, #242b33, #171c22);
-  border: 1px solid #ffffff20;
-  box-shadow: inset 0 2px 8px #0005, 0 6px 18px #0003;
-}
-
-.search:focus-within {
-  border-color: var(--gold);
-  box-shadow: 0 0 18px #e7bd6820;
-}
-
-/* FILTERS */
-
-.filter-chip {
-  background: linear-gradient(145deg, #292f37, #191e24);
-  border-color: #414a55;
-  box-shadow: 0 3px 9px #0004;
-  transition: .2s ease;
-}
-
-.filter-chip.active {
-  background: linear-gradient(135deg, #f0ce85, #c69743);
-  border-color: #f0ce85;
-  color: #171717;
-  box-shadow: 0 5px 16px #d8ad5540;
-}
-
-.filter-chip:hover {
-  transform: translateY(-2px);
-  border-color: var(--gold);
-}
-
-/* PRODUCT CARDS */
-
-.product-card {
-  position: relative;
-  overflow: hidden;
-  border-radius: 12px;
-  background: linear-gradient(145deg, #272e36, #171b20);
-  border: 1px solid #ffffff20;
-  box-shadow:
-    0 12px 28px #0006,
-    inset 0 1px #ffffff12;
-  transition: transform .28s ease, box-shadow .28s ease;
-}
-
-.product-card:hover {
-  transform: translateY(-5px);
-  border-color: #d9b46b;
-  box-shadow:
-    0 18px 38px #0009,
-    0 0 20px #d8ad5520;
-}
-
-.product-visual {
-  background:
-    radial-gradient(ellipse at 35% 25%, #8b949d, #343c45 48%, #11151a 85%);
-}
-
-.product-image {
-  transition: transform .5s ease, filter .5s ease;
-}
-
-.product-card:hover .product-image {
-  transform: scale(1.045);
-}
-
-.product-info {
-  background: linear-gradient(180deg, #252c34, #191e24);
-}
-
-.product-info h3 {
-  color: #f5f5f2;
-}
-
-.product-info small {
-  color: #e7bd68;
-}
-
-/* PREMIUM BUTTONS */
-
-.gold-button {
-  border-radius: 7px;
-  background: linear-gradient(135deg, #f1d28f, #d0a04a);
-  box-shadow:
-    0 7px 18px #d8ad5530,
-    inset 0 1px #ffffff80;
-  transition: .2s ease;
-}
-
-.gold-button:hover {
-  filter: brightness(1.1);
-  transform: translateY(-2px);
-}
-
-/* PRODUCT DIALOG */
+/* Product dialog */
 
 .product-dialog {
   position: fixed;
   inset: 0;
   margin: auto;
-  width: min(450px, calc(100vw - 28px));
+  transform: none;
+
+  width: calc(100% - 28px);
   max-width: 450px;
   max-height: 85dvh;
+
   overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
+
   box-sizing: border-box;
-  border: 1px solid #d8ad5570;
+  padding: 18px;
+  border: 1px solid #b78b4860;
   border-radius: 16px;
-  background: linear-gradient(145deg, #252c34, #15191e);
-  box-shadow: 0 25px 80px #000c, inset 0 1px #ffffff18;
+
+  background: linear-gradient(145deg, #222831, #0e1217);
+  color: var(--text);
+  box-shadow: 0 25px 80px #000c;
+}
+
+.product-dialog[open] {
+  display: block;
 }
 
 .product-dialog::backdrop {
@@ -413,447 +210,43 @@ body {
   backdrop-filter: blur(9px);
 }
 
-.dialog-visual {
-  height: 160px;
-  border-radius: 9px;
-  overflow: hidden;
-  box-shadow: 0 10px 25px #0006;
-}
-
-.dialog-specs {
-  border-color: #ffffff20;
-}
-
-.spec-row {
-  border-color: #ffffff18;
+.product-dialog .dialog-visual {
+  height: 150px;
+  max-width: 100%;
 }
 
 .dialog-close {
-  border-radius: 50%;
-  background: #111c;
-  box-shadow: 0 3px 12px #0008;
+  position: absolute;
+  right: 14px;
+  top: 10px;
+  z-index: 5;
 }
 
-/* FOOTER */
+/* Responsive layout */
 
-footer {
-  border-top: 1px solid #ffffff20;
-  background: linear-gradient(180deg, transparent, #ffffff04);
+@media (max-width: 800px) {
+  .app-shell {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
 }
-
-/* MOBILE */
 
 @media (max-width: 520px) {
-  .category-card {
-    box-shadow: 0 8px 20px #0006,
-      inset 0 1px #ffffff18;
-  }
-
-  .product-card {
-    border-radius: 10px;
-  }
-
-  .product-info {
-    padding: 13px;
+  .app-shell {
+    padding-left: 16px;
+    padding-right: 16px;
   }
 
   .product-dialog {
+    width: calc(100% - 24px);
     max-height: 85dvh;
-    padding: 17px;
+    padding: 16px;
   }
 
-  .dialog-visual {
+  .product-dialog .dialog-visual {
     height: 125px;
   }
 }
 
-/* SMOOTH INTERACTIONS */
 
-button {
-  -webkit-tap-highlight-color: transparent;
-}
-
-button:active {
-  transform: scale(.98);
-}
-
-/* JUST VINYL — DARK LUXURY */
-
-:root {
-  --bg: #080a0d;
-  --panel: #14181e;
-  --panel2: #222831;
-  --text: #f0f1f2;
-  --muted: #858d98;
-  --gold: #b78b48;
-  --line: #303740;
-}
-
-/* DEEP BACKGROUND */
-
-body {
-  background:
-    radial-gradient(ellipse at 50% -15%, #30364045, transparent 48%),
-    radial-gradient(ellipse at 100% 50%, #34302a12, transparent 40%),
-    #080a0d;
-  color: #f0f1f2;
-}
-
-/* HEADER */
-
-.topbar {
-  background: linear-gradient(180deg, #171c22, #0d1014);
-  border-bottom: 1px solid #aab3bd20;
-  box-shadow: 0 10px 35px #0009;
-}
-
-/* HERO */
-
-.hero {
-  background:
-    radial-gradient(ellipse at 80% 35%, #a5adb314, transparent 40%),
-    linear-gradient(135deg, #20262e, #090b0e 75%);
-  border: 1px solid #ffffff12;
-  box-shadow:
-    0 20px 55px #0009,
-    inset 0 1px #ffffff12;
-}
-
-.hero h1 {
-  text-shadow: 0 8px 35px #000;
-}
-
-.hero h1 em {
-  color: #c69a56;
-  text-shadow: 0 0 25px #c69a5630;
-}
-
-/* CATEGORY CARDS */
-
-.category-card {
-  background:
-    linear-gradient(145deg, #303740 0%, #1b2129 42%, #0e1217 100%);
-  border: 1px solid #aeb9c020;
-  box-shadow:
-    0 15px 35px #000a,
-    inset 0 1px #ffffff20,
-    inset 0 -25px 35px #0006;
-}
-
-.category-card:hover,
-.category-card.selected {
-  border-color: #b78b48;
-  box-shadow:
-    0 18px 40px #000c,
-    0 0 24px #b78b4825,
-    inset 0 1px #ffffff35;
-}
-
-/* FILTERS */
-
-.filter-chip {
-  background: linear-gradient(145deg, #272e37, #11151a);
-  border: 1px solid #515b66;
-  color: #d6dbe0;
-  box-shadow: 0 5px 14px #0007;
-}
-
-.filter-chip.active {
-  background: linear-gradient(135deg, #d0aa6b, #98703b);
-  color: #100e0b;
-  border-color: #dfbd81;
-  box-shadow: 0 5px 20px #b78b4835;
-}
-
-/* PRODUCT CARDS */
-
-.product-card {
-  background: linear-gradient(145deg, #252c35, #11151a 75%);
-  border: 1px solid #aeb9c024;
-  box-shadow:
-    0 15px 35px #000a,
-    inset 0 1px #ffffff15;
-}
-
-.product-card:hover {
-  border-color: #c39a5a;
-  box-shadow:
-    0 20px 45px #000c,
-    0 0 22px #b78b4820;
-}
-
-.product-info {
-  background: linear-gradient(180deg, #202730, #11151a);
-}
-
-.product-info h3 {
-  color: #f0f1f2;
-}
-
-/* PRODUCT IMAGES */
-
-.product-visual {
-  background:
-    radial-gradient(ellipse at 40% 25%, #737c87, #252c35 48%, #0b0e12 100%);
-}
-
-.product-image {
-  filter: contrast(1.08) saturate(1.12);
-}
-
-/* SEARCH */
-
-.search {
-  background: linear-gradient(145deg, #202730, #101419);
-  border: 1px solid #4b5661;
-  box-shadow: inset 0 3px 10px #0008;
-}
-
-.search:focus-within {
-  border-color: #b78b48;
-  box-shadow: 0 0 22px #b78b4825;
-}
-
-/* BUTTONS */
-
-.gold-button,
-.hero-cta {
-  background: linear-gradient(135deg, #d2ad70, #a67b40 55%, #76532d);
-  color: #100e0b;
-  border: 1px solid #e0bd80;
-  box-shadow:
-    0 8px 22px #0008,
-    inset 0 1px #ffffff65;
-}
-
-.gold-button:hover,
-.hero-cta:hover {
-  filter: brightness(1.15);
-  box-shadow: 0 0 25px #b78b4845;
-}
-
-/* PRODUCT DIALOG */
-
-.product-dialog {
-  background:
-    radial-gradient(ellipse at 50% 0%, #333d4930, transparent 55%),
-    linear-gradient(145deg, #222831, #0e1217);
-  border-color: #b78b4860;
-  box-shadow:
-    0 30px 100px #000e,
-    inset 0 1px #ffffff20;
-}
-
-/* PREMIUM LIGHT DETAILS */
-
-.eyebrow,
-.dialog-collection {
-  color: #c39a5a;
-}
-
-.dialog-specs {
-  border-top: 1px solid #ffffff20;
-}
-
-.spec-row {
-  border-bottom: 1px solid #ffffff12;
-}
-
-/* INTERACTIONS */
-
-.product-card,
-.category-card,
-.filter-chip,
-.gold-button {
-  transition: all .3s cubic-bezier(.2,.7,.2,1);
-}
-
-button:focus-visible {
-  outline: 2px solid #c39a5a;
-  outline-offset: 3px;
-}
-
-/* JUST VINYL — MATERIAL LIGHT ENGINE */
-
-.product-card {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  border: 1px solid #ffffff24;
-  border-radius: 13px;
-  background: linear-gradient(145deg, #242a32, #0b0e12);
-  box-shadow:
-    0 14px 35px #000b,
-    inset 0 1px #ffffff20;
-  transition: transform .35s ease, box-shadow .35s ease;
-}
-
-.product-visual {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  background-color: #14191f;
-}
-
-.product-visual::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(
-    125deg,
-    transparent 20%,
-    #ffffff0b 42%,
-    #ffffff27 50%,
-    #ffffff08 57%,
-    transparent 75%
-  );
-  opacity: .65;
-}
-
-.product-visual::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: radial-gradient(
-    ellipse at 50% 0%,
-    #ffffff20,
-    transparent 65%
-  );
-}
-
-.product-image {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  transition: transform .65s ease, filter .65s ease;
-}
-
-/* GLOSS */
-
-.finish-gloss {
-  background:
-    linear-gradient(145deg, #59636e, #151a20 60%, #080a0d);
-}
-
-.finish-gloss::before {
-  opacity: .95;
-  background: linear-gradient(
-    115deg,
-    transparent 25%,
-    #ffffff05 38%,
-    #ffffff65 48%,
-    #ffffff10 53%,
-    transparent 68%
-  );
-}
-
-/* MATTE */
-
-.finish-matte {
-  background:
-    radial-gradient(ellipse at 40% 20%, #59616a, #242a31 55%, #101317);
-}
-
-.finish-matte::before {
-  opacity: .25;
-  background: radial-gradient(
-    ellipse at 50% 35%,
-    #ffffff25,
-    transparent 70%
-  );
-}
-
-/* COLOR */
-
-.finish-color {
-  background:
-    radial-gradient(ellipse at 50% 0%, #6c4e5830, transparent 65%),
-    linear-gradient(145deg, #34323a, #11151a);
-}
-
-.finish-color::before {
-  opacity: .8;
-}
-
-/* IMAGE DEPTH */
-
-.product-card:hover .product-image {
-  transform: scale(1.055);
-  filter: contrast(1.1) saturate(1.12);
-}
-
-.product-card:active {
-  transform: scale(.985);
-}
-
-/* METALLIC FRAME */
-
-.product-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  border: 1px solid #ffffff12;
-  pointer-events: none;
-  z-index: 2;
-}
-
-.product-card:hover {
-  transform: translateY(-4px);
-  border-color: #b78b4880;
-  box-shadow:
-    0 20px 45px #000c,
-    0 0 24px #b78b4820,
-    inset 0 1px #ffffff25;
-}
-
-/* PRODUCT TEXT */
-
-.product-info {
-  position: relative;
-  z-index: 2;
-  background: linear-gradient(180deg, #20262e, #11151a);
-  border-top: 1px solid #ffffff14;
-}
-
-.product-info small {
-  color: #c39a5a;
-  letter-spacing: .14em;
-}
-
-.product-info h3 {
-  color: #f1f2f3;
-}
-
-.product-info p {
-  color: #929ba5;
-}
-
-/* MOBILE */
-
-@media (max-width: 520px) {
-  .product-card {
-    border-radius: 10px;
-  }
-
-  .product-card:hover {
-    transform: none;
-  }
-
-  .product-visual::before {
-    opacity: .45;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .product-card,
-  .product-image {
-    transition: none;
-  }
-}
 
