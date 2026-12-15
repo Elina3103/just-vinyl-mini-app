@@ -76,13 +76,25 @@ function renderProducts(){
   bindProductCards();
 }
 
-function openProduct(p){
-  if(!p)return;
-  document.querySelector("#dialogCollection").textContent=collections.find(c=>c.id===p.collection)?.name||"JUST VINYL";
-  document.querySelector("#dialogName").textContent=p.name;
-  document.querySelector("#dialogDescription").textContent=p.description;
-  dialog.showModal();
-}
+<dialog id="productDialog" class="product-dialog">
+  <button class="dialog-close" id="dialogClose" aria-label="Закрыть">×</button>
+
+  <div class="dialog-visual" id="dialogVisual">
+    <span>JV / MATERIAL STUDY</span>
+  </div>
+
+  <p class="eyebrow" id="dialogCollection"></p>
+  <h2 id="dialogName"></h2>
+
+  <p class="dialog-article" id="dialogArticle"></p>
+  <p class="dialog-description" id="dialogDescription"></p>
+
+  <div class="dialog-specs" id="dialogSpecs"></div>
+
+  <button class="gold-button" id="requestButton">
+    УТОЧНИТЬ НАЛИЧИЕ <span>↗</span>
+  </button>
+</dialog>
 
 function updateFavorites(){
   document.querySelector("#favoritesCount").textContent=favorites.size;
