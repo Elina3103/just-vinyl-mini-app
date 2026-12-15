@@ -1,0 +1,19 @@
+{
+  "name": "JUST VINYL",
+  "short_name": "JUST VINYL",
+  "description": "Защитные и цветные плёнки для автомобилей",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0e10",
+  "theme_color": "#0d0e10",
+  "icons": [
+    {
+      "src": "./just-vinyl-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
