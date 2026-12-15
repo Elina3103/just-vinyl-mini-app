@@ -248,7 +248,47 @@ function renderProducts(){
   productGrid.innerHTML=list.length?list.map(productCard).join(""):'<div class="empty-state">Пока нет позиций для отображения. Добавим проверенный ассортимент и фотографии на следующем этапе.</div>';
   bindProductCards();
 }
+function openProduct(p){
+  if(!p)return;
 
+  document.querySelector("#dialogCollection").textContent=
+    collections.find(c=>c.id===p.collection)?.name||"JUST VINYL";
+
+  document.querySelector("#dialogName").textContent=p.name;
+
+  document.querySelector("#dialogArticle").textContent=
+    p.article ? "Артикул: "+p.article : "";
+
+  document.querySelector("#dialogDescription").textContent=
+    p.description||"";
+
+  const visual=document.querySelector("#dialogVisual");
+
+  visual.innerHTML=p.image
+    ? `<img src="${p.image}" alt="${p.name}">`
+    : `<span>JV / MATERIAL STUDY</span>`;
+
+  const specs=document.querySelector("#dialogSpecs");
+
+  const fields=[
+    ["Цвет",p.color],
+    ["Поверхность",p.finish],
+    ["Толщина",p.thickness],
+    ["Размер рулона",p.roll],
+    ["Тип материала",p.material]
+  ];
+
+  specs.innerHTML=fields
+    .filter(([label,value])=>value)
+    .map(([label,value])=>`
+      <div class="spec-row">
+        <span>${label}</span>
+        <b>${value}</b>
+      </div>
+    `).join("");
+
+  dialog.showModal();
+}
 function updateFavorites(){
   document.querySelector("#favoritesCount").textContent=favorites.size;
   document.querySelector("#favoritesButton").classList.toggle("is-active",favoritesOnly);
