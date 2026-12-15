@@ -89,7 +89,7 @@ const products = [
   color:"Charcoal Gray",
   finish:"Глянцевая",
   material:"TPU",
-  image:"",
+  image:"https://static.tildacdn.com/stor6433-3664-4736-a337-333632616637/89af603365c86e87f60ab6cef1802dc3.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
 },
 {
