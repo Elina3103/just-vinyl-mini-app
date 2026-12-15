@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111214" />
+  <title>JUST VINYL — каталог плёнок</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-label="Just Vinyl">
+        <span class="brand-star">✦</span>
+        <span class="brand-name">JUST <b>VINYL</b></span>
+      </div>
+      <button class="icon-button" id="favoritesButton" aria-label="Избранное">♡ <span id="favoritesCount">0</span></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">ПЛЁНКИ ДЛЯ АВТОМОБИЛЕЙ</p>
+        <h1>Найди свой<br><em>идеальный</em> оттенок</h1>
+        <p class="hero-copy">Каталог защитных и цветных плёнок Just Vinyl.</p>
+        <div class="hero-line"><span></span><small>COLLECTION / 2026</small></div>
+      </section>
+
+      <section class="catalog-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">КОЛЛЕКЦИИ</p><h2>Каталог плёнок</h2></div>
+          <span class="section-count">07 ЛИНЕЕК</span>
+        </div>
+        <label class="search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Поиск по коллекции или названию" />
+        </label>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="products-section" id="productsSection">
+        <div class="section-heading">
+          <div><p class="eyebrow">ВЫБРАННАЯ КОЛЛЕКЦИЯ</p><h2 id="productsTitle">Все коллекции</h2></div>
+          <button class="text-button" id="showAllButton">Сбросить</button>
+        </div>
+        <div class="filter-row">
+          <button class="filter-chip active" data-filter="all">Все</button>
+          <button class="filter-chip" data-filter="gloss">Глянец</button>
+          <button class="filter-chip" data-filter="matte">Матовая</button>
+          <button class="filter-chip" data-filter="color">Цветная</button>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <div class="empty-state">Выбери коллекцию выше — здесь появятся товары.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">JUST <b>VINYL</b></div>
+      <p>Каталог плёнок · Информация уточняется у менеджера</p>
+      <small>© JUST VINYL</small>
+    </footer>
+  </div>
+
+  <dialog id="productDialog" class="product-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Закрыть">×</button>
+    <div class="dialog-visual" id="dialogVisual"><span>JUST VINYL</span></div>
+    <p class="eyebrow" id="dialogCollection"></p>
+    <h2 id="dialogName"></h2>
+    <p id="dialogDescription" class="dialog-description"></p>
+    <button class="gold-button" id="requestButton">Уточнить наличие</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
