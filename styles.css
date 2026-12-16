@@ -595,3 +595,20 @@ body {
     height: 62px;
   }
 }
+.cart-dialog {
+  position: fixed;
+  margin: auto;
+  width: calc(100% - 32px);
+  max-width: 560px;
+  max-height: 85vh;
+  overflow-y: auto;
+  border: 1px solid #bd9256;
+  border-radius: 18px;
+  padding: 28px;
+  background: #171813;
+  color: #f5ead7;
+}
+
+.cart-dialog::backdrop {
+  background: rgba(0,0,0,.7);
+}
