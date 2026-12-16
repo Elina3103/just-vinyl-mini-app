@@ -438,7 +438,8 @@ function openProduct(p){
 }
 function updateFavorites(){
   document.querySelector("#favoritesCount").textContent=favorites.size;
-  document.querySelector("#favoritesButton").classList.toggle("is-active",favoritesOnly);
+  document.querySelector("#favoritesButton").
+  classList.toggle("is-active",favoritesOnly);
 }
 
 document.querySelector("#dialogClose").addEventListener("click",()=>dialog.close());
@@ -456,7 +457,7 @@ document.querySelector("#requestButton").addEventListener("click", () => {
   managerMessage.value = message;
 
   document.querySelector("#managerTelegram").href =
-    `https://t.me/just_vinyl_Elina?text=${encodeURIComponent(message)}`;
+  `https://t.me/share/url?url=${encodeURIComponent("https://t.me/just_vinyl_Elina")}&text=${encodeURIComponent(message)}`;
 
   managerDialog.showModal();
 });
