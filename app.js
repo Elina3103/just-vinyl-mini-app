@@ -445,20 +445,28 @@ document.querySelector("#dialogClose").addEventListener("click",()=>dialog.close
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
 let currentProductName = "";
 
-document.querySelector("#requestButton").addEventListener("click", async ()=>{
+document.querySelector("#requestButton").addEventListener("click", ()=>{
   const productName = document.querySelector("#dialogName").textContent.trim();
 
   const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${productName}.`;
 
-  try {
-    await navigator.clipboard.writeText(message);
-  } catch (error) {
-    console.log("Не удалось скопировать сообщение:", error);
-  }
+  const textarea = document.createElement("textarea");
+  textarea.value = message;
+  textarea.style.position = "fixed";
+  textarea.style.left = "-9999px";
 
-  window.location.href = "https://t.me/just_vinyl";
-});
-  window.open(url, "_blank");
+  document.body.appendChild(textarea);
+  textarea.select();
+  textarea.setSelectionRange(0, message.length);
+
+  const copied = document.execCommand("copy");
+  textarea.remove();
+
+  if (copied) {
+    window.location.href = "https://t.me/just_vinyl";
+  } else {
+    alert("Не удалось скопировать сообщение. Попробуйте ещё раз.");
+  }
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
   selectedCollection="all";activeFilter="all";favoritesOnly=false;productsTitle.textContent="Все коллекции";
