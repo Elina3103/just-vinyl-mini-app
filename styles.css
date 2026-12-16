@@ -312,3 +312,57 @@ body {
   }
 }
 
+/* JUST VINYL — PREMIUM 3D BUTTON */
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 0 34px;
+
+  background: linear-gradient(
+    180deg,
+    #f2d9a6 0%,
+    #d4ad70 48%,
+    #b88849 100%
+  );
+
+  color: #21180d !important;
+  border: 1px solid #f5dfb8;
+  border-radius: 5px;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-decoration: none;
+
+  box-shadow:
+    0 5px 0 #79552c,
+    0 9px 22px rgba(0,0,0,.4),
+    inset 0 1px 0 rgba(255,255,255,.8),
+    inset 0 -2px 5px rgba(100,60,20,.2);
+
+  transition: .22s ease;
+}
+
+.hero-cta:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.08);
+  box-shadow:
+    0 8px 0 #79552c,
+    0 14px 28px rgba(0,0,0,.45),
+    inset 0 1px 0 rgba(255,255,255,.8);
+}
+
+.hero-cta:active {
+  transform: translateY(3px);
+  box-shadow:
+    0 2px 0 #79552c,
+    0 4px 10px rgba(0,0,0,.35);
+}
+
+.hero-cta span {
+  display: none !important;
+}
+
