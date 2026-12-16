@@ -457,8 +457,7 @@ document.querySelector("#requestButton").addEventListener("click", () => {
   managerMessage.value = message;
 
   document.querySelector("#managerTelegram").href =
-  `https://t.me/share/url?url=${encodeURIComponent("https://t.me/just_vinyl_Elina")}&text=${encodeURIComponent(message)}`;
-
+  "https://t.me/just_vinyl_Elina";
   managerDialog.showModal();
 });
 
