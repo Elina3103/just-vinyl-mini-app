@@ -571,3 +571,11 @@ max-width: 700px {
   position: relative;
   z-index: 6;
 }
+/* Убираем старые декоративные элементы */
+.hero-art .art-ring,
+.hero-art .art-panel,
+.hero-art .art-shine,
+.hero-art .art-caption,
+.hero-art .art-index {
+  display: none !important;
+}
