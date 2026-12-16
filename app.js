@@ -420,15 +420,15 @@ const cartDialog = document.querySelector("#cartDialog");
 const cartButton = document.querySelector("#cartButton");
 const cartClose = document.querySelector("#cartClose");
 
-console.log("Корзина:", cartDialog);
-console.log("Кнопка:", cartButton);
-
-if (cartButton && cartDialog) {
+if (cartButton && cartDialog && cartClose) {
   cartButton.addEventListener("click", () => {
-    cartDialog.showModal();
     renderCart();
+    cartDialog.showModal();
   });
-}
+
+  cartClose.addEventListener("click", () => {
+    cartDialog.close();
+  });
 }
 
 if (cartClose && cartDialog) {
