@@ -425,9 +425,10 @@ console.log("Кнопка:", cartButton);
 
 if (cartButton && cartDialog) {
   cartButton.addEventListener("click", () => {
-    renderCart();
     cartDialog.showModal();
+    renderCart();
   });
+}
 }
 
 if (cartClose && cartDialog) {
