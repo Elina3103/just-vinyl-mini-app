@@ -420,14 +420,10 @@ const cartDialog = document.querySelector("#cartDialog");
 const cartButton = document.querySelector("#cartButton");
 const cartClose = document.querySelector("#cartClose");
 
-if (cartButton && cartDialog && cartClose) {
+if (cartButton && cartDialog) {
   cartButton.addEventListener("click", () => {
     renderCart();
     cartDialog.showModal();
-  });
-
-  cartClose.addEventListener("click", () => {
-    cartDialog.close();
   });
 }
 
