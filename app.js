@@ -433,12 +433,18 @@ const checkoutButton = document.querySelector("#checkoutButton");
 const checkoutClose = document.querySelector("#checkoutClose");
 const checkoutForm = document.querySelector("#checkoutForm");
 
+
 if (checkoutForm) {
   checkoutForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     const name = document.querySelector("#customerName").value.trim();
     const phone = document.querySelector("#customerPhone").value.trim();
+
+    if (cart.length === 0) {
+      alert("Ваша корзина пуста!");
+      return;
+    }
 
     const items = cart.map(item => {
       const product = products.find(p => p.id === item.id);
@@ -448,22 +454,54 @@ if (checkoutForm) {
         : "";
     }).filter(Boolean);
 
-    const message =
-      `НОВАЯ ЗАЯВКА JUST VINYL\n\n` +
-      `Имя: ${name}\n` +
-      `Телефон: ${phone}\n\n` +
-      `ЗАКАЗ:\n${items.join("\n")}\n\n` +
-      `Всего рулонов: ${cart.reduce((sum, item) => sum + item.quantity, 0)}`;
+    const total = cart.reduce(
+      (sum, item) => sum + item.quantity, 0
+    );
+
+    const submitButton = checkoutForm.querySelector('button[type="submit"]');
+
+    submitButton.disabled = true;
+    submitButton.textContent = "ОТПРАВКА...";
 
     try {
-      await navigator.clipboard.writeText(message);
-      alert("Заявка подготовлена! Сообщение скопировано. Вставьте его в чат менеджера Telegram.");
-      window.open("https://t.me/just_vinyl_Elina", "_blank");
+      const response = await fetch("/api/order", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          name,
+          phone,
+          items,
+          total
+        })
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.error || "Ошибка отправки");
+      }
+
+      alert("Заявка успешно отправлена! Менеджер скоро свяжется с вами.");
+
+      cart = [];
+      saveCart();
+      updateCartCount();
+      renderCart();
+      checkoutForm.reset();
+      checkoutDialog.close();
+
     } catch (error) {
-      alert("Не удалось скопировать сообщение. Попробуйте ещё раз.");
+      console.error(error);
+      alert("Не удалось отправить заявку. Попробуйте ещё раз.");
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = "ОТПРАВИТЬ ЗАЯВКУ";
     }
   });
 }
+
 if (checkoutButton && checkoutDialog) {
   checkoutButton.addEventListener("click", () => {
     cartDialog.close();
