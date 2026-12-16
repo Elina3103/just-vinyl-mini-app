@@ -30,13 +30,20 @@ function renderCart(){
     if(!product) return "";
 
     return `
-      <div class="cart-item">
-        <div class="cart-item-info">
-          <strong>${product.name}</strong>
-          <span>Количество: ${item.quantity} рул.</span>
-        </div>
-      </div>
-    `;
+  <div class="cart-item">
+    <div class="cart-item-info">
+      <strong>${product.name}</strong>
+      <span>${product.article ? "Артикул: " + product.article : "JUST VINYL"}</span>
+    </div>
+
+    <div class="cart-item-controls">
+      <button class="cart-minus" data-id="${item.id}">−</button>
+      <strong>${item.quantity}</strong>
+      <button class="cart-plus" data-id="${item.id}">+</button>
+      <button class="cart-remove" data-id="${item.id}">×</button>
+    </div>
+  </div>
+`;
   }).join("");
 
   cartTotal.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
