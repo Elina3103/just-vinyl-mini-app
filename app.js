@@ -393,9 +393,38 @@ PREVIEW</span>`
 }
 
 
+
 function bindProductCards(){
-  productGrid.querySelectorAll(".product-card").forEach(card=>card.addEventListener("click",()=>openProduct(products.find(p=>p.id===card.dataset.id))));
+  productGrid.querySelectorAll(".product-card").forEach(card=>{
+    card.addEventListener("click",()=>{
+      openProduct(products.find(p=>p.id===card.dataset.id));
+    });
+  });
+
+  productGrid.querySelectorAll(".add-to-cart-button").forEach(button=>{
+    button.addEventListener("click",event=>{
+      event.stopPropagation();
+
+      const productId=button.dataset.cartId;
+      const existing=cart.find(item=>item.id===productId);
+
+      if(existing){
+        existing.quantity+=1;
+      }else{
+        cart.push({
+          id:productId,
+          quantity:1
+        });
+      }
+
+      saveCart();
+
+      button.innerHTML="ДОБАВЛЕНО ✓";
+      button.classList.add("is-added");
+    });
+  });
 }
+
 
 function renderProducts(){
   let list=products.filter(p=>(selectedCollection==="all"||p.collection===selectedCollection)&&(activeFilter==="all"||p.type===activeFilter)&&(!favoritesOnly||favorites.has(p.id)));
