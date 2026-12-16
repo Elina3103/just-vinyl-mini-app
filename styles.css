@@ -618,16 +618,45 @@ max-width: 700px {
   mix-blend-mode: normal;
 }
 
+
 .hero-luxury-art::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(8,9,11,.88) 0%,
-    rgba(8,9,11,.55) 42%,
-    rgba(8,9,11,.08) 100%
-  );
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5,6,8,.88) 0%,
+      rgba(5,6,8,.62) 35%,
+      rgba(5,6,8,.12) 75%,
+      rgba(5,6,8,.05) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(5,6,8,.5) 0%,
+      transparent 45%
+    );
+  pointer-events: none;
+}
+
+.hero-copy-wrap {
+  position: relative;
+  z-index: 5;
+  width: 65%;
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: clamp(54px, 8vw, 104px);
+  line-height: .98;
+}
+
+.hero-cta {
+  position: relative;
+  z-index: 6;
+  padding: 17px 22px;
+}
+
 }
 
 .hero-copy-wrap {
