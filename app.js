@@ -445,9 +445,9 @@ function updateFavorites(){
 document.querySelector("#dialogClose").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
 let currentProductName = "";
-
 const managerDialog = document.querySelector("#managerDialog");
 const managerMessage = document.querySelector("#managerMessage");
+const managerTelegram = document.querySelector("#managerTelegram");
 
 document.querySelector("#requestButton").addEventListener("click", () => {
   const productName = document.querySelector("#dialogName").textContent.trim();
@@ -456,8 +456,8 @@ document.querySelector("#requestButton").addEventListener("click", () => {
 
   managerMessage.value = message;
 
-  document.querySelector("#managerTelegram").href =
-  "https://t.me/just_vinyl_Elina";
+  managerTelegram.href = "https://t.me/just_vinyl_Elina";
+
   managerDialog.showModal();
 });
 
