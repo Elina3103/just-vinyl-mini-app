@@ -419,8 +419,10 @@ function bindProductCards(){
 
       saveCart();
 
-      button.innerHTML="ДОБАВЛЕНО ✓";
-      button.classList.add("is-added");
+const item = cart.find(item => item.id === productId);
+
+button.innerHTML = `В КОРЗИНЕ: ${item.quantity} ✓`;
+button.classList.add("is-added");
     });
   });
 }
