@@ -475,3 +475,42 @@ body {
   transform: translateY(2px);
   background: #171715;
 }
+
+/* JUST VINYL — ADD TO CART */
+
+.add-to-cart-button {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding: 0 16px;
+
+  background: linear-gradient(180deg, #e8c994, #bd9256);
+  color: #21180d;
+  border: 1px solid #e8c994;
+  border-radius: 4px;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .14em;
+
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.add-to-cart-button span {
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.add-to-cart-button:active {
+  transform: translateY(2px);
+}
+
+.add-to-cart-button.is-added {
+  background: #292a25;
+  color: #e8c994;
+  border-color: #bd9256;
+}
