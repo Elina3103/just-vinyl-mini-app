@@ -14,6 +14,33 @@ let cart = JSON.parse(localStorage.getItem("justVinylCart") || "[]");
 function saveCart(){
   localStorage.setItem("justVinylCart", JSON.stringify(cart));
 }
+function renderCart(){
+  const cartItems = document.querySelector("#cartItems");
+  const cartTotal = document.querySelector("#cartTotal");
+
+  if(cart.length === 0){
+    cartItems.innerHTML = '<p class="cart-empty">Ваша корзина пока пуста</p>';
+    cartTotal.textContent = "0";
+    return;
+  }
+
+  cartItems.innerHTML = cart.map(item => {
+    const product = products.find(p => p.id === item.id);
+
+    if(!product) return "";
+
+    return `
+      <div class="cart-item">
+        <div class="cart-item-info">
+          <strong>${product.name}</strong>
+          <span>Количество: ${item.quantity} рул.</span>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  cartTotal.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+}
 const products = [
   {
     id:"formula-gloss",
