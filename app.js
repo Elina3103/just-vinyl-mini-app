@@ -362,6 +362,7 @@ function renderCategories(query=""){
   }));
 }
 
+
 function productCard(p){
   const c=collections.find(x=>x.id===p.collection);
 
@@ -379,9 +380,13 @@ PREVIEW</span>`
       <small>${c?.name || "COLLECTION"}</small>
       <h3>${p.name}</h3>
       <p>${p.article ? "Артикул: "+p.article+" · " : ""}${p.type==="gloss"?"Глянец":p.type==="matte"?"Матовая":p.type==="color"?"Цветная":"Защитная"} <span>·</span> Подробнее ↗</p>
+      <button class="add-to-cart-button" data-cart-id="${p.id}" type="button">
+        В КОРЗИНУ <span>+</span>
+      </button>
     </div>
   </article>`;
 }
+
 
 function bindProductCards(){
   productGrid.querySelectorAll(".product-card").forEach(card=>card.addEventListener("click",()=>openProduct(products.find(p=>p.id===card.dataset.id))));
