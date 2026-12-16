@@ -512,7 +512,8 @@ function bindProductCards(){
         });
       }
 
-      saveCart();
+saveCart();
+updateCartCount();
 
 const item = cart.find(item => item.id === productId);
 
