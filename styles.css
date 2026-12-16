@@ -452,173 +452,62 @@ body {
   color: #858078;
 }
 
-max-width: 700px {
-  .hero-luxury {
-    min-height: 690px;
-    padding-top: 55px;
-    align-items: flex-start;
-  }
 
-  .hero-luxury .hero-copy-wrap {
-    width: 100%;
-    padding-bottom: 0;
-  }
 
-  .hero-luxury h1 {
-    font-size: clamp(46px, 12vw, 66px);
-  }
-
-  .hero-luxury .hero-copy {ax-width: 310px;
-    font-size: 12px;
-  }
-
-  .hero-luxury-art {
-    width: 100%;
-    height: 330px;
-    top: auto;
-    bottom: 35px;
-    right: 0;
-  }
-
-  .hero-benefits {
-    margin-top: 22px;
-    gap: 12px;
-  }
-
-  .hero-luxury .hero-bottom {
-    bottom: 12px;
-    font-size: 7px;
-  }
-}
-/* JUST VINYL — REAL PHOTO HERO */
-
-.hero-luxury-art {
-  position: absolute;
-  width: 52%;
-  height: 440px;
-  right: -2%;
-  top: 35px;
-  overflow: hidden;
-  background: #101113;
-  transform: none;
-}
-
-.hero-film-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: .72;
-  filter: contrast(1.15) brightness(.65);
-}
-
-.hero-car-image {
-  position: absolute;
-  width: 110%;
-  height: 88%;
-  right: -8%;
-  bottom: -2%;
-  object-fit: contain;
-  object-position: center bottom;
-  filter: contrast(1.08) brightness(.85);
-  mix-blend-mode: screen;
-}
-
-.hero-luxury-art::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(90deg, #101113 0%, transparent 38%),
-    linear-gradient(0deg, #101113 0%, transparent 35%);
-  pointer-events: none;
-}
-
-.hero-luxury-art .art-caption,
-.hero-luxury-art .art-index {
-  z-index: 2;
-}
-/* FIX HERO PHOTO OVERLAP */
-
-.hero-copy-wrap {
-  width: 52%;
-  max-width: 620px;
-  z-index: 5;
-  position: relative;
-}
-
-.hero-copy {
-  max-width: 390px;
-}
-
-.hero-luxury-art {
-  width: 48%;
-  right: 0;
-  top: 45px;
-  height: 420px;
-  z-index: 1;
-}
-
-/* Убираем старые декоративные надписи */
-.hero-luxury-art .art-caption,
-.hero-luxury-art .art-index {
-  display: none;
-}
-
-/* Кнопка всегда поверх фона */
-.hero-cta {
-  position: relative;
-  z-index: 6;
-}
-/* Убираем старые декоративные элементы */
-.hero-art .art-ring,
-.hero-art .art-panel,
-.hero-art .art-shine,
-.hero-art .art-caption,
-.hero-art .art-index {
-  display: none !important;
-}
-/* FULLSCREEN DARK LUXURY HERO */
+/* JUST VINYL — FINAL PHOTO HERO */
 
 .hero {
+  position: relative;
   min-height: 680px;
   height: calc(100vh - 70px);
   padding: 80px 0 50px;
   display: flex;
   align-items: center;
-  position: relative;
   overflow: hidden;
+  isolation: isolate;
+  border-bottom: 1px solid #b78b4840;
+  background: #08090b;
 }
 
+/* Общий слой фотографий */
 .hero-luxury-art {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 0;
+  z-index: -1;
+  overflow: hidden;
   transform: none;
+  background: #08090b;
 }
 
+/* Макрофактура плёнки — основной фон */
 .hero-film-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: .8;
-  filter: brightness(.65);
-}
-
-.hero-car-image {
-  width: 100%;
-  height: 100%;
+  position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: center;
   opacity: .9;
-  mix-blend-mode: normal;
+  filter: brightness(.8) contrast(1.2);
 }
 
+/* Автомобиль — крупный передний план */
+.hero-car-image {
+  position: absolute;
+  width: 78%;
+  height: 100%;
+  right: -3%;
+  bottom: 0;
+  object-fit: contain;
+  object-position: right center;
+  opacity: .96;
+  filter: contrast(1.1) brightness(.9);
+  mix-blend-mode: screen;
+}
 
+/* Мягкое затемнение для текста */
 .hero-luxury-art::after {
   content: "";
   position: absolute;
@@ -626,81 +515,113 @@ max-width: 700px {
   background:
     linear-gradient(
       90deg,
-      rgba(5,6,8,.88) 0%,
-      rgba(5,6,8,.62) 35%,
-      rgba(5,6,8,.12) 75%,
-      rgba(5,6,8,.05) 100%
+      rgba(5,6,8,.92) 0%,
+      rgba(5,6,8,.72) 27%,
+      rgba(5,6,8,.25) 58%,
+      rgba(5,6,8,.04) 100%
     ),
     linear-gradient(
       0deg,
-      rgba(5,6,8,.5) 0%,
-      transparent 45%
+      rgba(5,6,8,.45),
+      transparent 40%
     );
   pointer-events: none;
 }
 
+/* Текст поверх фотографий */
 .hero-copy-wrap {
   position: relative;
-  z-index: 5;
-  width: 65%;
-  max-width: 720px;
+  z-index: 2;
+  width: 58%;
+  max-width: 700px;
+  padding-bottom: 30px;
 }
 
 .hero h1 {
-  font-size: clamp(54px, 8vw, 104px);
+  color: #f5f3ef;
+  font-size: clamp(52px, 8vw, 100px);
   line-height: .98;
+  text-shadow: 0 8px 35px #000;
+}
+
+.hero h1 em {
+  color: #c4a16a;
+}
+
+.hero-copy {
+  max-width: 410px;
+  color: #e0e0e0;
+  line-height: 1.8;
 }
 
 .hero-cta {
   position: relative;
-  z-index: 6;
-  padding: 17px 22px;
-}
-
-
-.hero-copy-wrap {
-  width: 65%;
-  max-width: 700px;
-  padding: 0 0 30px;
-  z-index: 2;
-}
-
-.hero h1 {
-  font-size: clamp(52px, 8vw, 100px);
-}
-
-.hero-copy {
-  color: #e0e0e0;
-}
-/* CLEAN HERO — REMOVE EXTRA DECORATIONS */
-
-.hero::before,
-.hero::after,
-.hero-copy-wrap::before,
-.hero-copy-wrap::after,
-.hero-cta::before,
-.hero-cta::after,
-.hero-cta span::before,
-.hero-cta span::after {
-  content: none !important;
-  display: none !important;
-}
-
-.hero-bottom,
-.hero-benefits {
-  display: none !important;
-}
-
-.hero-art .art-ring,
-.hero-art .ring-one,
-.hero-art .ring-two,
-.hero-art .art-panel,
-.hero-art .art-shine,
-.hero-art .art-caption,
-.hero-art .art-index {
-  display: none !important;
-}
-
-.hero-bottom {
   z-index: 3;
+  display: inline-flex;
+  padding: 17px 22px;
+  background: linear-gradient(110deg, #b78b48, #e1c18b);
+  color: #111;
+  border: 0;
+  font-weight: 800;
 }
+
+.hero-cta span {
+  color: #111;
+}
+
+/* Мобильная версия */
+@media (max-width: 700px) {
+  .hero {
+    min-height: 680px;
+    height: calc(100svh - 70px);
+    padding: 55px 0 40px;
+    align-items: flex-start;
+  }
+
+  .hero-copy-wrap {
+    width: 100%;
+    padding-bottom: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(46px, 12vw, 66px);
+  }
+
+  .hero-copy {
+    max-width: 310px;
+    font-size: 12px;
+  }
+
+  .hero-luxury-art {
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-film-image {
+    object-position: center;
+  }
+
+  .hero-car-image {
+    width: 115%;
+    height: 65%;
+    right: -15%;
+    bottom: 0;
+    object-position: right bottom;
+  }
+
+  .hero-luxury-art::after {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(5,6,8,.88) 0%,
+        rgba(5,6,8,.52) 42%,
+        rgba(5,6,8,.08) 100%
+      ),
+      linear-gradient(
+        0deg,
+        rgba(5,6,8,.35),
+        transparent 35%
+      );
+  }
+}
+
