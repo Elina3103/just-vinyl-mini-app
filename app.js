@@ -464,6 +464,20 @@ document.querySelector("#requestButton").addEventListener("click", () => {
 document.querySelector("#managerClose").addEventListener("click", () => {
   managerDialog.close();
 });
+document.querySelector("#copyManagerMessage").addEventListener("click", async () => {
+  const message = managerMessage.value;
+
+  try {
+    await navigator.clipboard.writeText(message);
+    alert("Сообщение скопировано! Теперь вставьте его в Telegram.");
+  } catch (error) {
+    managerMessage.focus();
+    managerMessage.select();
+    managerMessage.setSelectionRange(0, message.length);
+
+    alert("Выделите текст, нажмите «Копировать», затем вставьте его в Telegram.");
+  }
+});
 document.querySelector("#showAllButton").addEventListener("click",()=>{
   selectedCollection="all";activeFilter="all";favoritesOnly=false;productsTitle.textContent="Все коллекции";
   document.querySelectorAll(".filter-chip").forEach(b=>b.classList.toggle("active",b.dataset.filter==="all"));
