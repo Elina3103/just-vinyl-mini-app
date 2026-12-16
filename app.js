@@ -14,40 +14,76 @@ let cart = JSON.parse(localStorage.getItem("justVinylCart") || "[]");
 function saveCart(){
   localStorage.setItem("justVinylCart", JSON.stringify(cart));
 }
+
 function renderCart(){
   const cartItems = document.querySelector("#cartItems");
   const cartTotal = document.querySelector("#cartTotal");
 
+  if(!cartItems || !cartTotal) return;
+
   if(cart.length === 0){
     cartItems.innerHTML = '<p class="cart-empty">Ваша корзина пока пуста</p>';
     cartTotal.textContent = "0";
+    updateCartCount();
     return;
   }
 
   cartItems.innerHTML = cart.map(item => {
     const product = products.find(p => p.id === item.id);
-
     if(!product) return "";
 
     return `
-  <div class="cart-item">
-    <div class="cart-item-info">
-      <strong>${product.name}</strong>
-      <span>${product.article ? "Артикул: " + product.article : "JUST VINYL"}</span>
-    </div>
-
-    <div class="cart-item-controls">
-      <button class="cart-minus" data-id="${item.id}">−</button>
-      <strong>${item.quantity}</strong>
-      <button class="cart-plus" data-id="${item.id}">+</button>
-      <button class="cart-remove" data-id="${item.id}">×</button>
-    </div>
-  </div>
-`;
+      <div class="cart-item">
+        <div class="cart-item-info">
+          <strong>${product.name}</strong>
+          <span>${product.article ? "Артикул: " + product.article : "JUST VINYL"}</span>
+        </div>
+        <div class="cart-item-controls">
+          <button class="cart-minus" data-id="${item.id}">−</button>
+          <strong>${item.quantity}</strong>
+          <button class="cart-plus" data-id="${item.id}">+</button>
+          <button class="cart-remove" data-id="${item.id}">×</button>
+        </div>
+      </div>
+    `;
   }).join("");
 
   cartTotal.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+  cartItems.querySelectorAll(".cart-plus").forEach(button=>{
+    button.addEventListener("click",()=>{
+      const item = cart.find(p => p.id === button.dataset.id);
+      if(item) item.quantity++;
+      saveCart();
+      renderCart();
+      updateCartCount();
+    });
+  });
+
+  cartItems.querySelectorAll(".cart-minus").forEach(button=>{
+    button.addEventListener("click",()=>{
+      const item = cart.find(p => p.id === button.dataset.id);
+      if(item) item.quantity--;
+
+      cart = cart.filter(p => p.quantity > 0);
+      saveCart();
+      renderCart();
+      updateCartCount();
+    });
+  });
+
+  cartItems.querySelectorAll(".cart-remove").forEach(button=>{
+    button.addEventListener("click",()=>{
+      cart = cart.filter(p => p.id !== button.dataset.id);
+      saveCart();
+      renderCart();
+      updateCartCount();
+    });
+  });
+
+  updateCartCount();
 }
+
 const products = [
   {
     id:"formula-gloss",
