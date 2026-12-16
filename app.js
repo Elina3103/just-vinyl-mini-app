@@ -445,11 +445,19 @@ document.querySelector("#dialogClose").addEventListener("click",()=>dialog.close
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
 let currentProductName = "";
 
-document.querySelector("#requestButton").addEventListener("click",()=>{
+document.querySelector("#requestButton").addEventListener("click", async ()=>{
   const productName = document.querySelector("#dialogName").textContent.trim();
-  const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${productName}.`;
-  const url = `https://t.me/just_vinyl?text=${encodeURIComponent(message)}`;
 
+  const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${productName}.`;
+
+  try {
+    await navigator.clipboard.writeText(message);
+  } catch (error) {
+    console.log("Не удалось скопировать сообщение:", error);
+  }
+
+  window.location.href = "https://t.me/just_vinyl";
+});
   window.open(url, "_blank");
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
