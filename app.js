@@ -493,8 +493,8 @@ if (checkoutForm) {
       checkoutDialog.close();
 
     } catch (error) {
-      console.error(error);
-      alert("Не удалось отправить заявку. Попробуйте ещё раз.");
+  console.error(error);
+  alert(error.message || "Ошибка отправки заявки");
     } finally {
       submitButton.disabled = false;
       submitButton.textContent = "ОТПРАВИТЬ ЗАЯВКУ";
