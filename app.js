@@ -446,8 +446,10 @@ dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
 let currentProductName = "";
 
 document.querySelector("#requestButton").addEventListener("click",()=>{
-  const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${currentProductName}.`;
+  const productName = document.querySelector("#dialogName").textContent.trim();
+  const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${productName}.`;
   const url = `https://t.me/just_vinyl?text=${encodeURIComponent(message)}`;
+
   window.open(url, "_blank");
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
