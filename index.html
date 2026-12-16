@@ -206,7 +206,36 @@
     </button>
   </div>
 </dialog>
+<dialog id="checkoutDialog" class="cart-dialog">
+  <button class="dialog-close" id="checkoutClose" aria-label="Закрыть">×</button>
 
+  <p class="eyebrow">JUST VINYL / ORDER</p>
+  <h2>Оформление заявки</h2>
+
+  <p>Оставьте контакты, и менеджер свяжется с вами.</p>
+
+  <form id="checkoutForm">
+    <label for="customerName">Ваше имя</label>
+    <input
+      type="text"
+      id="customerName"
+      placeholder="Как к вам обращаться?"
+      required
+    >
+
+    <label for="customerPhone">Номер телефона</label>
+    <input
+      type="tel"
+      id="customerPhone"
+      placeholder="+7 ___ ___-__-__"
+      required
+    >
+
+    <button type="submit" class="gold-button">
+      ОТПРАВИТЬ ЗАЯВКУ
+    </button>
+  </form>
+</dialog>
 <script type="module" src="app.js"></script>
 
 <button class="floating-cart" id="cartButton" aria-label="Открыть корзину">
