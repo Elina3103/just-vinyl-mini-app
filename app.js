@@ -420,14 +420,21 @@ const cartDialog = document.querySelector("#cartDialog");
 const cartButton = document.querySelector("#cartButton");
 const cartClose = document.querySelector("#cartClose");
 
-cartButton.addEventListener("click", () => {
-  renderCart();
-  cartDialog.showModal();
-});
+console.log("Корзина:", cartDialog);
+console.log("Кнопка:", cartButton);
 
-cartClose.addEventListener("click", () => {
-  cartDialog.close();
-});
+if (cartButton && cartDialog) {
+  cartButton.addEventListener("click", () => {
+    renderCart();
+    cartDialog.showModal();
+  });
+}
+
+if (cartClose && cartDialog) {
+  cartClose.addEventListener("click", () => {
+    cartDialog.close();
+  });
+}
 let selectedCollection="all", activeFilter="all", favorites=new Set(), favoritesOnly=false;
 
 function renderCategories(query=""){
