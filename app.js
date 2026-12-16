@@ -346,6 +346,18 @@ const productGrid=document.querySelector("#productGrid");
 const searchInput=document.querySelector("#searchInput");
 const productsTitle=document.querySelector("#productsTitle");
 const dialog=document.querySelector("#productDialog");
+const cartDialog = document.querySelector("#cartDialog");
+const cartButton = document.querySelector("#cartButton");
+const cartClose = document.querySelector("#cartClose");
+
+cartButton.addEventListener("click", () => {
+  renderCart();
+  cartDialog.showModal();
+});
+
+cartClose.addEventListener("click", () => {
+  cartDialog.close();
+});
 let selectedCollection="all", activeFilter="all", favorites=new Set(), favoritesOnly=false;
 
 function renderCategories(query=""){
