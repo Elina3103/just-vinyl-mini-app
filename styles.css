@@ -365,4 +365,62 @@ body {
 .hero-cta span {
   display: none !important;
 }
+/* JUST VINYL — MANAGER CONTACT WINDOW */
 
+.manager-dialog {
+  width: min(440px, calc(100% - 32px));
+  padding: 38px 30px 30px;
+  background: #171715;
+  color: #f4eee3;
+  border: 1px solid rgba(212, 173, 112, .45);
+  border-radius: 8px;
+  box-shadow: 0 25px 80px rgba(0,0,0,.65);
+  position: relative;
+}
+
+.manager-dialog::backdrop {
+  background: rgba(0,0,0,.78);
+  backdrop-filter: blur(6px);
+}
+
+.manager-dialog h2 {
+  margin: 12px 0 18px;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.manager-dialog p:not(.eyebrow) {
+  color: #b9b2a7;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#managerMessage {
+  display: block;
+  width: 100%;
+  min-height: 105px;
+  margin: 15px 0 22px;
+  padding: 15px;
+  resize: none;
+  background: #22221f;
+  color: #f4eee3;
+  border: 1px solid rgba(212,173,112,.35);
+  border-radius: 5px;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#managerTelegram {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  text-decoration: none;
+  text-align: center;
+}
+
+.manager-dialog .dialog-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+}
