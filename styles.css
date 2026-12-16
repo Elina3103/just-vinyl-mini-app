@@ -579,3 +579,72 @@ max-width: 700px {
 .hero-art .art-index {
   display: none !important;
 }
+/* FULLSCREEN DARK LUXURY HERO */
+
+.hero {
+  min-height: 680px;
+  height: calc(100vh - 70px);
+  padding: 80px 0 50px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-luxury-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  transform: none;
+}
+
+.hero-film-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .8;
+  filter: brightness(.65);
+}
+
+.hero-car-image {
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  object-position: center;
+  opacity: .9;
+  mix-blend-mode: normal;
+}
+
+.hero-luxury-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(8,9,11,.88) 0%,
+    rgba(8,9,11,.55) 42%,
+    rgba(8,9,11,.08) 100%
+  );
+}
+
+.hero-copy-wrap {
+  width: 65%;
+  max-width: 700px;
+  padding: 0 0 30px;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: clamp(52px, 8vw, 100px);
+}
+
+.hero-copy {
+  color: #e0e0e0;
+}
+
+.hero-bottom {
+  z-index: 3;
+}
