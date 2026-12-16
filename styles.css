@@ -612,3 +612,31 @@ body {
 .cart-dialog::backdrop {
   background: rgba(0,0,0,.7);
 }
+#checkoutForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+#checkoutForm label {
+  display: block;
+  margin-top: 8px;
+  font-size: 15px;
+  color: #f5ead7;
+}
+
+#checkoutForm input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 48px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#checkoutForm button {
+  width: 100%;
+  margin-top: 18px;
+}
