@@ -247,6 +247,248 @@ body {
     height: 125px;
   }
 }
+/* JUST VINYL — DARK LUXURY HERO */
 
+.hero-luxury {
+  min-height: 590px;
+  background:
+    radial-gradient(ellipse at 78% 48%, #29231b 0%, transparent 42%),
+    linear-gradient(120deg, #080a0d, #11151a 65%, #080a0d);
+  border-bottom: 1px solid #b78b4840;
+}
+
+.hero-luxury .hero-copy-wrap {
+  width: 55%;
+  z-index: 4;
+}
+
+.hero-luxury h1 {
+  color: #f5f3ef;
+  text-shadow: 0 8px 35px #000;
+}
+
+.hero-luxury h1 em {
+  color: #c4a16a;
+}
+
+.hero-luxury .hero-copy {
+  color: #aeb0b3;
+  max-width: 390px;
+}
+
+.hero-luxury .hero-cta {
+  background: linear-gradient(110deg, #b78b48, #e1c18b);
+  color: #111;
+  border: 0;
+  font-weight: 800;
+  box-shadow: 0 8px 30px #b78b4825;
+}
+
+.hero-luxury .hero-cta span {
+  color: #111;
+}
+
+.hero-luxury .hero-cta:hover {
+  background: #f0d6a5;
+  transform: translateY(-2px);
+}
+
+.hero-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 42px;
+  color: #858990;
+  font-size: 8px;
+  letter-spacing: .15em;
+}
+
+.hero-luxury-art {
+  width: 53%;
+  height: 430px;
+  right: -2%;
+  top: 65px;
+  transform: none;
+  background:
+    radial-gradient(ellipse at 60% 70%, #6a4b2b35, transparent 48%),
+    radial-gradient(ellipse at 45% 30%, #ffffff12, transparent 60%);
+}
+
+.film-orb {
+  position: absolute;
+  width: 78%;
+  height: 55%;
+  top: 5%;
+  left: 15%;
+  transform: rotate(-20deg);
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #555b61,
+    #171b20 25%,
+    #777b80 42%,
+    #15191e 60%,
+    #b78b4840
+  );
+  box-shadow: 0 0 70px #b78b4820, inset 0 0 45px #fff2;
+  overflow: hidden;
+}
+
+.film-sheet {
+  position: absolute;
+  inset: 12% -10%;
+  transform: rotate(8deg);
+  border-radius: 50%;
+  border: 2px solid #ffffff40;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    #ffffff25 42%,
+    transparent 58%,
+    #b78b4830
+  );
+  box-shadow: inset 0 0 30px #fff2;
+}
+
+.film-highlight {
+  position: absolute;
+  width: 80%;
+  height: 2px;
+  top: 45%;
+  left: 10%;
+  transform: rotate(-12deg);
+  background: linear-gradient(90deg, transparent, #fff9, transparent);
+  box-shadow: 0 0 25px #fff9;
+}
+
+.car-scene {
+  position: absolute;
+  width: 100%;
+  height: 48%;
+  bottom: 7%;
+  left: 0;
+  filter: drop-shadow(0 15px 20px #000);
+}
+
+.car-glow {
+  position: absolute;
+  width: 90%;
+  height: 70%;
+  left: 5%;
+  bottom: 0;
+  background: radial-gradient(ellipse, #b78b4830, transparent 70%);
+}
+
+.car-body {
+  position: absolute;
+  width: 88%;
+  height: 42%;
+  left: 6%;
+  bottom: 22%;
+  border-radius: 55% 35% 15% 18%;
+  transform: skewX(-9deg);
+  background: linear-gradient(170deg, #687078, #171b20 35%, #050607 72%, #444950);
+  border-bottom: 2px solid #b78b4880;
+  box-shadow: inset 0 5px 12px #fff3;
+}
+
+.car-roof {
+  position: absolute;
+  width: 43%;
+  height: 38%;
+  left: 30%;
+  bottom: 48%;
+  transform: skewX(-25deg);
+  border-radius: 65% 50% 0 0;
+  background: linear-gradient(145deg, #727981, #11151a 65%);
+}
+
+.car-window {
+  position: absolute;
+  width: 32%;
+  height: 23%;
+  left: 35%;
+  bottom: 50%;
+  transform: skewX(-25deg);
+  background: linear-gradient(130deg, #46505a, #080b0e);
+  border: 1px solid #bfc4ca40;
+}
+
+.car-light {
+  position: absolute;
+  right: 7%;
+  bottom: 42%;
+  width: 12%;
+  height: 3px;
+  background: #f5e2bd;
+  box-shadow: 0 0 16px #fff, 0 0 35px #b78b48;
+  transform: rotate(-5deg);
+}
+
+.car-wheel {
+  position: absolute;
+  width: 13%;
+  aspect-ratio: 1;
+  bottom: 5%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #a5a5a5 0 12%, #17191d 14% 38%, #050607 40% 65%, #777 67% 70%, #08090b 72%);
+  border: 2px solid #8b8b8b;
+  box-shadow: 0 0 12px #000;
+}
+
+.wheel-left { left: 22%; }
+.wheel-right { right: 18%; }
+
+.hero-luxury .art-caption {
+  z-index: 3;
+  color: #e4e0d9;
+}
+
+.hero-luxury .art-index {
+  color: #b78b4870;
+}
+
+.hero-luxury .hero-bottom {
+  color: #858078;
+}
+
+max-width: 700px {
+  .hero-luxury {
+    min-height: 690px;
+    padding-top: 55px;
+    align-items: flex-start;
+  }
+
+  .hero-luxury .hero-copy-wrap {
+    width: 100%;
+    padding-bottom: 0;
+  }
+
+  .hero-luxury h1 {
+    font-size: clamp(46px, 12vw, 66px);
+  }
+
+  .hero-luxury .hero-copy {ax-width: 310px;
+    font-size: 12px;
+  }
+
+  .hero-luxury-art {
+    width: 100%;
+    height: 330px;
+    top: auto;
+    bottom: 35px;
+    right: 0;
+  }
+
+  .hero-benefits {
+    margin-top: 22px;
+    gap: 12px;
+  }
+
+  .hero-luxury .hero-bottom {
+    bottom: 12px;
+    font-size: 7px;
+  }
+}
 
 
