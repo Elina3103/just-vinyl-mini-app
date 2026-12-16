@@ -644,6 +644,34 @@ max-width: 700px {
 .hero-copy {
   color: #e0e0e0;
 }
+/* CLEAN HERO — REMOVE EXTRA DECORATIONS */
+
+.hero::before,
+.hero::after,
+.hero-copy-wrap::before,
+.hero-copy-wrap::after,
+.hero-cta::before,
+.hero-cta::after,
+.hero-cta span::before,
+.hero-cta span::after {
+  content: none !important;
+  display: none !important;
+}
+
+.hero-bottom,
+.hero-benefits {
+  display: none !important;
+}
+
+.hero-art .art-ring,
+.hero-art .ring-one,
+.hero-art .ring-two,
+.hero-art .art-panel,
+.hero-art .art-shine,
+.hero-art .art-caption,
+.hero-art .art-index {
+  display: none !important;
+}
 
 .hero-bottom {
   z-index: 3;
