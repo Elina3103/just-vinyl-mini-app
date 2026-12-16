@@ -514,3 +514,84 @@ body {
   color: #e8c994;
   border-color: #bd9256;
 }
+/* JUST VINYL — FLOATING GOLD CART */
+
+.floating-cart {
+  position: fixed;
+  right: 24px;
+  bottom: 28px;
+  z-index: 9999;
+
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    145deg,
+    #f6dba7 0%,
+    #d9ad69 45%,
+    #a97938 100%
+  );
+
+  border: 1px solid #f7dfb5;
+  box-shadow:
+    0 8px 25px rgba(0,0,0,.35),
+    inset 0 2px 4px rgba(255,255,255,.45);
+
+  cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.floating-cart svg {
+  width: 29px;
+  height: 29px;
+  fill: none;
+  stroke: #21180d;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.floating-cart span {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+
+  min-width: 23px;
+  height: 23px;
+  padding: 0 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #292a25;
+  color: #f2d19b;
+  border: 1px solid #d9ad69;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.floating-cart:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.4);
+}
+
+.floating-cart:active {
+  transform: scale(.94);
+}
+
+@media (max-width: 600px) {
+  .floating-cart {
+    right: 18px;
+    bottom: 22px;
+    width: 62px;
+    height: 62px;
+  }
+}
