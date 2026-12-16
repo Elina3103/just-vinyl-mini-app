@@ -445,28 +445,24 @@ document.querySelector("#dialogClose").addEventListener("click",()=>dialog.close
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
 let currentProductName = "";
 
-document.querySelector("#requestButton").addEventListener("click", ()=>{
+const managerDialog = document.querySelector("#managerDialog");
+const managerMessage = document.querySelector("#managerMessage");
+
+document.querySelector("#requestButton").addEventListener("click", () => {
   const productName = document.querySelector("#dialogName").textContent.trim();
 
   const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${productName}.`;
 
-  const textarea = document.createElement("textarea");
-  textarea.value = message;
-  textarea.style.position = "fixed";
-  textarea.style.left = "-9999px";
+  managerMessage.value = message;
 
-  document.body.appendChild(textarea);
-  textarea.select();
-  textarea.setSelectionRange(0, message.length);
+  document.querySelector("#managerTelegram").href =
+    `https://t.me/just_vinyl_Elina?text=${encodeURIComponent(message)}`;
 
-  const copied = document.execCommand("copy");
-  textarea.remove();
+  managerDialog.showModal();
+});
 
-  if (copied) {
-    window.location.href = "https://t.me/just_vinyl";
-  } else {
-    alert("Не удалось скопировать сообщение. Попробуйте ещё раз.");
-  }
+document.querySelector("#managerClose").addEventListener("click", () => {
+  managerDialog.close();
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
   selectedCollection="all";activeFilter="all";favoritesOnly=false;productsTitle.textContent="Все коллекции";
