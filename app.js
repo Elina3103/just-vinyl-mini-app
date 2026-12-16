@@ -14,6 +14,15 @@ let cart = JSON.parse(localStorage.getItem("justVinylCart") || "[]");
 function saveCart(){
   localStorage.setItem("justVinylCart", JSON.stringify(cart));
 }
+function updateCartCount(){
+  const cartCount = document.querySelector("#cartCount");
+
+  if(!cartCount) return;
+
+  const total = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+  cartCount.textContent = total;
+}
 
 function renderCart(){
   const cartItems = document.querySelector("#cartItems");
