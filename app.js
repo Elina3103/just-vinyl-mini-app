@@ -431,7 +431,39 @@ const cartClose = document.querySelector("#cartClose");
 const checkoutDialog = document.querySelector("#checkoutDialog");
 const checkoutButton = document.querySelector("#checkoutButton");
 const checkoutClose = document.querySelector("#checkoutClose");
+const checkoutForm = document.querySelector("#checkoutForm");
 
+if (checkoutForm) {
+  checkoutForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const name = document.querySelector("#customerName").value.trim();
+    const phone = document.querySelector("#customerPhone").value.trim();
+
+    const items = cart.map(item => {
+      const product = products.find(p => p.id === item.id);
+
+      return product
+        ? `${product.name} — ${item.quantity} рул.`
+        : "";
+    }).filter(Boolean);
+
+    const message =
+      `НОВАЯ ЗАЯВКА JUST VINYL\n\n` +
+      `Имя: ${name}\n` +
+      `Телефон: ${phone}\n\n` +
+      `ЗАКАЗ:\n${items.join("\n")}\n\n` +
+      `Всего рулонов: ${cart.reduce((sum, item) => sum + item.quantity, 0)}`;
+
+    try {
+      await navigator.clipboard.writeText(message);
+      alert("Заявка подготовлена! Сообщение скопировано. Вставьте его в чат менеджера Telegram.");
+      window.open("https://t.me/just_vinyl_Elina", "_blank");
+    } catch (error) {
+      alert("Не удалось скопировать сообщение. Попробуйте ещё раз.");
+    }
+  });
+}
 if (checkoutButton && checkoutDialog) {
   checkoutButton.addEventListener("click", () => {
     cartDialog.close();
