@@ -428,7 +428,22 @@ const dialog=document.querySelector("#productDialog");
 const cartDialog = document.querySelector("#cartDialog");
 const cartButton = document.querySelector("#cartButton");
 const cartClose = document.querySelector("#cartClose");
+const checkoutDialog = document.querySelector("#checkoutDialog");
+const checkoutButton = document.querySelector("#checkoutButton");
+const checkoutClose = document.querySelector("#checkoutClose");
 
+if (checkoutButton && checkoutDialog) {
+  checkoutButton.addEventListener("click", () => {
+    cartDialog.close();
+    checkoutDialog.showModal();
+  });
+}
+
+if (checkoutClose && checkoutDialog) {
+  checkoutClose.addEventListener("click", () => {
+    checkoutDialog.close();
+  });
+}
 if (cartButton && cartDialog) {
   cartButton.addEventListener("click", () => {
     renderCart();
