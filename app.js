@@ -394,7 +394,9 @@ function renderProducts(){
 }
 
 function openProduct(p){
+
   if(!p)return;
+  currentProductName = p.name;
 
   document.querySelector("#dialogCollection").textContent=
     collections.find(c=>c.id===p.collection)?.name||"JUST VINYL";
@@ -441,11 +443,12 @@ function updateFavorites(){
 
 document.querySelector("#dialogClose").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
+let currentProductName = "";
+
 document.querySelector("#requestButton").addEventListener("click",()=>{
-  const tg=window.Telegram?.WebApp;
-  const message="Здравствуйте! Хочу уточнить наличие плёнки: "+document.querySelector("#dialogName").textContent;
-  if(tg?.showAlert)tg.showAlert("Свяжитесь с менеджером Just Vinyl, чтобы уточнить наличие. Контакт добавим после согласования.");
-  else alert(message+"\nКонтакт менеджера добавим после согласования.");
+  const message = `Здравствуйте! Подскажите, пожалуйста, наличие плёнки ${currentProductName}.`;
+  const url = `https://t.me/just_vinyl?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank");
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
   selectedCollection="all";activeFilter="all";favoritesOnly=false;productsTitle.textContent="Все коллекции";
