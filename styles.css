@@ -443,3 +443,35 @@ body {
   background: rgba(0, 0, 0, .78);
   backdrop-filter: blur(6px);
 }
+/* MANAGER MESSAGE COPY BUTTON */
+
+.copy-message-button {
+  display: flex;
+  width: 100%;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin: -10px 0 20px;
+  padding: 12px 18px;
+
+  background: linear-gradient(180deg, #34332f, #22211e);
+  color: #e6c58e;
+  border: 1px solid rgba(212, 173, 112, .55);
+  border-radius: 5px;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+
+  box-shadow:
+    0 4px 12px rgba(0,0,0,.3),
+    inset 0 1px 0 rgba(255,255,255,.08);
+
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.copy-message-button:active {
+  transform: translateY(2px);
+  background: #171715;
+}
