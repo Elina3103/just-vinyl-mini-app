@@ -9,6 +9,11 @@ const collections = [
 ];
 
 // Демонстрационные позиции. Перед публикацией ассортимент и характеристики нужно сверить с каталогами поставщиков.
+let cart = JSON.parse(localStorage.getItem("justVinylCart") || "[]");
+
+function saveCart(){
+  localStorage.setItem("justVinylCart", JSON.stringify(cart));
+}
 const products = [
   {
     id:"formula-gloss",
