@@ -490,5 +490,53 @@ max-width: 700px {
     font-size: 7px;
   }
 }
+/* JUST VINYL — REAL PHOTO HERO */
 
+.hero-luxury-art {
+  position: absolute;
+  width: 52%;
+  height: 440px;
+  right: -2%;
+  top: 35px;
+  overflow: hidden;
+  background: #101113;
+  transform: none;
+}
+
+.hero-film-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .72;
+  filter: contrast(1.15) brightness(.65);
+}
+
+.hero-car-image {
+  position: absolute;
+  width: 110%;
+  height: 88%;
+  right: -8%;
+  bottom: -2%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: contrast(1.08) brightness(.85);
+  mix-blend-mode: screen;
+}
+
+.hero-luxury-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #101113 0%, transparent 38%),
+    linear-gradient(0deg, #101113 0%, transparent 35%);
+  pointer-events: none;
+}
+
+.hero-luxury-art .art-caption,
+.hero-luxury-art .art-index {
+  z-index: 2;
+}
 
