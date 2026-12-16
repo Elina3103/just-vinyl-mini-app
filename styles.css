@@ -241,3 +241,74 @@ body {
     height: 125px;
   }
 }
+
+/* JUST VINYL — PHOTO HERO FIX */
+
+.hero-luxury-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  transform: none;
+}
+
+.hero-film-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .85;
+}
+
+.hero-car-image {
+  position: absolute;
+  z-index: 1;
+  width: 85%;
+  height: 100%;
+  right: -5%;
+  bottom: 0;
+  object-fit: contain;
+  object-position: right center;
+  opacity: 1;
+  mix-blend-mode: normal;
+}
+
+.hero-luxury-art::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5,6,8,.9),
+    rgba(5,6,8,.45) 45%,
+    transparent 100%
+  );
+}
+
+.hero-copy-wrap {
+  position: relative;
+  z-index: 5;
+  width: 58%;
+}
+
+@media (max-width: 700px) {
+  .hero-luxury-art {
+    width: 100%;
+  }
+
+  .hero-car-image {
+    width: 115%;
+    height: 65%;
+    right: -15%;
+    object-position: right bottom;
+  }
+
+  .hero-copy-wrap {
+    width: 100%;
+  }
+}
+
