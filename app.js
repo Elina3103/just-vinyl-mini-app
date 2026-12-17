@@ -1486,9 +1486,11 @@ button.classList.add("is-added");
 
 
 function renderProducts(){
-  let list=products.filter(p=>(selectedCollection==="all"||p.collection===selectedCollection)&&(activeFilter==="all"||p.type===activeFilter)&&(!favoritesOnly||favorites.has(p.id)));
-  productGrid.innerHTML=list.length?list.map(productCard).join(""):'<div class="empty-state">Пока нет позиций для отображения. Добавим проверенный ассортимент и фотографии на следующем этапе.</div>';
-  bindProductCards();
+  let list=products.filter(p=>
+  (selectedCollection==="all"||p.collection===selectedCollection)&&
+  (activeFilter==="all"||p.finish===activeFilter)&&
+  (!favoritesOnly||favorites.has(p.id))
+);
 }
 
 function openProduct(p){
