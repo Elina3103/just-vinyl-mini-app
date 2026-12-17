@@ -1424,14 +1424,26 @@ function renderCategories(query=""){
 }
 
 
+
 function productCard(p){
   const c=collections.find(x=>x.id===p.collection);
+
+  const finishNames={
+    "Глянцевая":"ГЛЯНЕЦ",
+    "Матовая":"МАТ",
+    "Сатиновая":"САТИН",
+    "Металлик":"МЕТАЛЛИК",
+    "Хамелеон":"ХАМЕЛЕОН",
+    "Хром":"ХРОМ"
+  };
+
+  const finishName=finishNames[p.finish] || "ЗАЩИТНАЯ";
 
   return `<article class="product-card" data-id="${p.id}">
     <div class="product-visual finish-${p.type}">
       ${p.image
         ? `<img class="product-image" src="${p.image}" alt="${p.name}" loading="lazy">`
-        : `<span class="visual-code">${c?.number || "00"} / ${p.type.toUpperCase()}</span>
+        : `<span class="visual-code">${c?.number || "00"} / ${finishName}</span>
            <span class="visual-wordmark">JV</span>
            <span class="visual-corner">MATERIAL
 PREVIEW</span>`
@@ -1440,13 +1452,15 @@ PREVIEW</span>`
     <div class="product-info">
       <small>${c?.name || "COLLECTION"}</small>
       <h3>${p.name}</h3>
-      <p>${p.article ? "Артикул: "+p.article+" · " : ""}${p.type==="gloss"?"Глянец":p.type==="matte"?"Матовая":p.type==="color"?"Цветная":"Защитная"} <span>·</span> Подробнее ↗</p>
+      <span class="finish-label">${finishName}</span>
+      <p>${p.article ? "Артикул: "+p.article+" · " : ""}${p.finish || "Защитная поверхность"} <span>·</span> Подробнее ↗</p>
       <button class="add-to-cart-button" data-cart-id="${p.id}" type="button">
         В КОРЗИНУ <span>+</span>
       </button>
     </div>
   </article>`;
 }
+
 
 
 
