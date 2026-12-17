@@ -24,7 +24,24 @@ export default async function handler(req, res) {
 
     const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
 const chatId = process.env.TELEGRAM_CHAT_ID?.trim();
+const checkResponse = await fetch(
+  `https://api.telegram.org/bot${token}/getMe`
+);
 
+const checkResult = await checkResponse.json();
+
+console.log("BOT CHECK:", checkResult.ok
+  ? { ok: true, username: checkResult.result.username }
+  : {
+      ok: false,
+      error_code: checkResult.error_code,
+      description: checkResult.description,
+      tokenExists: Boolean(token),
+      tokenLength: token?.length,
+      tokenFormat: /^\d+:.+$/.test(token || ""),
+      hasWhitespace: /\s/.test(token || "")
+    }
+);
 const response = await fetch(
   `https://api.telegram.org/bot${token}/sendMessage`,
   {
