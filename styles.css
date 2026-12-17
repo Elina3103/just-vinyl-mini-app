@@ -640,3 +640,22 @@ body {
   width: 100%;
   margin-top: 18px;
 }
+
+/* JUST VINYL — FINISH LABELS */
+
+.finish-label {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin: 8px 0 4px;
+  padding: 6px 11px;
+  border: 1px solid rgba(120, 145, 130, 0.35);
+  border-radius: 30px;
+  background: rgba(120, 145, 130, 0.10);
+  color: var(--ink);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  line-height: 1;
+  text-transform: uppercase;
+}
