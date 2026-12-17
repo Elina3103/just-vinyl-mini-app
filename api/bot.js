@@ -56,11 +56,7 @@ export default async function handler(req, res) {
 
     if (callback) {
       const chatId = callback.message.chat.id;
-      console.log("CHAT INFO:", JSON.stringify({
-  id: message.chat.id,
-  type: message.chat.type,
-  title: message.chat.title
-}));
+      
       const data = callback.data;
 
       await fetch(`${api}/answerCallbackQuery`, {
