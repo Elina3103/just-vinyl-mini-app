@@ -97,7 +97,14 @@ export default async function handler(req, res) {
     if (message) {
       const chatId = message.chat.id;
       const text = message.text || "";
+    if (text === "/chatid") {
+      await sendMessage(
+    chatId,
+    `ID этого чата: ${chatId}`
+  );
 
+     return res.status(200).json({ ok: true });
+}
       if (text === "/start" || text === "/menu") {
         await sendMessage(
           chatId,
