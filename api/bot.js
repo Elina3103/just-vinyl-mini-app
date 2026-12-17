@@ -90,11 +90,37 @@ export default async function handler(req, res) {
           "ℹ️ JUST VINYL — помощник по выбору защитных плёнок.\n\nВыберите нужный раздел в меню."
       };
 
-      await sendMessage(
-        chatId,
-        responses[data] || "Выберите нужный раздел:",
-        menu
-      );
+      if (data === "stock") {
+  await sendMessage(
+    chatId,
+    "🔎 Напишите название плёнки, наличие которой хотите узнать.\n\nОтветьте на это сообщение, указав название продукции.",
+    {
+      force_reply: true,
+      selective: true
+    }
+  );
+
+  return res.status(200).json({ ok: true });
+}
+
+if (data === "stock") {
+  await sendMessage(
+    chatId,
+    "🔎 Напишите название плёнки, наличие которой хотите узнать.\n\nОтветьте на это сообщение, указав название продукции.",
+    {
+      force_reply: true,
+      selective: true
+    }
+  );
+
+  return res.status(200).json({ ok: true });
+}
+
+await sendMessage(
+  chatId,
+  responses[data] || "Выберите нужный раздел:",
+  menu
+);
 
       return res.status(200).json({ ok: true });
     }
