@@ -1591,7 +1591,11 @@ document.querySelector("#showAllButton").addEventListener("click",()=>{
   renderCategories(searchInput.value);renderProducts();updateFavorites();
 });
 document.querySelectorAll(".filter-chip").forEach(btn=>btn.addEventListener("click",()=>{
-  activeFilter=btn.dataset.filter;document.querySelectorAll(".filter-chip").forEach(b=>b.classList.toggle("active",b===btn));renderProducts();
+  activeFilter=btn.dataset.filter;
+  document.querySelectorAll(".filter-chip").forEach(b=>
+    b.classList.toggle("active",b===btn)
+  );
+  renderProducts();
 }));
 searchInput.addEventListener("input",()=>{
   const q=searchInput.value.toLowerCase().trim();renderCategories(q);
