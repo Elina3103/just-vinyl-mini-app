@@ -7,7 +7,7 @@ export default async function handler(req, res) {
   }
 
   const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
-
+  const managerChatId = process.env.TELEGRAM_MANAGER_CHAT_ID?.trim();
   if (!token) {
     return res.status(500).json({
       error: "Bot token is missing"
