@@ -39,10 +39,10 @@ export default async function handler(req, res) {
     const result = await response.json();
 
     if (!result.ok) {
-      return res.status(500).json({
-        error: "Telegram не принял заявку"
-      });
-    }
+  return res.status(500).json({
+    error: result.description || "Telegram не принял заявку"
+  });
+}
 
     return res.status(200).json({
       success: true
