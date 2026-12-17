@@ -24,6 +24,7 @@ export default async function handler(req, res) {
 
     const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
 const chatId = process.env.TELEGRAM_CHAT_ID?.trim();
+const managerChatId = process.env.TELEGRAM_MANAGER_CHAT_ID?.trim();
 const checkResponse = await fetch(
   `https://api.telegram.org/bot${token}/getMe`
 );
