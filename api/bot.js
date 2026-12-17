@@ -102,6 +102,9 @@ export default async function handler(req, res) {
     if (message) {
       const chatId = message.chat.id;
       const text = message.text || "";
+      if (message.chat.type !== "private") {
+  return res.status(200).json({ ok: true });
+}
     if (text === "/chatid") {
       await sendMessage(
     chatId,
