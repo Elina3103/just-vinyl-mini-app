@@ -22,21 +22,26 @@ export default async function handler(req, res) {
       `ЗАКАЗ:\n${items.join("\n")}\n\n` +
       `Всего рулонов: ${total}`;
 
-    const response = await fetch(
-      `https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          chat_id: process.env.TELEGRAM_CHAT_ID,
-          text: message
-        })
-      }
-    );
+    const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
+const chatId = process.env.TELEGRAM_CHAT_ID?.trim();
 
-    const result = await response.json();
+const response = await fetch(
+  `https://api.telegram.org/bot${token}/sendMessage`,
+  {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      chat_id: chatId,
+      text: message
+    })
+  }
+);
+
+const result = await response.json();
+
+console.log("Telegram response:", result);
 
     if (!result.ok) {
   return res.status(500).json({
