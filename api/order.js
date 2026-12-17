@@ -61,10 +61,35 @@ const result = await response.json();
 
 console.log("Telegram response:", result);
 
-    if (!result.ok) {
+if (!result.ok) {
   return res.status(500).json({
     error: result.description || "Telegram не принял заявку"
   });
+}
+
+// Отправляем копию заявки в группу менеджеров
+if (managerChatId) {
+  const managerResponse = await fetch(
+    `https://api.telegram.org/bot${token}/sendMessage`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        chat_id: managerChatId,
+        text: `🛍 НОВАЯ ЗАЯВКА С САЙТА JUST VINYL\n\n${message}`
+      })
+    }
+  );
+
+  const managerResult = await managerResponse.json();
+
+  console.log("Manager group response:", managerResult);
+
+  if (!managerResult.ok) {
+    console.error("Ошибка отправки в группу:", managerResult);
+  }
 }
 
     return res.status(200).json({
