@@ -139,6 +139,26 @@ await sendMessage(
 
      return res.status(200).json({ ok: true });
 }
+if (
+  message.reply_to_message?.text?.includes("Напишите название плёнки")
+  && text.trim()
+) {
+  const customer = message.from.username
+    ? `@${message.from.username}`
+    : `${message.from.first_name || "Клиент"}`;
+
+  await sendMessage(
+    managerChatId,
+    `🔎 НОВЫЙ ЗАПРОС О НАЛИЧИИ\n\nКлиент: ${customer}\nНазвание плёнки: ${text}\nID клиента: ${chatId}`
+  );
+
+  await sendMessage(
+    chatId,
+    "✅ Ваш запрос передан менеджерам JUST VINYL!\n\nМы уточним наличие и свяжемся с вами."
+  );
+
+  return res.status(200).json({ ok: true });
+}
       if (text === "/start" || text === "/menu") {
         await sendMessage(
           chatId,
