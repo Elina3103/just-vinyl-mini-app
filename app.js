@@ -1669,7 +1669,10 @@ searchInput.addEventListener("input",()=>{
   const q=searchInput.value.toLowerCase().trim();renderCategories(q);
   if(q){
     selectedCollection="all";favoritesOnly=false;productsTitle.textContent="Результаты поиска";
-    const found=products.filter(p=>(p.name+" "+p.description+" "+(collections.find(c=>c.id===p.collection)?.name||"")).toLowerCase().includes(q));
+    const found=products.filter(p=>
+  (p.name+" "+p.description+" "+(collections.find(c=>c.id===p.collection)?.name||"")).toLowerCase().includes(q)&&
+  (activeColor==="all"||getProductColorGroup(p)===activeColor)
+);
     productGrid.innerHTML=found.length?found.map(productCard).join(""):'<div class="empty-state">Ничего не найдено.</div>';bindProductCards();
   }else{productsTitle.textContent="Все коллекции";renderProducts();}
 });
