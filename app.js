@@ -1536,9 +1536,10 @@ function renderProducts(){
   let list=products.filter(p=>
     (selectedCollection==="all"||p.collection===selectedCollection)&&
     (activeFilter==="all"||p.finish===activeFilter)&&
+    (activeColor==="all"||getProductColorGroup(p)===activeColor)&&
     (!favoritesOnly||favorites.has(p.id))
   );
-(activeColor==="all"||getProductColorGroup(p)===activeColor)&&
+
   productGrid.innerHTML=list.length
     ?list.map(productCard).join("")
     :'<div class="empty-state">Пока нет позиций для отображения.</div>';
