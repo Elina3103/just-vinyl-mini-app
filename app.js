@@ -1538,7 +1538,7 @@ function renderProducts(){
     (activeFilter==="all"||p.finish===activeFilter)&&
     (!favoritesOnly||favorites.has(p.id))
   );
-
+(activeColor==="all"||getProductColorGroup(p)===activeColor)&&
   productGrid.innerHTML=list.length
     ?list.map(productCard).join("")
     :'<div class="empty-state">Пока нет позиций для отображения.</div>';
