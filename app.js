@@ -1402,7 +1402,39 @@ if (cartClose && cartDialog) {
     cartDialog.close();
   });
 }
-let selectedCollection="all", activeFilter="all", favorites=new Set(), favoritesOnly=false;
+let selectedCollection="all",
+    activeFilter="all",
+    activeColor="all",
+    favorites=new Set(),
+    favoritesOnly=false;
+
+function getProductColorGroup(p){
+  const color = ((p.color || "") + " " + (p.name || "")).toLowerCase();
+
+  const colorGroups = {
+    black: ["black"],
+    white: ["white"],
+    gray: ["gray", "grey", "silver", "charcoal"],
+    red: ["red", "crimson", "burgundy"],
+    pink: ["pink", "rose", "peach"],
+    orange: ["orange"],
+    yellow: ["yellow", "gold"],
+    green: ["green", "forest", "emerald", "jade"],
+    blue: ["blue", "azure"],
+    purple: ["purple", "violet", "plum", "mauve"],
+    brown: ["brown", "bronze", "sand", "beige"]
+  };
+
+  if(p.type !== "color") return "";
+
+  for(const [group, words] of Object.entries(colorGroups)){
+    if(words.some(word => color.includes(word))){
+      return group;
+    }
+  }
+
+  return "";
+}
 
 function renderCategories(query=""){
   const q=query.toLowerCase().trim();
