@@ -291,7 +291,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5307T",
   color:"Audi Sky Grey",
-  finish:"Глянцевая",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3836-3362-4035-b032-316430653330/6b978824b21df2f61120013e4ca6a3e6.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
