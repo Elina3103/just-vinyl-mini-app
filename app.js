@@ -1639,7 +1639,7 @@ document.querySelector("#copyManagerMessage").addEventListener("click", async ()
   }
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
-  selectedCollection="all";activeFilter="all";favoritesOnly=false;productsTitle.textContent="Все коллекции";
+  selectedCollection="all";activeFilter="all";activeColor="all";favoritesOnly=false;
   document.querySelectorAll(".filter-chip").forEach(b=>b.classList.toggle("active",b.dataset.filter==="all"));
   renderCategories(searchInput.value);renderProducts();updateFavorites();
 });
