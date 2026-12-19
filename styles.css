@@ -659,3 +659,108 @@ body {
   line-height: 1;
   text-transform: uppercase;
 }
+/* JUST VINYL — COLOR FILTERS */
+
+.color-filter-section {
+  margin: 24px 0 30px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.color-filter-title {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 17px;
+}
+
+.color-filter-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 19px;
+  overflow-x: auto;
+  padding: 5px 3px 12px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.color-filter {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--muted);
+  transition: transform .25s ease;
+}
+
+.color-filter:hover {
+  transform: translateY(-3px);
+}
+
+.color-filter small {
+  font-size: 10px;
+  white-space: nowrap;
+  letter-spacing: .2px;
+}
+
+.color-dot {
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  background: var(--swatch);
+  border: 1px solid rgba(0,0,0,.12);
+  box-shadow:
+    inset 0 2px 3px rgba(255,255,255,.35),
+    0 3px 7px rgba(0,0,0,.10);
+  transition: .25s ease;
+}
+
+.color-filter.active .color-dot {
+  outline: 1px solid var(--ink);
+  outline-offset: 4px;
+  transform: scale(1.08);
+}
+
+.color-filter.active small {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.all-colors {
+  background: conic-gradient(
+    #171717,
+    #b52832,
+    #e8c33d,
+    #426b50,
+    #345c9b,
+    #76518e,
+    #171717
+  );
+}
+
+.color-filter:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+  .color-filter-section {
+    margin: 18px 0 24px;
+  }
+
+  .color-filter-row {
+    gap: 17px;
+  }
+
+  .color-dot {
+    width: 29px;
+    height: 29px;
+  }
+}
