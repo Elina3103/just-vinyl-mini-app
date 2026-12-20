@@ -143,7 +143,7 @@ const products = [
     type:"matte",
     article:"",
     color:"",
-    finish:"Сатиновая",
+    finish:"Сатин",
     thickness:"",
     roll:"",
     material:"PPF",
@@ -208,7 +208,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5507S",
   color:"Nardo Gray",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6261-3833-4162-b432-336663373835/be55db789e3b55bf7c1c4afce94ad795.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -220,7 +220,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5504K",
   color:"Khaki Green",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6535-3437-4661-b939-326462633831/804dc2d1874af429034cba465bedb18a.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -232,7 +232,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5502Y",
   color:"NIO Cloud Yellow",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3739-3461-4330-b064-633630646562/3a158515868cb5faae59e59228f9c292.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -244,7 +244,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5513W",
   color:"Oolong Milk Tea Pink",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3134-3463-4565-b436-386130373134/034c7d44936c696c2ea8ac6af21541c7.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -256,7 +256,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5504X",
   color:"Porsche Acidic Green",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3865-6333-4564-a362-396361333130/bd22989ff0367f644d593b4341649c22.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -268,7 +268,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5509",
   color:"Pure White",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6330-3438-4862-a165-633733386362/352069cfa45075917f525fe8b3dedfbc.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -280,7 +280,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5502L",
   color:"Sahara Yellow",
-  finish:"Глянцевая",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6635-3231-4962-b262-616639326466/8a5af039b45e8896f981294f5fd9b1e0.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -292,7 +292,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5307T",
   color:"Audi Sky Grey",
-  finish:"Глянцевый Металлик",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3836-3362-4035-b032-316430653330/6b978824b21df2f61120013e4ca6a3e6.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -304,7 +304,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5305X",
   color:"Aurora Shadow Blue",
-  finish:"Глянцевый Металлик",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6330-3564-4232-b338-333162343135/925133e422502991a981a4fa3bf0c9a0.png",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -316,7 +316,7 @@ const products = [
   type:"color",
   article:"CLS-TPU213",
   color:"Berry",
-  finish:"Глянцевый Металлик",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6365-6237-4161-b862-656530623135/c79d086c748c460f0c82c73b88666510.png",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -328,7 +328,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5305B",
   color:"Byron Bay Blue",
-  finish:"Глянцевый Металлик",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3430-6333-4635-b664-666265616330/19b687f43c49ceba05101c63525e954a.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -340,7 +340,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5304",
   color:"Dark Green Pearl",
-  finish:"Глянцевый Металлик",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6531-3530-4436-b035-353161393835/12fe5874485c33b55620b24ac004997c.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -352,7 +352,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5306",
   color:"Iron Oxide Black",
-  finish:"Глянцевый Металлик",
+  finish:"Металлик",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3365-3032-4532-a531-653565383034/b6031d3c43a90deb87c31a91478bfca9.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -364,7 +364,7 @@ const products = [
   type:"color",
   article:"CLS-TPU8604Y",
   color:"Jade Hairpin Charm Gold",
-  finish:"Глянцевый Хамелеон",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6134-6234-4637-b564-636439316633/d8056f30397829ac1908c48efc0e8540.png",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
@@ -376,7 +376,7 @@ const products = [
   type:"color",
   article:"CLS-TPU5507Q",
   color:"Limerock Grey",
-  finish:"Глянцевый Хамелеон",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6537-3532-4164-a161-353063626532/efcfb6f0a38cbe5ce15ad9920af109fd.jpg",
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
