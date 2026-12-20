@@ -1410,26 +1410,29 @@ let selectedCollection="all",
 
 
 function getProductColorGroup(p){
-  const color = ((p.color || "") + " " + (p.name || "")).toLowerCase();
-  const finish = (p.finish || "").toLowerCase();
+  const color = (
+    (p.color || "") + " " +
+    (p.name || "") + " " +
+    (p.finish || "") + " " +
+    (p.description || "")
+  ).toLowerCase();
 
-  // Прозрачные плёнки
+  if (
+    color.includes("хамелеон") ||
+    color.includes("chameleon")
+  ){
+    return "chameleon";
+  }
+
   if (
     color.includes("прозрач") ||
     color.includes("transparent") ||
     color.includes("clear")
-  ) {
+  ){
     return "transparent";
   }
 
-  // Хамелеоны — теперь цветовая категория
-  if (
-    finish.includes("хамелеон") ||
-    color.includes("хамелеон") ||
-    color.includes("chameleon")
-  ) {
-    return "chameleon";
-  }
+  if(p.type !== "color") return "";
 
   const colorGroups = {
     black: ["black"],
@@ -1444,8 +1447,6 @@ function getProductColorGroup(p){
     purple: ["purple", "violet", "plum", "mauve"],
     brown: ["brown", "bronze", "sand", "beige"]
   };
-
-  if(p.type !== "color") return "";
 
   for(const [group, words] of Object.entries(colorGroups)){
     if(words.some(word => color.includes(word))){
