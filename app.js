@@ -1408,8 +1408,28 @@ let selectedCollection="all",
     favorites=new Set(),
     favoritesOnly=false;
 
+
 function getProductColorGroup(p){
   const color = ((p.color || "") + " " + (p.name || "")).toLowerCase();
+  const finish = (p.finish || "").toLowerCase();
+
+  // Прозрачные плёнки
+  if (
+    color.includes("прозрач") ||
+    color.includes("transparent") ||
+    color.includes("clear")
+  ) {
+    return "transparent";
+  }
+
+  // Хамелеоны — теперь цветовая категория
+  if (
+    finish.includes("хамелеон") ||
+    color.includes("хамелеон") ||
+    color.includes("chameleon")
+  ) {
+    return "chameleon";
+  }
 
   const colorGroups = {
     black: ["black"],
@@ -1432,6 +1452,18 @@ function getProductColorGroup(p){
       return group;
     }
   }
+
+  return "";
+}
+
+function getProductFinishGroup(p){
+  const finish = (p.finish || "").toLowerCase();
+
+  if(finish.includes("хром")) return "chrome";
+  if(finish.includes("металлик")) return "metallic";
+  if(finish.includes("сатин")) return "satin";
+  if(finish.includes("мат")) return "matte";
+  if(finish.includes("глянец")) return "gloss";
 
   return "";
 }
