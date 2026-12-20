@@ -1564,20 +1564,22 @@ button.classList.add("is-added");
 
 
 
+
 function renderProducts(){
-  let list=products.filter(p=>
-    (selectedCollection==="all"||p.collection===selectedCollection)&&
-    (activeFilter==="all"||p.finish===activeFilter)&&
-    (activeColor==="all"||getProductColorGroup(p)===activeColor)&&
-    (!favoritesOnly||favorites.has(p.id))
+  let list = products.filter(p =>
+    (selectedCollection === "all" || p.collection === selectedCollection) &&
+    (activeFilter === "all" || getProductFinishGroup(p) === activeFilter) &&
+    (activeColor === "all" || getProductColorGroup(p) === activeColor) &&
+    (!favoritesOnly || favorites.has(p.id))
   );
 
-  productGrid.innerHTML=list.length
-    ?list.map(productCard).join("")
-    :'<div class="empty-state">Пока нет позиций для отображения.</div>';
+  productGrid.innerHTML = list.length
+    ? list.map(productCard).join("")
+    : '<div class="empty-state">Пока нет позиций для отображения.</div>';
 
   bindProductCards();
 }
+
 
 function openProduct(p){
 
