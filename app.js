@@ -1564,7 +1564,23 @@ button.classList.add("is-added");
 }
 
 
+function matchesProductFinish(p, filter){
+  if(filter === "all") return true;
 
+  const finish = (p.finish || "").toLowerCase();
+
+  const finishGroups = {
+    gloss: ["глянец", "глянцев"],
+    matte: ["мат"],
+    satin: ["сатин"],
+    metallic: ["металлик"],
+    chrome: ["хром"]
+  };
+
+  const words = finishGroups[filter] || [];
+
+  return words.some(word => finish.includes(word));
+}
 
 function renderProducts(){
   let list = products.filter(p =>
