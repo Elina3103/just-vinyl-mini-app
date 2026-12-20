@@ -1584,9 +1584,14 @@ function matchesProductFinish(p, filter){
 
 function renderProducts(){
   let list = products.filter(p =>
-    (selectedCollection === "all" || p.collection === selectedCollection) &&
-    (activeFilter === "all" || getProductFinishGroup(p) === activeFilter) &&
-    (activeColor === "all" || getProductColorGroup(p) === activeColor) &&
+    (selectedCollection === "all" ||
+      p.collection === selectedCollection) &&
+
+    matchesProductFinish(p, activeFilter) &&
+
+    (activeColor === "all" ||
+      getProductColorGroup(p) === activeColor) &&
+
     (!favoritesOnly || favorites.has(p.id))
   );
 
