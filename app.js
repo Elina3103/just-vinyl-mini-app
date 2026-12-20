@@ -1696,9 +1696,26 @@ document.querySelector("#copyManagerMessage").addEventListener("click", async ()
   }
 });
 document.querySelector("#showAllButton").addEventListener("click",()=>{
-  selectedCollection="all";activeFilter="all";activeColor="all";favoritesOnly=false;
-  document.querySelectorAll(".filter-chip").forEach(b=>b.classList.toggle("active",b.dataset.filter==="all"));
-  renderCategories(searchInput.value);renderProducts();updateFavorites();
+  selectedCollection = "all";
+  activeFilter = "all";
+  activeColor = "all";
+  favoritesOnly = false;
+
+  document.querySelectorAll(".filter-chip").forEach(b=>{
+    b.classList.toggle("active", b.dataset.filter === "all");
+  });
+
+  const colorFilterRow = document.querySelector("#colorFilterRow");
+
+  if(colorFilterRow){
+    colorFilterRow.querySelectorAll(".color-filter").forEach(b=>{
+      b.classList.toggle("active", b.dataset.color === "all");
+    });
+  }
+
+  renderCategories(searchInput.value);
+  renderProducts();
+  updateFavorites();
 });
 
 document.querySelectorAll(".filter-chip").forEach(btn=>{
@@ -1713,28 +1730,6 @@ document.querySelectorAll(".filter-chip").forEach(btn=>{
   });
 });
 
-const colorFilterRow = document.querySelector("#colorFilterRow");
-
-if(colorFilterRow){
-  colorFilterRow.querySelectorAll(".color-filter").forEach(btn=>{
-    btn.addEventListener("click",()=>{
-      activeColor = btn.dataset.color;
-
-      colorFilterRow.querySelectorAll(".color-filter").forEach(b=>{
-        b.classList.toggle("active", b === btn);
-      });
-
-      renderProducts();
-    });
-  });
-}
-
-  activeFilter=btn.dataset.filter;
-  document.querySelectorAll(".filter-chip").forEach(b=>
-    b.classList.toggle("active",b===btn)
-  );
-  renderProducts();
-}));
 const colorFilterRow = document.querySelector("#colorFilterRow");
 
 if(colorFilterRow){
