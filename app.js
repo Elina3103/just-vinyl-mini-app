@@ -1678,22 +1678,35 @@ document.querySelector("#showAllButton").addEventListener("click",()=>{
   document.querySelectorAll(".filter-chip").forEach(b=>b.classList.toggle("active",b.dataset.filter==="all"));
   renderCategories(searchInput.value);renderProducts();updateFavorites();
 });
-document.querySelectorAll(".filter-chip").forEach(btn=>btn.addEventListener("click",()=>{
-  const colorFilterRow = document.querySelector("#colorFilterRow");
+
+document.querySelectorAll(".filter-chip").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    activeFilter = btn.dataset.filter;
+
+    document.querySelectorAll(".filter-chip").forEach(b=>{
+      b.classList.toggle("active", b === btn);
+    });
+
+    renderProducts();
+  });
+});
+
+const colorFilterRow = document.querySelector("#colorFilterRow");
 
 if(colorFilterRow){
   colorFilterRow.querySelectorAll(".color-filter").forEach(btn=>{
     btn.addEventListener("click",()=>{
       activeColor = btn.dataset.color;
 
-      colorFilterRow.querySelectorAll(".color-filter").forEach(item=>{
-        item.classList.toggle("active", item === btn);
+      colorFilterRow.querySelectorAll(".color-filter").forEach(b=>{
+        b.classList.toggle("active", b === btn);
       });
 
       renderProducts();
     });
   });
 }
+
   activeFilter=btn.dataset.filter;
   document.querySelectorAll(".filter-chip").forEach(b=>
     b.classList.toggle("active",b===btn)
