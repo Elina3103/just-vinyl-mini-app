@@ -3714,7 +3714,10 @@ PREVIEW</span>`
     <div class="product-info">
       <small>${c?.name || "COLLECTION"}</small>
       <h3>${p.name}</h3>
-      <span class="finish-label">${finishName}</span>
+    <div class="product-badges">
+  ${lineBadge}
+  ${finishBadge}
+</div>
       <p>${p.article ? "Артикул: "+p.article+" · " : ""}${p.finish || "Защитная поверхность"} <span>·</span> Подробнее ↗</p>
       <button class="add-to-cart-button" data-cart-id="${p.id}" type="button">
         В КОРЗИНУ <span>+</span>
