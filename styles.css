@@ -840,3 +840,43 @@ body {
   font-weight: 700;
   white-space: nowrap;
 }
+/* CARLAS — LINE BADGES */
+
+.product-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.line-badge,
+.finish-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 23px;
+  padding: 4px 9px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .07em;
+}
+
+.line-badge {
+  color: #f0d49d;
+  background: rgba(209, 168, 93, .12);
+  border: 1px solid rgba(209, 168, 93, .45);
+}
+
+.line-chrome {
+  color: #e5e8ec;
+  background: linear-gradient(135deg, #555b63, #252a30);
+  border-color: #858c95;
+}
+
+.finish-label {
+  color: #c5c9ce;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.16);
+}
