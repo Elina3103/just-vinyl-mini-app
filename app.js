@@ -2825,8 +2825,9 @@ function renderCategories(query=""){
   categoryGrid.querySelectorAll("button").forEach(btn=>btn.addEventListener("click",()=>{
     selectedCollection=btn.dataset.id; favoritesOnly=false;
     productsTitle.textContent=collections.find(c=>c.id===selectedCollection).name;
-    renderCategories(searchInput.value);renderProducts();
-    document.querySelector("#productsSection").scrollIntoView({behavior:"smooth"});
+renderCategories(searchInput.value);
+syncCollectionFilters();
+renderProducts();
   }));
 }
 
@@ -3058,8 +3059,9 @@ document.querySelector("#showAllButton").addEventListener("click",()=>{
   }
 
   renderCategories(searchInput.value);
-  renderProducts();
-  updateFavorites();
+syncCollectionFilters();
+renderProducts();
+updateFavorites();
 });
 
 document.querySelectorAll(".filter-chip").forEach(btn=>{
@@ -3105,7 +3107,10 @@ document.querySelector("#favoritesButton").addEventListener("click",()=>{
   renderCategories(searchInput.value);renderProducts();updateFavorites();
 });
 if(window.Telegram?.WebApp){window.Telegram.WebApp.ready();window.Telegram.WebApp.expand();}
-renderCategories();renderProducts();updateFavorites();
+renderCategories();
+syncCollectionFilters();
+renderProducts();
+updateFavorites();
 // JUST VINYL SPLASH SCREEN
 window.addEventListener("load", () => {
   const splash = document.getElementById("splashScreen");
