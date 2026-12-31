@@ -2926,16 +2926,36 @@ function matchesProductFinish(p, filter){
 
   return words.some(word => finish.includes(word));
 }
+function matchesSpectrollFilters(p){
+  if(p.collection !== "spectroll") return true;
 
+  const checks = {
+    type: p.spectrollType,
+    material: p.materialGroup,
+    finish: p.finishGroup,
+    color: p.colorGroup,
+    width: String(p.width || ""),
+    vlt: String(p.vlt || "")
+  };
+
+  return Object.entries(spectrollFilters).every(([key,value])=>{
+    return value === "all" || checks[key] === value;
+  });
+}
 function renderProducts(){
   let list = products.filter(p =>
     (selectedCollection === "all" ||
       p.collection === selectedCollection) &&
 
-    matchesProductFinish(p, activeFilter) &&
-
-    (activeColor === "all" ||
-      getProductColorGroup(p) === activeColor) &&
+    (
+  p.collection === "spectroll"
+    ? matchesSpectrollFilters(p)
+    : (
+        matchesProductFinish(p, activeFilter) &&
+        (activeColor === "all" ||
+          getProductColorGroup(p) === activeColor)
+      )
+) &&
 
     (!favoritesOnly || favorites.has(p.id))
   );
