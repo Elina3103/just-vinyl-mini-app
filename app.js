@@ -2599,17 +2599,31 @@ if (checkoutForm) {
       return;
     }
 
-    const items = cart.map(item => {
-      const product = products.find(p => p.id === item.id);
+    
+const items = cart.map(item => {
+  const productId = item.productId || item.id;
+  const product = products.find(p => p.id === productId);
 
-      return product
-        ? `${product.name} — ${item.quantity} рул.`
-        : "";
-    }).filter(Boolean);
+  if(!product) return "";
 
-    const total = cart.reduce(
-      (sum, item) => sum + item.quantity, 0
-    );
+  const variant = item.variantIndex !== null &&
+                  item.variantIndex !== undefined
+    ? product.variants?.[item.variantIndex]
+    : null;
+
+  const article = variant?.article || product.article || "не указан";
+  const format = variant?.label ? ` · Формат: ${variant.label}` : "";
+  const price = variant?.price !== undefined
+    ? ` · Цена: ${variant.price.toLocaleString("ru-RU")} ₽`
+    : "";
+
+  return `${product.name}${format} · Артикул: ${article}${price} · Количество: ${item.quantity}`;
+}).filter(Boolean);
+
+const total = cart.reduce(
+  (sum, item) => sum + item.quantity, 0
+);
+
 
     const submitButton = checkoutForm.querySelector('button[type="submit"]');
 
