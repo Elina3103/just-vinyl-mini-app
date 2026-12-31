@@ -92,7 +92,41 @@ function renderCart(){
 
   updateCartCount();
 }
-
+const spectrollProducts = [
+  {
+    id: "spectroll-ppf4",
+    collection: "spectroll",
+    name: "Spectroll PPF 4",
+    type: "gloss",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "gloss",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Прозрачный",
+    finish: "Глянец",
+    thickness: "195 микрон",
+    roll: "1,52 × 15 м",
+    image: "",
+    description: "Прозрачная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "cut",
+        label: "Отрез",
+        article: "Z31669",
+        price: 4400
+      },
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "Z81579",
+        price: 55800
+      }
+    ]
+  }
+];
 const products = [
   {
     id:"formula-gloss",
@@ -136,20 +170,7 @@ const products = [
     image:"",
     description:"Прозрачная глянцевая защитная плёнка."
   },
-  {
-    id:"spectroll-satin",
-    collection:"spectroll",
-    name:"Spectroll Satin",
-    type:"matte",
-    article:"",
-    color:"",
-    finish:"Сатин",
-    thickness:"",
-    roll:"",
-    material:"PPF",
-    image:"",
-    description:"Сатиновая защитная плёнка."
-  },
+  ...spectrollProducts,
   {
     id:"oversall-color",
     collection:"oversall",
