@@ -2729,16 +2729,18 @@ function renderCategories(query=""){
 function productCard(p){
   const c=collections.find(x=>x.id===p.collection);
 
-  const finishNames={
-    "Глянцевая":"ГЛЯНЕЦ",
-    "Матовая":"МАТ",
-    "Сатиновая":"САТИН",
-    "Металлик":"МЕТАЛЛИК",
-    "Хамелеон":"ХАМЕЛЕОН",
-    "Хром":"ХРОМ"
-  };
 
-  const finishName=finishNames[p.finish] || "ЗАЩИТНАЯ";
+const finishNames = {
+  gloss: "ГЛЯНЕЦ",
+  matte: "МАТ",
+  satin: "САТИН",
+  metallic: "МЕТАЛЛИК",
+  chrome: "ХРОМ"
+};
+
+const finishGroup = getProductFinishGroup(p);
+const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
+
 
   return `<article class="product-card" data-id="${p.id}">
     <div class="product-visual finish-${p.type}">
