@@ -5,7 +5,7 @@ const collections = [
   {id:"crystal",name:"Crystal",subtitle:"Прозрачный PPF",number:"04",kind:"CLEAR PPF",tone:"ice"},
   {id:"nar",name:"Nar",subtitle:"Защитные решения",number:"05",kind:"PROTECTION",tone:"dark"},
   {id:"nar-color",name:"Nar Color",subtitle:"Цветная коллекция",number:"06",kind:"COLOR SERIES",tone:"red"},
-  {id:"spectroll",name:"Spectroll",subtitle:"Защитный PPF",number:"07",kind:"SURFACE FILM",tone:"violet"}
+  {id:"spectroll",name:"Spectroll",subtitle:"PPF · Оптика · Тонировка",number:"07",kind:"AUTOMOTIVE FILMS",tone:"violet"}
 ];
 
 // Демонстрационные позиции. Перед публикацией ассортимент и характеристики нужно сверить с каталогами поставщиков.
