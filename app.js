@@ -3559,6 +3559,7 @@ function renderSpectrollFilters(){
 }
 function syncCollectionFilters(){
   const isSpectroll = selectedCollection === "spectroll";
+  const isCarlas = selectedCollection === "carlas";
 
   const standardFilters = document.querySelector(
     ".products-section > .filter-row"
@@ -3566,6 +3567,10 @@ function syncCollectionFilters(){
 
   const colorFilters = document.querySelector(
     ".color-filter-section"
+  );
+
+  const lineFilters = document.querySelector(
+    "#lineFilterSection"
   );
 
   const spectrollSection = document.querySelector(
@@ -3580,8 +3585,24 @@ function syncCollectionFilters(){
     colorFilters.hidden = isSpectroll;
   }
 
+  if(lineFilters){
+    lineFilters.hidden = !isCarlas;
+  }
+
   if(spectrollSection){
     spectrollSection.hidden = !isSpectroll;
+  }
+
+  if(!isCarlas){
+    activeLine = "all";
+
+    const lineFilterRow = document.querySelector("#lineFilterRow");
+
+    if(lineFilterRow){
+      lineFilterRow.querySelectorAll(".line-filter").forEach(btn=>{
+        btn.classList.toggle("active", btn.dataset.line === "all");
+      });
+    }
   }
 
   if(isSpectroll){
