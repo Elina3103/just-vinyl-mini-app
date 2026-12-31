@@ -2854,21 +2854,73 @@ renderProducts();
 
 
 
+
 function productCard(p){
-  const c=collections.find(x=>x.id===p.collection);
+  const c = collections.find(x => x.id === p.collection);
 
+  const finishNames = {
+    gloss: "ГЛЯНЕЦ",
+    matte: "МАТ",
+    satin: "САТИН",
+    metallic: "МЕТАЛЛИК",
+    chrome: "ХРОМ"
+  };
 
-const finishNames = {
-  gloss: "ГЛЯНЕЦ",
-  matte: "МАТ",
-  satin: "САТИН",
-  metallic: "МЕТАЛЛИК",
-  chrome: "ХРОМ"
-};
+  const finishGroup = getProductFinishGroup(p);
+  const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
 
-const finishGroup = getProductFinishGroup(p);
-const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
+  if (p.collection === "spectroll" && p.variants?.length) {
+    const firstVariant = p.variants[0];
 
+    return `<article class="product-card" data-id="${p.id}">
+      <div class="product-visual finish-${p.type}">
+        ${p.image
+          ? `<img class="product-image" src="${p.image}" alt="${p.name}" loading="lazy">`
+          : `<span class="visual-code">${c?.number || "00"} / SPECTROLL</span>
+             <span class="visual-wordmark">JV</span>
+             <span class="visual-corner">MATERIAL
+PREVIEW</span>`
+        }
+      </div>
+
+      <div class="product-info">
+        <small>${c?.name || "COLLECTION"}</small>
+        <h3>${p.name}</h3>
+        <span class="finish-label">${finishName}</span>
+
+        <div class="spectroll-variant-selector">
+          ${p.variants.map((v, i) => `
+            <button
+              type="button"
+              class="spectroll-variant-button ${i === 0 ? "active" : ""}"
+              data-variant-index="${i}"
+              data-product-id="${p.id}">
+              ${v.label}
+            </button>
+          `).join("")}
+        </div>
+
+        <div class="spectroll-variant-info">
+          <span class="spectroll-article">
+            Артикул: ${firstVariant.article}
+          </span>
+          <strong class="spectroll-price">
+            ${firstVariant.price.toLocaleString("ru-RU")} ₽
+          </strong>
+        </div>
+
+        <p>${p.finish || "Защитная поверхность"} · Подробнее ↗</p>
+
+        <button
+          class="add-to-cart-button"
+          data-cart-id="${p.id}"
+          data-variant-index="0"
+          type="button">
+          В КОРЗИНУ <span>+</span>
+        </button>
+      </div>
+    </article>`;
+  }
 
   return `<article class="product-card" data-id="${p.id}">
     <div class="product-visual finish-${p.type}">
@@ -2891,6 +2943,7 @@ PREVIEW</span>`
     </div>
   </article>`;
 }
+
 
 
 
