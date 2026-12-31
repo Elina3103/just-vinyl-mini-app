@@ -2905,13 +2905,26 @@ function renderCategories(query=""){
       <small>${c.subtitle}</small>
       <span class="category-kind">${c.kind}</span>
     </button>`).join("");
-  categoryGrid.querySelectorAll("button").forEach(btn=>btn.addEventListener("click",()=>{
-    selectedCollection=btn.dataset.id; favoritesOnly=false;
-    productsTitle.textContent=collections.find(c=>c.id===selectedCollection).name;
-renderCategories(searchInput.value);
-syncCollectionFilters();
-renderProducts();
-  }));
+  
+categoryGrid.querySelectorAll("button").forEach(btn=>btn.addEventListener("click",()=>{
+  selectedCollection = btn.dataset.id;
+  favoritesOnly = false;
+
+  productsTitle.textContent =
+    collections.find(c=>c.id===selectedCollection).name;
+
+  renderCategories(searchInput.value);
+  syncCollectionFilters();
+  renderProducts();
+
+  if(selectedCollection === "spectroll"){
+    document.querySelector("#productsSection").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }
+}));
+
 }
 
 
