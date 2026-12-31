@@ -3417,6 +3417,7 @@ if (cartClose && cartDialog) {
 let selectedCollection="all",
     activeFilter="all",
     activeColor="all",
+    activeLine="all",
     favorites=new Set(),
     favoritesOnly=false;
 
