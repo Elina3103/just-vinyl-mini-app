@@ -3844,6 +3844,21 @@ function matchesProductFinish(p, filter){
 
   return words.some(word => finish.includes(word));
 }
+function getProductLine(p) {
+  const description = (p.description || "").toLowerCase();
+
+  const lines = [
+    { id: "diamond", name: "Diamond", words: ["diamond"] },
+    { id: "chameleon", name: "Хамелеон", words: ["хамелеон", "chameleon"] },
+    { id: "phantom", name: "Phantom", words: ["phantom"] },
+    { id: "flash", name: "Flash", words: ["flash"] },
+    { id: "chrome", name: "Хром", words: ["хром", "chrome"] }
+  ];
+
+  return lines.find(line =>
+    line.words.some(word => description.includes(word))
+  ) || null;
+}
 function matchesSpectrollFilters(p){
   if(p.collection !== "spectroll") return true;
 
