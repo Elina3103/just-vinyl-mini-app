@@ -74,9 +74,21 @@ function renderCart(){
     `;
   }).join("");
 
-  cartTotal.textContent = cart.reduce(
-    (sum, item) => sum + item.quantity, 0
-  );
+  const totalPrice = cart.reduce((sum, item) => {
+  const productId = item.productId || item.id;
+  const product = products.find(p => p.id === productId);
+
+  if (!product) return sum;
+
+  const variant = item.variantIndex !== null &&
+                  item.variantIndex !== undefined
+    ? product.variants?.[item.variantIndex]
+    : null;
+
+  return sum + (variant?.price || 0) * item.quantity;
+}, 0);
+
+cartTotal.textContent = totalPrice.toLocaleString("ru-RU") + " ₽";
 
   cartItems.querySelectorAll(".cart-plus").forEach(button=>{
     button.addEventListener("click",()=>{
