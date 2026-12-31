@@ -3637,7 +3637,17 @@ function productCard(p){
 
   const finishGroup = getProductFinishGroup(p);
   const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
+  const productLine = p.collection === "carlas"
+    ? getProductLine(p)
+    : null;
 
+  const lineBadge = productLine
+    ? `<span class="line-badge line-${productLine.id}">${productLine.name}</span>`
+    : "";
+
+  const finishBadge = finishGroup
+    ? `<span class="finish-label">${finishName}</span>`
+    : "";
   if (p.collection === "spectroll" && p.variants?.length) {
     const firstVariant = p.variants[0];
 
