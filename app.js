@@ -2713,7 +2713,73 @@ function getProductFinishGroup(p){
 
   return "";
 }
+function renderSpectrollFilters(){
+  const panel = document.querySelector("#spectrollFilterPanel");
 
+  if(!panel) return;
+
+  panel.innerHTML = `
+    <div class="filter-row">
+      <select data-spectroll-filter="type">
+        <option value="all">Все типы плёнки</option>
+        <option value="body">Кузовная PPF</option>
+        <option value="optics">Для оптики</option>
+        <option value="tint">Тонировочная</option>
+        <option value="windshield">Для лобового стекла</option>
+      </select>
+
+      <select data-spectroll-filter="material">
+        <option value="all">Все материалы</option>
+        <option value="polyurethane">Полиуретан</option>
+        <option value="tph">TPH</option>
+        <option value="vinyl">Винил</option>
+      </select>
+
+      <select data-spectroll-filter="finish">
+        <option value="all">Любая поверхность</option>
+        <option value="gloss">Глянец</option>
+        <option value="matte">Мат</option>
+        <option value="satin">Сатин</option>
+      </select>
+
+      <select data-spectroll-filter="color">
+        <option value="all">Все цвета</option>
+        <option value="transparent">Прозрачный</option>
+        <option value="black">Чёрный</option>
+        <option value="gray">Серый</option>
+        <option value="gold">Золотой</option>
+        <option value="silver">Серебряный</option>
+      </select>
+
+      <select data-spectroll-filter="width">
+        <option value="all">Любая ширина</option>
+        <option value="0.3">0,3 м</option>
+        <option value="0.6">0,6 м</option>
+        <option value="1.22">1,22 м</option>
+        <option value="1.52">1,52 м</option>
+        <option value="1.8">1,8 м</option>
+      </select>
+
+      <select data-spectroll-filter="vlt">
+        <option value="all">Любая светопропускаемость</option>
+        <option value="5">5%</option>
+        <option value="15">15%</option>
+        <option value="20">20%</option>
+        <option value="35">35%</option>
+        <option value="50">50%</option>
+      </select>
+    </div>
+  `;
+
+  panel.querySelectorAll("[data-spectroll-filter]").forEach(select=>{
+    select.value = spectrollFilters[select.dataset.spectrollFilter];
+
+    select.addEventListener("change",()=>{
+      spectrollFilters[select.dataset.spectrollFilter] = select.value;
+      renderProducts();
+    });
+  });
+}
 function renderCategories(query=""){
   const q=query.toLowerCase().trim();
   const shown=collections.filter(c=>(c.name+" "+c.subtitle+" "+c.kind).toLowerCase().includes(q));
