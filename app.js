@@ -2948,6 +2948,7 @@ PREVIEW</span>`
 
 
 
+
 function bindProductCards(){
   productGrid.querySelectorAll(".product-card").forEach(card=>{
     card.addEventListener("click",()=>{
@@ -2955,29 +2956,70 @@ function bindProductCards(){
     });
   });
 
+  productGrid.querySelectorAll(".spectroll-variant-button").forEach(button=>{
+    button.addEventListener("click",event=>{
+      event.stopPropagation();
+
+      const productId = button.dataset.productId;
+      const variantIndex = Number(button.dataset.variantIndex);
+      const product = products.find(p=>p.id===productId);
+      const variant = product?.variants?.[variantIndex];
+
+      if(!variant) return;
+
+      const card = button.closest(".product-card");
+
+      card.querySelectorAll(".spectroll-variant-button").forEach(item=>{
+        item.classList.toggle("active", item === button);
+      });
+
+      card.querySelector(".spectroll-article").textContent =
+        "Артикул: " + variant.article;
+
+      card.querySelector(".spectroll-price").textContent =
+        variant.price.toLocaleString("ru-RU") + " ₽";
+
+      card.querySelector(".add-to-cart-button").dataset.variantIndex =
+        variantIndex;
+    });
+  });
+
   productGrid.querySelectorAll(".add-to-cart-button").forEach(button=>{
     button.addEventListener("click",event=>{
       event.stopPropagation();
 
-      const productId=button.dataset.cartId;
-      const existing=cart.find(item=>item.id===productId);
+      const productId = button.dataset.cartId;
+      const product = products.find(p=>p.id===productId);
+
+      const variantIndex = Number(button.dataset.variantIndex || 0);
+      const variant = product?.collection === "spectroll"
+        ? product.variants?.[variantIndex]
+        : null;
+
+      const cartId = variant
+        ? productId + "-" + variant.format
+        : productId;
+
+      const existing = cart.find(item=>item.id===cartId);
 
       if(existing){
-        existing.quantity+=1;
+        existing.quantity += 1;
       }else{
         cart.push({
-          id:productId,
+          id:cartId,
+          productId:productId,
+          variantIndex:variant ? variantIndex : null,
           quantity:1
         });
       }
 
-saveCart();
-updateCartCount();
+      saveCart();
+      updateCartCount();
 
-const item = cart.find(item => item.id === productId);
+      const item = cart.find(item=>item.id===cartId);
 
-button.innerHTML = `В КОРЗИНЕ: ${item.quantity} ✓`;
-button.classList.add("is-added");
+      button.innerHTML = `В КОРЗИНЕ: ${item.quantity} ✓`;
+      button.classList.add("is-added");
     });
   });
 }
