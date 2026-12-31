@@ -3632,12 +3632,15 @@ categoryGrid.querySelectorAll("button").forEach(btn=>btn.addEventListener("click
   syncCollectionFilters();
   renderProducts();
 
-  if(selectedCollection === "spectroll"){
-    document.querySelector("#productsSection").scrollIntoView({
-      behavior: "smooth",
-      block: "start"
-    });
-  }
+if(
+  selectedCollection === "spectroll" ||
+  selectedCollection === "carlas"
+){
+  document.querySelector("#productsSection").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
 }));
 
 }
