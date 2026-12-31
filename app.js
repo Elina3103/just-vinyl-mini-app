@@ -9,7 +9,23 @@ const collections = [
 ];
 
 // Демонстрационные позиции. Перед публикацией ассортимент и характеристики нужно сверить с каталогами поставщиков.
-let cart = JSON.parse(localStorage.getItem("justVinylCart") || "[]");
+let cart = [];
+
+try {
+  const savedCart = JSON.parse(
+    localStorage.getItem("justVinylCart") || "[]"
+  );
+
+  cart = Array.isArray(savedCart)
+    ? savedCart.map(item => ({
+        ...item,
+        productId: item.productId || item.id,
+        quantity: Number(item.quantity) || 1
+      }))
+    : [];
+} catch (error) {
+  cart = [];
+}
 
 function saveCart(){
   localStorage.setItem("justVinylCart", JSON.stringify(cart));
