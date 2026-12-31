@@ -24,6 +24,7 @@ function updateCartCount(){
   cartCount.textContent = total;
 }
 
+
 function renderCart(){
   const cartItems = document.querySelector("#cartItems");
   const cartTotal = document.querySelector("#cartTotal");
@@ -38,15 +39,31 @@ function renderCart(){
   }
 
   cartItems.innerHTML = cart.map(item => {
-    const product = products.find(p => p.id === item.id);
+    const productId = item.productId || item.id;
+    const product = products.find(p => p.id === productId);
+
     if(!product) return "";
+
+    const variant = item.variantIndex !== null &&
+                    item.variantIndex !== undefined
+      ? product.variants?.[item.variantIndex]
+      : null;
+
+    const article = variant?.article || product.article;
+    const format = variant?.label || "";
+    const price = variant?.price;
 
     return `
       <div class="cart-item">
         <div class="cart-item-info">
           <strong>${product.name}</strong>
-          <span>${product.article ? "Артикул: " + product.article : "JUST VINYL"}</span>
+          ${format ? `<span>Формат: ${format}</span>` : ""}
+          <span>${article ? "Артикул: " + article : "JUST VINYL"}</span>
+          ${price !== undefined
+            ? `<span>Цена: ${price.toLocaleString("ru-RU")} ₽</span>`
+            : ""}
         </div>
+
         <div class="cart-item-controls">
           <button class="cart-minus" data-id="${item.id}">−</button>
           <strong>${item.quantity}</strong>
@@ -57,7 +74,9 @@ function renderCart(){
     `;
   }).join("");
 
-  cartTotal.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+  cartTotal.textContent = cart.reduce(
+    (sum, item) => sum + item.quantity, 0
+  );
 
   cartItems.querySelectorAll(".cart-plus").forEach(button=>{
     button.addEventListener("click",()=>{
@@ -92,6 +111,7 @@ function renderCart(){
 
   updateCartCount();
 }
+
 const spectrollProducts = [
   {
     id: "spectroll-ppf4",
