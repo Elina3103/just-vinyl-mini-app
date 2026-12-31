@@ -173,7 +173,40 @@ const spectrollProducts = [
         price: 55800
       }
     ]
-  }
+  },
+  {
+  id: "spectroll-hl35",
+  collection: "spectroll",
+  name: "Spectroll HL 35",
+  type: "gloss",
+  spectrollType: "optics",
+  materialGroup: "polyurethane",
+  finishGroup: "gloss",
+  colorGroup: "transparent",
+  width: "0.6",
+  vlt: "",
+  material: "Полиуретан (TPU)",
+  color: "Прозрачный",
+  finish: "Глянец",
+  thickness: "",
+  roll: "0,6 м",
+  image: "",
+  description: "Полиуретановая антигравийная плёнка Spectroll HL 35 для защиты автомобильной оптики.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "Z73925",
+      price: 3000
+    },
+    {
+      format: "roll",
+      label: "Рулон",
+      article: "Z56163",
+      price: 43000
+    }
+  ]
+}
 ];
 const products = [
   {
