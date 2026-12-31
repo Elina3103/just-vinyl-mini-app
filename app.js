@@ -2780,6 +2780,37 @@ function renderSpectrollFilters(){
     });
   });
 }
+function syncCollectionFilters(){
+  const isSpectroll = selectedCollection === "spectroll";
+
+  const standardFilters = document.querySelector(
+    ".products-section > .filter-row"
+  );
+
+  const colorFilters = document.querySelector(
+    ".color-filter-section"
+  );
+
+  const spectrollSection = document.querySelector(
+    "#spectrollFilterSection"
+  );
+
+  if(standardFilters){
+    standardFilters.hidden = isSpectroll;
+  }
+
+  if(colorFilters){
+    colorFilters.hidden = isSpectroll;
+  }
+
+  if(spectrollSection){
+    spectrollSection.hidden = !isSpectroll;
+  }
+
+  if(isSpectroll){
+    renderSpectrollFilters();
+  }
+}
 function renderCategories(query=""){
   const q=query.toLowerCase().trim();
   const shown=collections.filter(c=>(c.name+" "+c.subtitle+" "+c.kind).toLowerCase().includes(q));
