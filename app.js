@@ -2644,6 +2644,15 @@ let selectedCollection="all",
     favorites=new Set(),
     favoritesOnly=false;
 
+let spectrollFilters = {
+  type: "all",
+  material: "all",
+  finish: "all",
+  color: "all",
+  width: "all",
+  vlt: "all"
+};
+
 
 function getProductColorGroup(p){
   const color = (
