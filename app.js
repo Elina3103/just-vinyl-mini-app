@@ -3802,8 +3802,7 @@ function matchesProductFinish(p, filter){
     gloss: ["глянец", "глянцев"],
     matte: ["мат"],
     satin: ["сатин"],
-    metallic: ["металлик"],
-    chrome: ["хром"]
+    metallic: ["металлик"]
   };
 
   const words = finishGroups[filter] || [];
@@ -3832,14 +3831,17 @@ function renderProducts(){
       p.collection === selectedCollection) &&
 
     (
-  p.collection === "spectroll"
-    ? matchesSpectrollFilters(p)
-    : (
-        matchesProductFinish(p, activeFilter) &&
-        (activeColor === "all" ||
-          getProductColorGroup(p) === activeColor)
-      )
-) &&
+      p.collection === "spectroll"
+        ? matchesSpectrollFilters(p)
+        : (
+            matchesProductFinish(p, activeFilter) &&
+            (activeColor === "all" ||
+              getProductColorGroup(p) === activeColor) &&
+            (p.collection !== "carlas" ||
+              activeLine === "all" ||
+              getProductLine(p)?.id === activeLine)
+          )
+    ) &&
 
     (!favoritesOnly || favorites.has(p.id))
   );
@@ -3850,7 +3852,6 @@ function renderProducts(){
 
   bindProductCards();
 }
-
 
 function openProduct(p){
 
