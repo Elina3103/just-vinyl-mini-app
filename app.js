@@ -2183,8 +2183,7 @@ const products = [
     name:"Laser Silver", type:"gloss", article:"TPU2057",
     color:"Gray", finish:"Глянец, с шиммером, Хамелеон",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9732-600x600.webp
-      ", description:"OVERSALL Laser Silver."
+    line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9732-600x600.webp", description:"OVERSALL Laser Silver."
   },
   {
     id:"oversall-tpu2058", collection:"oversall",
