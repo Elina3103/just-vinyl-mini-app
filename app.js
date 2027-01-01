@@ -891,7 +891,7 @@ const spectrollProducts = [
 {
   id: "spectroll-windshield",
   collection: "spectroll",
-  name: "Spectroll WINDSHIELD",
+  name: "Spectroll WINDSHIELD PET",
   type: "windshield",
   spectrollType: "windshield",
   materialGroup: "pet",
@@ -902,22 +902,55 @@ const spectrollProducts = [
   material: "Многослойная защитная плёнка",
   color: "Прозрачный",
   finish: "Защита лобового стекла",
-  thickness: "120 микрон",
+  thickness: "112 микрон",
   roll: "1,22 × 30 м",
-  image: "",
-  description: "Многослойная защитная плёнка Spectroll для лобового стекла. Гидрофобная поверхность, UVR 99%, защита от сколов, песка и царапин.",
+  image: "https://just-vinyl.ru/wp-content/uploads/2023/01/Spectroll-Windshield-%D0%97%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BB%D0%BE%D0%B1%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D1%81%D1%82%D0%B5%D0%BA%D0%BB%D0%B0.webp",
+  description: "Защитная плёнка Spectroll для лобового стекла. Гидрофобная поверхность, UVR 99%, защита от сколов, песка и царапин.",
   variants: [
     {
       format: "cut",
       label: "Отрез",
-      article: "",
-      price: 0
+      article: "Z69647",
+      price: 4000
     },
     {
       format: "roll",
       label: "Рулон 1,22 × 30 м",
-      article: "",
-      price: 0
+      article: "Z97128",
+      price: 110000
+    }
+  ]
+},
+{
+  id: "spectroll-windshield-epu",
+  collection: "spectroll",
+  name: "Spectroll WINDSHIELD EPU (полик)",
+  type: "windshield",
+  spectrollType: "windshield",
+  materialGroup: "epu",
+  finishGroup: "windshield",
+  colorGroup: "transparent",
+  width: "1.22",
+  vlt: "",
+  material: "Многослойная защитная плёнка",
+  color: "Прозрачный",
+  finish: "Защита лобового стекла",
+  thickness: "195 микрон",
+  roll: "1,22 × 30 м",
+  image: "https://just-vinyl.ru/wp-content/uploads/2026/11/%D0%97%D0%B0%D1%89%D0%B8%D1%82%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BE%D0%BB%D0%B8%D1%83%D1%80%D0%B5%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B5%D0%BD%D0%BA%D0%B0-Spectroll-Windshield-TPU-%D1%82%D0%BE%D0%BB%D1%89%D0%B8%D0%BD%D0%B0-195-%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%BD-%D1%80%D0%BE%D0%BB%D0%B8%D0%BA.webp",
+  description: "Защитная плёнка Spectroll для лобового стекла. Гидрофобная поверхность, UVR 99%, защита от сколов, песка и царапин.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "J89849",
+      price: 6500
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,22 × 30 м",
+      article: "J96264",
+      price: 90000
     }
   ]
 }
