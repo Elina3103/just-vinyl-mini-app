@@ -157,7 +157,7 @@ const spectrollProducts = [
     finish: "Глянец",
     thickness: "195 микрон",
     roll: "1,52 × 15 м",
-    image: "",
+    image: "https://just-vinyl.ru/wp-content/uploads/2022/06/xhl-35.webp.pagespeed.ic.OV2FppUXy7.webp",
     description: "Прозрачная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
     variants: [
       {
@@ -190,7 +190,7 @@ const spectrollProducts = [
   finish: "Глянец",
   thickness: "",
   roll: "0,6 м",
-  image: "",
+  image: "https://just-vinyl.ru/wp-content/uploads/2022/06/xhl-35.webp.pagespeed.ic.OV2FppUXy7.webp",
   description: "Полиуретановая антигравийная плёнка Spectroll HL 35 для защиты автомобильной оптики.",
   variants: [
     {
@@ -206,7 +206,286 @@ const spectrollProducts = [
       price: 43000
     }
   ]
-}
+},
+  {
+  id: "spectroll-hl35",
+  collection: "spectroll",
+  name: "Spectroll HL 35",
+  type: "gloss",
+  spectrollType: "optics",
+  materialGroup: "polyurethane",
+  finishGroup: "gloss",
+  colorGroup: "transparent",
+  width: "0.3",
+  vlt: "",
+  material: "Полиуретан (TPU)",
+  color: "Прозрачный",
+  finish: "Глянец",
+  thickness: "",
+  roll: "0,3 м",
+  image: "https://just-vinyl.ru/wp-content/uploads/2022/06/xhl-35.webp.pagespeed.ic.OV2FppUXy7.webp",
+  description: "Полиуретановая антигравийная плёнка Spectroll HL 35 для защиты автомобильной оптики.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "Z73925",
+      price: 3000
+    },
+    {
+      format: "roll",
+      label: "Рулон",
+      article: "Z56163",
+      price: 43000
+    }
+  ]
+},
+ {
+  id: "spectroll-hl50",
+  collection: "spectroll",
+  name: "Spectroll HL 50",
+  type: "gloss",
+  spectrollType: "optics",
+  materialGroup: "polyurethane",
+  finishGroup: "gloss",
+  colorGroup: "transparent",
+  width: "0.3",
+  vlt: "",
+  material: "Полиуретан (TPU)",
+  color: "Прозрачный",
+  finish: "Глянец",
+  thickness: "",
+  roll: "0,3 м",
+  image: "https://just-vinyl.ru/wp-content/uploads/2022/06/xhl-50-600x600.webp.pagespeed.ic.kJLKWSO2Su.webp",
+  description: "Полиуретановая антигравийная плёнка Spectroll HL 50 для защиты автомобильной оптики.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "Z73925",
+      price: 3000
+    },
+    {
+      format: "roll",
+      label: "Рулон",
+      article: "Z56163",
+      price: 43000
+    }
+  ]
+},
+  {
+    id: "spectroll-ppf-pro+",
+    collection: "spectroll",
+    name: "Spectroll PPF Pro+",
+    type: "gloss",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "gloss",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Прозрачный",
+    finish: "Глянец",
+    thickness: "195 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2022/06/xhl-35.webp.pagespeed.ic.OV2FppUXy7.webp",
+    description: "Прозрачная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "Z81579",
+        price: 55800
+      }
+    ]
+  },
+   {
+    id: "spectroll-TPU-s",
+    collection: "spectroll",
+    name: "Spectroll TPU-S",
+    type: "gloss",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "gloss",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Прозрачный",
+    finish: "Глянец",
+    thickness: "185 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2026/11/x98604efd-6af4-447f-8880-f2a59d7398f2-600x600.png.pagespeed.ic.13nc2GrJqP.webp",
+    description: "Прозрачная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "J49581",
+        price: 33000
+      }
+    ]
+  },
+  {
+    id: "spectroll-TPU-s",
+    collection: "spectroll",
+    name: "Spectroll TPU-S",
+    type: "gloss",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "gloss",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Прозрачный",
+    finish: "Глянец",
+    thickness: "210 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2026/11/x3dd90570-f632-448b-80cc-7854bb291653_1-600x600.webp.pagespeed.ic.Y-X2QlaM4J.webp",
+    description: "Прозрачная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "J16579",
+        price: 37000
+      }
+    ]
+  },
+   {
+    id: "spectroll-ppf-black",
+    collection: "spectroll",
+    name: "Spectroll PPF Black",
+    type: "gloss",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "gloss",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Черный",
+    finish: "Глянец",
+    thickness: "185 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2021/09/xblack.webp.pagespeed.ic.-usz5eX2hr.webp",
+    description: "Черная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "cut",
+        label: "Отрез",
+        article: "Z39595",
+        price: 4000
+      },
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "Z32481",
+        price: 59000
+      }
+    ]
+  },
+   {
+    id: "spectroll-ppf-matte",
+    collection: "spectroll",
+    name: "Spectroll PPF Black",
+    type: "matte",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "matte",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Прозрачный",
+    finish: "Мат",
+    thickness: "185 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2022/03/xmatte.webp.pagespeed.ic.qYMa3TdboF.webp",
+    description: "Прозрачная матовая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "cut",
+        label: "Отрез",
+        article: "Z95334",
+        price: 3800
+      },
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "Z98386",
+        price: 45000
+      }
+    ]
+  },
+   {
+    id: "spectroll-ppf-satin",
+    collection: "spectroll",
+    name: "Spectroll PPF Satin",
+    type: "satin",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "satin",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Прозрачный",
+    finish: "Сатин",
+    thickness: "185 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2026/11/%D0%91%D0%B5%D0%B7-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-2-600x600.jpg",
+    description: "Прозрачная сатиновая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "cut",
+        label: "Отрез",
+        article: "J62392",
+        price: 4000
+      },
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "J26424",
+        price: 45000
+      }
+    ]
+  },
+   {
+    id: "spectroll-ppf-black",
+    collection: "spectroll",
+    name: "Spectroll PPF Black",
+    type: "gloss",
+    spectrollType: "body",
+    materialGroup: "polyurethane",
+    finishGroup: "gloss",
+    colorGroup: "transparent",
+    width: "1.52",
+    vlt: "",
+    material: "Полиуретан (TPU)",
+    color: "Черный",
+    finish: "Глянец",
+    thickness: "185 микрон",
+    roll: "1,52 × 15 м",
+    image: "https://just-vinyl.ru/wp-content/uploads/2021/09/xblack.webp.pagespeed.ic.-usz5eX2hr.webp",
+    description: "Черная глянцевая полиуретановая антигравийная плёнка Spectroll для защиты кузова.",
+    variants: [
+      {
+        format: "cut",
+        label: "Отрез",
+        article: "Z39595",
+        price: 4000
+      },
+      {
+        format: "roll",
+        label: "Рулон",
+        article: "Z32481",
+        price: 59000
+      }
+    ]
+  },
 ];
 const products = [
   {
