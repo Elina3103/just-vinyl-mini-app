@@ -141,90 +141,117 @@
 
 <div class="line-filter-section" id="lineFilterSection">
   <p class="line-filter-title">ЛИНЕЙКИ CARLAS</p>
-  <div class="line-filter-row" id="lineFilterRow">
-    <button class="line-filter active" data-line="all">Все</button>
-    <button class="line-filter" data-line="diamond">Diamond</button>
-    <button class="line-filter" data-line="chameleon">Хамелеон</button>
-    <button class="line-filter" data-line="phantom">Phantom</button>
-    <button class="line-filter" data-line="flash">Flash</button>
-    <button class="line-filter" data-line="chrome">Хром</button>
-    <button class="line-filter" data-line="texture">Фактура</button>
-    <button class="line-filter" data-line="carbon">Карбон</button>
+
+  <div class="filter-scroll-wrap">
+    <button class="filter-scroll-arrow left"
+            id="lineScrollLeft"
+            type="button"
+            aria-label="Листать влево">‹</button>
+
+    <div class="line-filter-row" id="lineFilterRow">
+      <button class="line-filter active" data-line="all">Все</button>
+      <button class="line-filter" data-line="diamond">Diamond</button>
+      <button class="line-filter" data-line="chameleon">Хамелеон</button>
+      <button class="line-filter" data-line="phantom">Phantom</button>
+      <button class="line-filter" data-line="flash">Flash</button>
+      <button class="line-filter" data-line="chrome">Хром</button>
+      <button class="line-filter" data-line="texture">Фактура</button>
+      <button class="line-filter" data-line="carbon">Карбон</button>
+    </div>
+
+    <button class="filter-scroll-arrow right"
+            id="lineScrollRight"
+            type="button"
+            aria-label="Листать вправо">›</button>
   </div>
 </div>
 <div class="color-filter-section">
   <p class="color-filter-title">ЦВЕТ ПЛЁНКИ</p>
 
-  <div class="color-filter-row" id="colorFilterRow">
+  <div class="filter-scroll-wrap">
+    <button class="filter-scroll-arrow left"
+            id="colorScrollLeft"
+            type="button"
+            aria-label="Листать влево">‹</button>
 
-    <button class="color-filter active" data-color="all">
-      <span class="color-dot all-colors"></span>
-      <small>Все</small>
-    </button>
+    <div class="color-filter-row" id="colorFilterRow">
 
-    <button class="color-filter" data-color="black">
-      <span class="color-dot" style="--swatch:#171717"></span>
-      <small>Чёрный</small>
-    </button>
+      <button class="color-filter active" data-color="all">
+        <span class="color-dot all-colors"></span>
+        <small>Все</small>
+      </button>
 
-    <button class="color-filter" data-color="white">
-      <span class="color-dot" style="--swatch:#f4f2ed"></span>
-      <small>Белый</small>
-    </button>
+      <button class="color-filter" data-color="black">
+        <span class="color-dot" style="--swatch:#171717"></span>
+        <small>Чёрный</small>
+      </button>
 
-    <button class="color-filter" data-color="gray">
-      <span class="color-dot" style="--swatch:#85888d"></span>
-      <small>Серый</small>
-    </button>
+      <button class="color-filter" data-color="white">
+        <span class="color-dot" style="--swatch:#f4f2ed"></span>
+        <small>Белый</small>
+      </button>
 
-    <button class="color-filter" data-color="red">
-      <span class="color-dot" style="--swatch:#b52832"></span>
-      <small>Красный</small>
-    </button>
+      <button class="color-filter" data-color="gray">
+        <span class="color-dot" style="--swatch:#85888d"></span>
+        <small>Серый</small>
+      </button>
 
-    <button class="color-filter" data-color="pink">
-      <span class="color-dot" style="--swatch:#df91a8"></span>
-      <small>Розовый</small>
-    </button>
+      <button class="color-filter" data-color="red">
+        <span class="color-dot" style="--swatch:#b52832"></span>
+        <small>Красный</small>
+      </button>
 
-    <button class="color-filter" data-color="orange">
-      <span class="color-dot" style="--swatch:#e87527"></span>
-      <small>Оранжевый</small>
-    </button>
+      <button class="color-filter" data-color="pink">
+        <span class="color-dot" style="--swatch:#df91a8"></span>
+        <small>Розовый</small>
+      </button>
 
-    <button class="color-filter" data-color="yellow">
-      <span class="color-dot" style="--swatch:#e8c33d"></span>
-      <small>Жёлтый</small>
-    </button>
+      <button class="color-filter" data-color="orange">
+        <span class="color-dot" style="--swatch:#e87527"></span>
+        <small>Оранжевый</small>
+      </button>
 
-    <button class="color-filter" data-color="green">
-      <span class="color-dot" style="--swatch:#426b50"></span>
-      <small>Зелёный</small>
-    </button>
+      <button class="color-filter" data-color="yellow">
+        <span class="color-dot" style="--swatch:#e8c33d"></span>
+        <small>Жёлтый</small>
+      </button>
 
-    <button class="color-filter" data-color="blue">
-      <span class="color-dot" style="--swatch:#345c9b"></span>
-      <small>Синий</small>
-    </button>
+      <button class="color-filter" data-color="green">
+        <span class="color-dot" style="--swatch:#426b50"></span>
+        <small>Зелёный</small>
+      </button>
 
-    <button class="color-filter" data-color="purple">
-      <span class="color-dot" style="--swatch:#76518e"></span>
-      <small>Фиолетовый</small>
-    </button>
+      <button class="color-filter" data-color="blue">
+        <span class="color-dot" style="--swatch:#345c9b"></span>
+        <small>Синий</small>
+      </button>
 
-    <button class="color-filter" data-color="brown">
-      <span class="color-dot" style="--swatch:#806047"></span>
-      <small>Коричневый</small>
-    </button>
-<button class="color-filter" data-color="chameleon">
-  <span class="color-dot" style="--swatch:linear-gradient(135deg,#76518e,#3f9c9b,#d5b45b)"></span>
-  <small>Хамелеон</small>
-</button>
+      <button class="color-filter" data-color="purple">
+        <span class="color-dot" style="--swatch:#76518e"></span>
+        <small>Фиолетовый</small>
+      </button>
 
-<button class="color-filter" data-color="transparent">
-  <span class="color-dot" style="--swatch:linear-gradient(135deg,#ffffff,#dce5eb,#ffffff)"></span>
-  <small>Прозрачные</small>
-</button>
+      <button class="color-filter" data-color="brown">
+        <span class="color-dot" style="--swatch:#806047"></span>
+        <small>Коричневый</small>
+      </button>
+
+      <button class="color-filter" data-color="chameleon">
+        <span class="color-dot" style="--swatch:linear-gradient(135deg,#76518e,#3f9c9b,#d5b45b)"></span>
+        <small>Хамелеон</small>
+      </button>
+
+      <button class="color-filter" data-color="transparent">
+        <span class="color-dot" style="--swatch:linear-gradient(135deg,#ffffff,#dce5eb,#ffffff)"></span>
+        <small>Прозрачные</small>
+      </button>
+
+    </div>
+
+    <button class="filter-scroll-arrow right"
+            id="colorScrollRight"
+            type="button"
+            aria-label="Листать вправо">›</button>
   </div>
 </div>
 <div
