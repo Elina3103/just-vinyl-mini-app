@@ -7755,7 +7755,7 @@ function productCard(p){
 
   const finishGroup = getProductFinishGroup(p);
   const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
-  const productLines = p.collection === "carlas"
+  const productLines = ["carlas", "oversall"].includes(p.collection)
   ? getProductLines(p)
   : [];
 
