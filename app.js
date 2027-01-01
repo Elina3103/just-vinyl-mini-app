@@ -699,8 +699,6 @@ const spectrollProducts = [
       }
     ]
   },
-  
-,
 {
   id: "spectroll-hrs-05",
   collection: "spectroll",
