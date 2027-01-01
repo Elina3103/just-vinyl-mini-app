@@ -957,33 +957,201 @@ const spectrollProducts = [
 ];
 const products = [
   {
-    id:"formula-gloss",
-    collection:"formula",
-    name:"Formula PPF Gloss",
-    type:"gloss",
-    article:"",
-    color:"Прозрачная",
-    finish:"Глянец",
-    thickness:"",
-    roll:"",
-    material:"Полиуретан",
-    image:"",
-    description:"Глянцевая защитная полиуретановая плёнка. Точные характеристики уточняются."
-  },
+  id: "formula-gloss",
+  collection: "formula",
+  name: "Formula PPF Gloss",
+  type: "gloss",
+  article: "",
+  color: "Прозрачная",
+  finish: "Глянец",
+  thickness: "190 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Прозрачная глянцевая антигравийная полиуретановая плёнка Formula PPF.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2700
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 40500
+    }
+  ]
+},
   {
-    id:"formula-matte",
-    collection:"formula",
-    name:"Formula PPF Matte",
-    type:"matte",
-    article:"",
-    color:"Прозрачная",
-    finish:"Мат",
-    thickness:"",
-    roll:"",
-    material:"Полиуретан",
-    image:"",
-    description:"Матовая защитная полиуретановая плёнка. Точные характеристики уточняются."
-  },
+  id: "formula-gloss-plus",
+  collection: "formula",
+  name: "Formula PPF Gloss+",
+  type: "gloss",
+  article: "",
+  color: "Прозрачная",
+  finish: "Глянец",
+  thickness: "190–195 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Универсальная глянцевая антигравийная плёнка с моментальным самовосстановлением царапин, гидрофобным эффектом и защитой лакокрасочного покрытия.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2850
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 42750
+    }
+  ]
+},
+{
+  id: "formula-gloss-hardy",
+  collection: "formula",
+  name: "Formula PPF Gloss Hardy",
+  type: "gloss",
+  article: "",
+  color: "Прозрачная",
+  finish: "Глянец",
+  thickness: "190 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Глянцевая антигравийная плёнка Formula PPF Hardy с твёрдым защитным Top Coat. Подходит для защиты светлых автомобилей, обладает устойчивостью к загрязнениям и пожелтению.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2700
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 40500
+    }
+  ]
+},
+{
+  id: "formula-gloss-zx",
+  collection: "formula",
+  name: "Formula PPF Gloss ZX",
+  type: "gloss",
+  article: "",
+  color: "Прозрачная",
+  finish: "Глянец",
+  thickness: "190 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Прозрачная глянцевая антигравийная плёнка Formula PPF Gloss ZX с мягким Top Coat, гидрофобным эффектом и моментальным самовосстановлением царапин.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2500
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 37500
+    }
+  ]
+},
+{
+  id: "formula-hardy",
+  collection: "formula",
+  name: "Formula PPF HARDY",
+  type: "gloss",
+  article: "",
+  color: "Прозрачная",
+  finish: "Глянец",
+  thickness: "175 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Глянцевая антигравийная плёнка с твёрдым защитным Top Coat. Устойчива к загрязнениям и пожелтению. Самовосстановление царапин происходит под воздействием тепла.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2300
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 34500
+    }
+  ]
+},
+{
+  id: "formula-matte",
+  collection: "formula",
+  name: "Formula PPF MATTE",
+  type: "matte",
+  article: "",
+  color: "Прозрачная",
+  finish: "Мат",
+  thickness: "175 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Матовая антигравийная полиуретановая плёнка с твёрдым защитным Top Coat. Обладает гидрофобным эффектом, защищает от сколов и царапин. Самовосстановление повреждений происходит под воздействием тепла.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2700
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 40500
+    }
+  ]
+},
+{
+  id: "formula-satin-zx",
+  collection: "formula",
+  name: "Formula PPF Satin ZX",
+  type: "satin",
+  article: "",
+  color: "Прозрачная",
+  finish: "Сатин",
+  thickness: "190 микрон",
+  roll: "1,524 × 15 м",
+  material: "Полиуретан TPU",
+  image: "",
+  description: "Прозрачная сатиновая антигравийная плёнка Formula PPF с гидрофобным эффектом, самовосстанавливающимся покрытием и средним Top Coat. Придаёт кузову благородный шелковистый вид.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 2700
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,524 × 15 м",
+      article: "",
+      price: 40500
+    }
+  ]
+},
   {
     id:"crystal-gloss",
     collection:"crystal",
