@@ -2147,7 +2147,7 @@ const products = [
   {
     id:"oversall-tpu2057", collection:"oversall",
     name:"Laser Silver", type:"gloss", article:"TPU2057",
-    color:"Silver", finish:"Глянец, с шиммером, Хамелеон",
+    color:"Gray", finish:"Глянец, с шиммером, Хамелеон",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
     line:"chameleon", image:"", description:"OVERSALL Laser Silver."
   },
