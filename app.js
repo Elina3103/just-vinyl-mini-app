@@ -5200,6 +5200,9 @@ function syncCollectionFilters(){
   if(lineFilters){
     lineFilters.hidden = !isCarlas;
   }
+  if(oversallLineFilters){
+  oversallLineFilters.hidden = !isOversall;
+}
 
   // Специальные фильтры Spectroll
   if(spectrollSection){
@@ -5223,7 +5226,7 @@ function syncCollectionFilters(){
   }
 
   // Сбрасываем линейки вне CARLAS
-  if(!isCarlas){
+  if(!isCarlas && !isOversall){
     activeLine = "all";
 
     const lineFilterRow = document.querySelector("#lineFilterRow");
@@ -5522,10 +5525,15 @@ function renderProducts(){
             matchesProductFinish(p, activeFilter) &&
             (activeColor === "all" ||
               getProductColorGroup(p) === activeColor) &&
-           (p.collection !== "carlas" ||
-  activeLine === "all" ||
-  getProductLines(p).some(line => line.id === activeLine))
-          )
+           (
+  (p.collection !== "carlas" ||
+    activeLine === "all" ||
+    getProductLines(p).some(line => line.id === activeLine))
+  &&
+  (p.collection !== "oversall" ||
+    activeOversallLine === "all" ||
+    p.line === activeOversallLine)
+)
     ) &&
 
     (!favoritesOnly || favorites.has(p.id))
