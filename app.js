@@ -1,3 +1,6 @@
+// ==================================================
+// JUST VINYL — ГЛАВНЫЙ ФАЙЛ ПРИЛОЖЕНИЯ
+// ==================================================
 const collections = [
   {id:"carlas",name:"Carlas",subtitle:"Цветной TPU",number:"01",kind:"COLOR TPU",tone:"warm"},
   {id:"oversall",name:"Oversall",subtitle:"Цветной PPF",number:"02",kind:"COLOR PPF",tone:"blue"},
