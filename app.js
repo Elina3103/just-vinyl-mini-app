@@ -2478,196 +2478,196 @@ const products = [
     name:"Modena Yellow", type:"gloss", article:"TPU3044",
     color:"Yellow", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Modena Yellow."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9542-1-600x600.webp", description:"OVERSALL Modena Yellow."
   },
   {
     id:"oversall-tpu3045", collection:"oversall",
     name:"Renovatting Ferrari Red", type:"gloss", article:"TPU3045",
     color:"Red", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Renovatting Ferrari Red."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3045-2-768x1024.jpg", description:"OVERSALL Renovatting Ferrari Red."
   },
   {
     id:"oversall-tpu3046", collection:"oversall",
     name:"Francesca Green", type:"gloss", article:"TPU3046",
     color:"Green", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Francesca Green."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9764-600x600.webp", description:"OVERSALL Francesca Green."
   },
   {
     id:"oversall-tpu3047", collection:"oversall",
     name:"Grayish Violet", type:"gloss", article:"TPU3047",
     color:"Purple", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Grayish Violet."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9805-600x600.webp", description:"OVERSALL Grayish Violet."
   },
   {
     id:"oversall-tpu3048", collection:"oversall",
     name:"Alpine Green", type:"gloss", article:"TPU3048",
     color:"Green", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Alpine Green."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9614-600x600.webp", description:"OVERSALL Alpine Green."
   },
   {
     id:"oversall-tpu3049", collection:"oversall",
     name:"Coal Gray", type:"gloss", article:"TPU3049",
     color:"Gray", finish:"Глянец, с шиммером",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Coal Gray."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9498-1-600x600.webp", description:"OVERSALL Coal Gray."
   },
   {
     id:"oversall-tpu3050", collection:"oversall",
     name:"Retro Green", type:"gloss", article:"TPU3050",
     color:"Green", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Retro Green."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9510-600x600.webp", description:"OVERSALL Retro Green."
   },
   {
     id:"oversall-tpu3051", collection:"oversall",
     name:"Deep Verdant Green", type:"gloss", article:"TPU3051",
     color:"Green", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Deep Verdant Green."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9544-600x600.webp", description:"OVERSALL Deep Verdant Green."
   },
   {
     id:"oversall-tpu3052", collection:"oversall",
     name:"Deep Glacier Blue", type:"gloss", article:"TPU3052",
     color:"Blue", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Deep Glacier Blue."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9516-600x600.webp", description:"OVERSALL Deep Glacier Blue."
   },
   {
     id:"oversall-tpu3054", collection:"oversall",
     name:"Pearlescent White", type:"gloss", article:"TPU3054",
     color:"White", finish:"Глянец, с шиммером",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Pearlescent White."
+    line:"diamond", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9615-600x600.webp", description:"OVERSALL Pearlescent White."
   },
   {
     id:"oversall-tpu3055", collection:"oversall",
     name:"Paint Chocolate", type:"gloss", article:"TPU3055",
     color:"Brown", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Paint Chocolate."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9511-2-600x600.webp", description:"OVERSALL Paint Chocolate."
   },
   {
     id:"oversall-tpu3056", collection:"oversall",
     name:"GT Violet", type:"gloss", article:"TPU3056",
     color:"Purple", finish:"Глянец, с шиммером",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL GT Violet."
+    line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3056-600x528.jpg", description:"OVERSALL GT Violet."
   },
   {
     id:"oversall-tpu3057", collection:"oversall",
     name:"Turquoise Green", type:"gloss", article:"TPU3057",
     color:"Green", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Turquoise Green. Цвета: зелёный и чёрный."
+    line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3057-600x507.jpg", description:"OVERSALL Turquoise Green. Цвета: зелёный и чёрный."
   },
   {
     id:"oversall-tpu3058", collection:"oversall",
     name:"Original Champagne Gold", type:"gloss", article:"TPU3058",
     color:"Gold", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Original Champagne Gold."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9640-1-600x600.webp", description:"OVERSALL Original Champagne Gold."
   },
   {
     id:"oversall-tpu3059", collection:"oversall",
     name:"Emerald Green Metallic", type:"gloss", article:"TPU3059",
     color:"Green", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Emerald Green Metallic."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/07/oversall-tpu3059-1-768x925.jpg", description:"OVERSALL Emerald Green Metallic."
   },
   {
     id:"oversall-tpu3060", collection:"oversall",
     name:"Verdant Green", type:"gloss", article:"TPU3060",
     color:"Green", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Verdant Green."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9543-1-600x600.webp", description:"OVERSALL Verdant Green."
   },
   {
     id:"oversall-tpu3061", collection:"oversall",
     name:"Turquoise Blue", type:"gloss", article:"TPU3061",
     color:"Blue", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Turquoise Blue."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9506-1-600x600.webp", description:"OVERSALL Turquoise Blue."
   },
   {
     id:"oversall-tpu3062", collection:"oversall",
     name:"Champagne Gold", type:"gloss", article:"TPU3062",
-    color:"Gold", finish:"Глянец",
+    color:"Gold", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Champagne Gold."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/tpu3062-2-768x576.jpg", description:"OVERSALL Champagne Gold."
   },
   {
     id:"oversall-tpu3063", collection:"oversall",
     name:"Arabic Gray", type:"gloss", article:"TPU3063",
     color:"Gray", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Arabic Gray."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3063-3.jpg", description:"OVERSALL Arabic Gray."
   },
   {
     id:"oversall-tpu3064", collection:"oversall",
     name:"Moonstone Gray", type:"gloss", article:"TPU3064",
     color:"Gray", finish:"Глянец, с шиммером",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Moonstone Gray."
+    line:"diamond", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9560-1-600x600.webp", description:"OVERSALL Moonstone Gray."
   },
   {
     id:"oversall-tpu3065", collection:"oversall",
     name:"Bright Graphite Gray", type:"gloss", article:"TPU3065",
     color:"Black", finish:"Глянец, с шиммером",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Bright Graphite Gray."
+    line:"diamond", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9535-600x600.webp", description:"OVERSALL Bright Graphite Gray."
   },
   {
     id:"oversall-tpu3066", collection:"oversall",
     name:"Metallic Black", type:"gloss", article:"TPU3066",
     color:"Black", finish:"Глянец, с шиммером",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Metallic Black."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9576-600x600.webp", description:"OVERSALL Metallic Black."
   },
   {
     id:"oversall-tpu3067", collection:"oversall",
     name:"Obsidian Black", type:"gloss", article:"TPU3067",
     color:"Black", finish:"Глянец, Металлик",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Obsidian Black."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9495-1-600x600.webp", description:"OVERSALL Obsidian Black."
   },
   {
     id:"oversall-tpu3069", collection:"oversall",
     name:"Sahara Yellow", type:"gloss", article:"TPU3069",
     color:"Beige", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Sahara Yellow."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9782-600x600.webp", description:"OVERSALL Sahara Yellow."
   },
   {
     id:"oversall-tpu3070", collection:"oversall",
     name:"Desert Storm", type:"gloss", article:"TPU3070",
     color:"Beige", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Desert Storm."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9626-1-600x600.webp", description:"OVERSALL Desert Storm."
   },
   {
     id:"oversall-tpu3071", collection:"oversall",
     name:"Desert Yellow", type:"gloss", article:"TPU3071",
     color:"Beige", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Desert Yellow."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9776-600x600.webp", description:"OVERSALL Desert Yellow."
   },
   {
     id:"oversall-tpu3072", collection:"oversall",
     name:"Orginal Desert Yellow", type:"gloss", article:"TPU3072",
     color:"Beige", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Orginal Desert Yellow."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9493-1-600x600.webp", description:"OVERSALL Orginal Desert Yellow."
   },
   {
     id:"oversall-tpu3073", collection:"oversall",
     name:"Porcelain Blue", type:"gloss", article:"TPU3073",
     color:"Blue", finish:"Глянец",
     thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-    line:"", image:"", description:"OVERSALL Porcelain Blue."
+    line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9497-600x600.webp", description:"OVERSALL Porcelain Blue."
   },
   // OVERSALL — партия 5 (50 позиций)
 {
@@ -2675,350 +2675,350 @@ const products = [
   name:"Volcanic Gray", type:"gloss", article:"TPU3074",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Volcanic Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3074-2.jpg", description:"OVERSALL Volcanic Gray."
 },
 {
   id:"oversall-tpu3075", collection:"oversall",
   name:"Super Black", type:"gloss", article:"TPU3075",
   color:"Black", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Super Black."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9532-1-600x600.webp", description:"OVERSALL Super Black."
 },
 {
   id:"oversall-tpu3076", collection:"oversall",
   name:"Papaiya Orange", type:"gloss", article:"TPU3076",
   color:"Orange", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Papaiya Orange."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3076-4.jpg", description:"OVERSALL Papaiya Orange."
 },
 {
   id:"oversall-tpu3077", collection:"oversall",
   name:"Madeira Metallic Gold", type:"gloss", article:"TPU3077",
   color:"Gold", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Madeira Metallic Gold. Цвета: коричневый и золото."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3077-3.jpg", description:"OVERSALL Madeira Metallic Gold. Цвета: коричневый и золото."
 },
 {
   id:"oversall-tpu3078", collection:"oversall",
   name:"Iced Berry Pink", type:"gloss", article:"TPU3078",
   color:"Pink", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Iced Berry Pink."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3078-600x551.jpg", description:"OVERSALL Iced Berry Pink."
 },
 {
   id:"oversall-tpu3079", collection:"oversall",
   name:"Glazed Tata Red", type:"gloss", article:"TPU3079",
   color:"Red", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Glazed Tata Red."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3079-600x567.jpg", description:"OVERSALL Glazed Tata Red."
 },
 {
   id:"oversall-tpu3080", collection:"oversall",
   name:"Peach Rosewood", type:"gloss", article:"TPU3080",
   color:"Brown", finish:"Глянец, с шиммером",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Peach Rosewood."
+  line:"diamond", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3080.jpg", description:"OVERSALL Peach Rosewood."
 },
 {
   id:"oversall-tpu3081", collection:"oversall",
   name:"Metallic Amethyst", type:"gloss", article:"TPU3081",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Metallic Amethyst."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9545-1-600x600.webp", description:"OVERSALL Metallic Amethyst."
 },
 {
   id:"oversall-tpu3082", collection:"oversall",
   name:"Cuprite", type:"gloss", article:"TPU3082",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Cuprite."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9555-1-600x600.webp", description:"OVERSALL Cuprite."
 },
 {
   id:"oversall-tpu3083", collection:"oversall",
   name:"Metallic Leblon Purple", type:"gloss", article:"TPU3083",
   color:"Brown", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Metallic Leblon Purple."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/3083-600x800.jpg", description:"OVERSALL Metallic Leblon Purple."
 },
 {
   id:"oversall-tpu3084", collection:"oversall",
   name:"Fantasy Fluorescent Yellow", type:"gloss", article:"TPU3084",
   color:"Yellow", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Fantasy Fluorescent Yellow."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3084-3.jpg", description:"OVERSALL Fantasy Fluorescent Yellow."
 },
 {
   id:"oversall-tpu3085", collection:"oversall",
   name:"Fantasy Gold Green", type:"gloss", article:"TPU3085",
   color:"Green", finish:"Глянец, Металлик",
-  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Fantasy Gold Green."
+  thickness:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3085-2.jpg", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"chameleon", image:"", description:"OVERSALL Fantasy Gold Green."
 },
 {
   id:"oversall-tpu3086", collection:"oversall",
   name:"Racing Green", type:"gloss", article:"TPU3086",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Racing Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3086-2.jpg", description:"OVERSALL Racing Green."
 },
 {
   id:"oversall-tpu3087", collection:"oversall",
   name:"Olive Green", type:"gloss", article:"TPU3087",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Olive Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9524-600x600.webp", description:"OVERSALL Olive Green."
 },
 {
   id:"oversall-tpu3088", collection:"oversall",
   name:"Aventurine Green", type:"gloss", article:"TPU3088",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Aventurine Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3088-600x497.jpg", description:"OVERSALL Aventurine Green."
 },
 {
   id:"oversall-tpu3089", collection:"oversall",
   name:"Sand Green", type:"gloss", article:"TPU3089",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Sand Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9542-600x600.webp", description:"OVERSALL Sand Green."
 },
 {
   id:"oversall-tpu3090", collection:"oversall",
   name:"Metallic Ice Blue", type:"gloss", article:"TPU3090",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Metallic Ice Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9643-1-600x600.webp", description:"OVERSALL Metallic Ice Blue."
 },
 {
   id:"oversall-tpu3091", collection:"oversall",
   name:"Gife Blue", type:"gloss", article:"TPU3091",
   color:"Blue", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Gife Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9508-600x600.webp", description:"OVERSALL Gife Blue."
 },
 {
   id:"oversall-tpu3092", collection:"oversall",
   name:"Lugano Blue", type:"gloss", article:"TPU3092",
   color:"Blue", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Lugano Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9510-2-600x600.webp", description:"OVERSALL Lugano Blue."
 },
 {
   id:"oversall-tpu3093", collection:"oversall",
   name:"Gentian Blue", type:"gloss", article:"TPU3093",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Gentian Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9502-1-600x600.webp", description:"OVERSALL Gentian Blue."
 },
 {
   id:"oversall-tpu3094", collection:"oversall",
   name:"Metallic Blue", type:"gloss", article:"TPU3094",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Metallic Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3094-600x658.jpg", description:"OVERSALL Metallic Blue."
 },
 {
   id:"oversall-tpu3095", collection:"oversall",
   name:"Elegant Gray", type:"gloss", article:"TPU3095",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Elegant Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3095-2.jpg", description:"OVERSALL Elegant Gray."
 },
 {
   id:"oversall-tpu3097", collection:"oversall",
   name:"Signal Yellow", type:"gloss", article:"TPU3097",
   color:"Yellow", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Signal Yellow."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9535-2-600x600.webp", description:"OVERSALL Signal Yellow."
 },
 {
   id:"oversall-tpu3098", collection:"oversall",
   name:"Crystal Orange Red", type:"gloss", article:"TPU3098",
   color:"Orange", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Crystal Orange Red."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3098-2.jpg", description:"OVERSALL Crystal Orange Red."
 },
 {
   id:"oversall-tpu3099", collection:"oversall",
   name:"Lava Orange A", type:"gloss", article:"TPU3099",
   color:"Orange", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Lava Orange A."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9817-2-600x600.webp", description:"OVERSALL Lava Orange A."
 },
 {
   id:"oversall-tpu3100", collection:"oversall",
   name:"Shell Pink", type:"gloss", article:"TPU3100",
   color:"Pink", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Shell Pink."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9774-600x600.webp", description:"OVERSALL Shell Pink."
 },
 {
   id:"oversall-tpu3101", collection:"oversall",
   name:"Provence Purple", type:"gloss", article:"TPU3101",
   color:"Purple", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Provence Purple."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9807-600x600.webp", description:"OVERSALL Provence Purple."
 },
 {
   id:"oversall-tpu3102", collection:"oversall",
   name:"Starlight Ruby Red", type:"gloss", article:"TPU3102",
   color:"Red", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Starlight Ruby Red."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9501-600x600.webp", description:"OVERSALL Starlight Ruby Red."
 },
 {
   id:"oversall-tpu3104", collection:"oversall",
   name:"Armoured Green (Mouse Green)", type:"gloss", article:"TPU3104",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Armoured Green (Mouse Green)."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9500-2-600x600.webp", description:"OVERSALL Armoured Green (Mouse Green)."
 },
 {
   id:"oversall-tpu3105", collection:"oversall",
   name:"Onium Green", type:"gloss", article:"TPU3105",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Onium Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9498-600x600.webp", description:"OVERSALL Onium Green."
 },
 {
   id:"oversall-tpu3106", collection:"oversall",
   name:"Acid Green", type:"gloss", article:"TPU3106",
   color:"Yellow", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Acid Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/tpu3106-2-600x600.jpg", description:"OVERSALL Acid Green."
 },
 {
   id:"oversall-tpu3107", collection:"oversall",
   name:"Grayish Green", type:"gloss", article:"TPU3107",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Grayish Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9618-1-600x600.webp", description:"OVERSALL Grayish Green."
 },
 {
   id:"oversall-tpu3109", collection:"oversall",
   name:"Black Olive Green", type:"gloss", article:"TPU3109",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Black Olive Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3109-2-768x576.jpg", description:"OVERSALL Black Olive Green."
 },
 {
   id:"oversall-tpu3110", collection:"oversall",
   name:"Meisen Blue", type:"gloss", article:"TPU3110",
   color:"Blue", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Meisen Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9493-600x600.webp", description:"OVERSALL Meisen Blue."
 },
 {
   id:"oversall-tpu3111", collection:"oversall",
   name:"Miami Blue", type:"gloss", article:"TPU3111",
   color:"Blue", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Miami Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9496-600x600.webp", description:"OVERSALL Miami Blue."
 },
 {
   id:"oversall-tpu3112", collection:"oversall",
   name:"Neptune Blue", type:"gloss", article:"TPU3112",
   color:"Blue", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Neptune Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9540-1-600x600.webp", description:"OVERSALL Neptune Blue."
 },
 {
   id:"oversall-tpu3113", collection:"oversall",
   name:"Agate Gray", type:"gloss", article:"TPU3113",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Agate Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9566-600x600.webp", description:"OVERSALL Agate Gray."
 },
 {
   id:"oversall-tpu3114", collection:"oversall",
   name:"Cement Light Gray", type:"gloss", article:"TPU3114",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Cement Light Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9491-600x600.webp", description:"OVERSALL Cement Light Gray."
 },
 {
   id:"oversall-tpu3115", collection:"oversall",
   name:"Mystery Gray", type:"gloss", article:"TPU3115",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Mystery Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/tpu3115-1-768x1024.jpg", description:"OVERSALL Mystery Gray."
 },
 {
   id:"oversall-tpu3116", collection:"oversall",
   name:"Slate Gray Light", type:"gloss", article:"TPU3116",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Slate Gray Light."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9546-600x600.webp", description:"OVERSALL Slate Gray Light."
 },
 {
   id:"oversall-tpu3117", collection:"oversall",
   name:"Polar Gray", type:"gloss", article:"TPU3117",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Polar Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9498-2-600x600.webp", description:"OVERSALL Polar Gray."
 },
 {
   id:"oversall-tpu3118", collection:"oversall",
   name:"Brocade Red", type:"gloss", article:"TPU3118",
   color:"Red", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Brocade Red."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9496-2-600x600.webp", description:"OVERSALL Brocade Red."
 },
 {
   id:"oversall-tpu3119", collection:"oversall",
   name:"Bright Black Charm Purple", type:"gloss", article:"TPU3119",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Bright Black Charm Purple."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/tpu3119-2-576x1024.jpg", description:"OVERSALL Bright Black Charm Purple."
 },
 {
   id:"oversall-tpu3120", collection:"oversall",
   name:"Eucalyptus Blue", type:"gloss", article:"TPU3120",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Eucalyptus Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9503-600x600.webp", description:"OVERSALL Eucalyptus Blue."
 },
 {
   id:"oversall-tpu3121", collection:"oversall",
   name:"Mamba Green", type:"gloss", article:"TPU3121",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Mamba Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3121-600x488.jpg", description:"OVERSALL Mamba Green."
 },
 {
   id:"oversall-tpu3122", collection:"oversall",
   name:"Metallic British Green", type:"gloss", article:"TPU3122",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Metallic British Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3122-3-768x998.jpg", description:"OVERSALL Metallic British Green."
 },
 {
   id:"oversall-tpu3123", collection:"oversall",
   name:"British Green", type:"gloss", article:"TPU3123",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL British Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3123-600x605.jpg", description:"OVERSALL British Green."
 },
 {
   id:"oversall-tpu3124", collection:"oversall",
   name:"Diamond Aurora Green", type:"gloss", article:"TPU3124",
   color:"Green", finish:"Глянец, Хамелеон",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Diamond Aurora Green. Цвета: зелёный и фиолетовый."
+  line:"diamond", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9625-600x600.webp", description:"OVERSALL Diamond Aurora Green. Цвета: зелёный и фиолетовый."
 },
 {
   id:"oversall-tpu3125", collection:"oversall",
   name:"Carbon Grayish Blue", type:"gloss", article:"TPU3125",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Carbon Grayish Blue."
+  line:"carbon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3125-600x679.jpg", description:"OVERSALL Carbon Grayish Blue."
 },
 {
   id:"oversall-tpu3127", collection:"oversall",
   name:"Brooklyn Gray", type:"gloss", article:"TPU3127",
   color:"Gray", finish:"Глянец, с шиммером",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Brooklyn Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9548-1-600x600.webp", description:"OVERSALL Brooklyn Gray."
 },
 // OVERSALL — партия 6 (50 позиций)
 {
@@ -3026,350 +3026,350 @@ const products = [
   name:"Berina Gray", type:"gloss", article:"TPU3128",
   color:"Gray", finish:"Глянец, с шиммером",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Berina Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3128-600x609.jpg", description:"OVERSALL Berina Gray."
 },
 {
   id:"oversall-tpu3129", collection:"oversall",
   name:"Blue Crystal Black", type:"gloss", article:"TPU3129",
   color:"Black", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Blue Crystal Black."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/oversall-tpu3129-1.jpg", description:"OVERSALL Blue Crystal Black."
 },
 {
   id:"oversall-tpu3130", collection:"oversall",
   name:"High Elegant White", type:"gloss", article:"TPU3130",
   color:"White", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL High Elegant White."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9523-2-600x600.webp", description:"OVERSALL High Elegant White."
 },
 {
   id:"oversall-tpu3131", collection:"oversall",
   name:"Pepper White", type:"gloss", article:"TPU3131",
   color:"Beige", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Pepper White."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3131-600x652.jpg", description:"OVERSALL Pepper White."
 },
 {
   id:"oversall-tpu3132", collection:"oversall",
   name:"Rock Gray", type:"gloss", article:"TPU3132",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Rock Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9499-1-600x600.webp", description:"OVERSALL Rock Gray."
 },
 {
   id:"oversall-tpu3133", collection:"oversall",
   name:"Gotland Green", type:"gloss", article:"TPU3133",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Gotland Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9555-2-600x600.webp", description:"OVERSALL Gotland Green."
 },
 {
   id:"oversall-tpu3134", collection:"oversall",
   name:"Sonoma Green", type:"gloss", article:"TPU3134",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Sonoma Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/IMG_1007.jpg", description:"OVERSALL Sonoma Green."
 },
 {
   id:"oversall-tpu3135", collection:"oversall",
   name:"Sepang Blue", type:"gloss", article:"TPU3135",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Sepang Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9508-1-600x600.webp", description:"OVERSALL Sepang Blue."
 },
 {
   id:"oversall-tpu3136", collection:"oversall",
   name:"Navarre Blue", type:"gloss", article:"TPU3136",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Navarre Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3136-600x664.jpg", description:"OVERSALL Navarre Blue."
 },
 {
   id:"oversall-tpu3137", collection:"oversall",
   name:"Nardo Gray", type:"gloss", article:"TPU3137",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Nardo Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9528-1-600x600.webp", description:"OVERSALL Nardo Gray."
 },
 {
   id:"oversall-tpu3138", collection:"oversall",
   name:"Tourmaline Gray", type:"gloss", article:"TPU3138",
   color:"Gray", finish:"Глянец, с шиммером",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Tourmaline Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu3138-3.jpg", description:"OVERSALL Tourmaline Gray."
 },
 {
   id:"oversall-tpu3139", collection:"oversall",
   name:"Combat Green", type:"gloss", article:"TPU3139",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Combat Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9517-600x600.webp", description:"OVERSALL Combat Green."
 },
 {
   id:"oversall-tpu3140", collection:"oversall",
   name:"Viper Green", type:"gloss", article:"TPU3140",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Viper Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/TPU3140-600x600.webp", description:"OVERSALL Viper Green."
 },
 {
   id:"oversall-tpu3141", collection:"oversall",
   name:"Lizard Green", type:"gloss", article:"TPU3141",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Lizard Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3141-600x554.jpg", description:"OVERSALL Lizard Green."
 },
 {
   id:"oversall-tpu3142", collection:"oversall",
   name:"Hell Green", type:"gloss", article:"TPU3142",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Hell Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/tpu3142-8-768x960.jpg", description:"OVERSALL Hell Green."
 },
 {
   id:"oversall-tpu3143", collection:"oversall",
   name:"Battleship Gray", type:"gloss", article:"TPU3143",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Battleship Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9553-600x600.webp", description:"OVERSALL Battleship Gray."
 },
 {
   id:"oversall-tpu3144", collection:"oversall",
   name:"Brigh Dark Gray", type:"gloss", article:"TPU3144",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Brigh Dark Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3144-600x606.jpg", description:"OVERSALL Brigh Dark Gray."
 },
 {
   id:"oversall-tpu3147", collection:"oversall",
   name:"Nano Gray", type:"gloss", article:"TPU3147",
   color:"Gray", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Nano Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3147-600x561.jpg", description:"OVERSALL Nano Gray."
 },
 {
   id:"oversall-tpu3149", collection:"oversall",
   name:"Martin Racing Green", type:"gloss", article:"TPU3149",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Martin Racing Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/3149-600x776.jpg", description:"OVERSALL Martin Racing Green."
 },
 {
   id:"oversall-tpu3150", collection:"oversall",
   name:"Hardlin Green", type:"gloss", article:"TPU3150",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Hardlin Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/09/3150-600x523.jpg", description:"OVERSALL Hardlin Green."
 },
 {
   id:"oversall-tpu3151", collection:"oversall",
   name:"Rainbow Emerald", type:"gloss", article:"TPU3151",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Rainbow Emerald."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/tpu3151-3-768x1024.jpg", description:"OVERSALL Rainbow Emerald."
 },
 {
   id:"oversall-tpu3152", collection:"oversall",
   name:"Shark Blue", type:"gloss", article:"TPU3152",
   color:"Blue", finish:"Глянец, с шиммером",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Shark Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9569-1-600x600.webp", description:"OVERSALL Shark Blue."
 },
 {
   id:"oversall-tpu3153", collection:"oversall",
   name:"Royal Indigo", type:"gloss", article:"TPU3153",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Royal Indigo."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3153-600x637.jpg", description:"OVERSALL Royal Indigo."
 },
 {
   id:"oversall-tpu3154", collection:"oversall",
   name:"Diamond Blue", type:"gloss", article:"TPU3154",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Diamond Blue."
+  line:"diamond", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3154-600x660.jpg", description:"OVERSALL Diamond Blue."
 },
 {
   id:"oversall-tpu3155", collection:"oversall",
   name:"Silver Fox Gray", type:"gloss", article:"TPU3155",
   color:"Silver", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Silver Fox Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/3155-600x675.jpg", description:"OVERSALL Silver Fox Gray."
 },
 {
   id:"oversall-tpu3156", collection:"oversall",
   name:"Racing Green", type:"gloss", article:"TPU3156",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Racing Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9533-2-600x600.webp", description:"OVERSALL Racing Green."
 },
 {
   id:"oversall-tpu3157", collection:"oversall",
   name:"Cold Crystal Light Blue", type:"gloss", article:"TPU3157",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Cold Crystal Light Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/TPU3157-600x600.webp", description:"OVERSALL Cold Crystal Light Blue."
 },
 {
   id:"oversall-tpu3158", collection:"oversall",
   name:"Brilliant Magenta", type:"gloss", article:"TPU3158",
   color:"Red", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Brilliant Magenta."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9502-600x600.webp", description:"OVERSALL Brilliant Magenta."
 },
 {
   id:"oversall-tpu3159", collection:"oversall",
   name:"Parrot Green", type:"gloss", article:"TPU3159",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Parrot Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/12/tpu3159-3.jpg", description:"OVERSALL Parrot Green."
 },
 {
   id:"oversall-tpu3160", collection:"oversall",
   name:"Colorful Ice Blue", type:"gloss", article:"TPU3160",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Colorful Ice Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9689-600x600.webp", description:"OVERSALL Colorful Ice Blue."
 },
 {
   id:"oversall-tpu3161", collection:"oversall",
   name:"Paint RS Pearl Grape Purple", type:"gloss", article:"TPU3161",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Paint RS Pearl Grape Purple."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/06/TPU3161-600x600.webp", description:"OVERSALL Paint RS Pearl Grape Purple."
 },
 {
   id:"oversall-tpu3162", collection:"oversall",
   name:"Crystal Sapphire Blue", type:"gloss", article:"TPU3162",
   color:"Blue", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Crystal Sapphire Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9795-600x600.webp", description:"OVERSALL Crystal Sapphire Blue."
 },
 {
   id:"oversall-tpu3163", collection:"oversall",
   name:"Shadow Blue", type:"gloss", article:"TPU3163",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Shadow Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9503-1-600x600.webp", description:"OVERSALL Shadow Blue."
 },
 {
   id:"oversall-tpu3164", collection:"oversall",
   name:"Paint Passion Pink", type:"gloss", article:"TPU3164",
   color:"Pink", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Paint Passion Pink."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9519-600x600.webp", description:"OVERSALL Paint Passion Pink."
 },
 {
   id:"oversall-tpu3165", collection:"oversall",
   name:"Paint Burgundy Red", type:"gloss", article:"TPU3165",
   color:"Red", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Paint Burgundy Red."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9548-2-600x600.webp", description:"OVERSALL Paint Burgundy Red."
 },
 {
   id:"oversall-tpu3166", collection:"oversall",
   name:"Glass Blue", type:"gloss", article:"TPU3166",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Glass Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9509-1-600x600.webp", description:"OVERSALL Glass Blue."
 },
 {
   id:"oversall-tpu3168", collection:"oversall",
   name:"Ultra Violet", type:"gloss", article:"TPU3168",
   color:"Purple", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Ultra Violet."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9812-600x600.webp", description:"OVERSALL Ultra Violet."
 },
 {
   id:"oversall-tpu3170", collection:"oversall",
   name:"Crystal Olive Green", type:"gloss", article:"TPU3170",
   color:"Green", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Crystal Olive Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9511-1-600x600.webp", description:"OVERSALL Crystal Olive Green."
 },
 {
   id:"oversall-tpu3171", collection:"oversall",
   name:"Mokami", type:"gloss", article:"TPU3171",
   color:"Gold", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Mokami."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9762-600x600.webp", description:"OVERSALL Mokami."
 },
 {
   id:"oversall-tpu3173", collection:"oversall",
   name:"Yanwei Purple", type:"gloss", article:"TPU3173",
   color:"Purple", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Yanwei Purple."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9811-600x600.webp", description:"OVERSALL Yanwei Purple."
 },
 {
   id:"oversall-tpu3174", collection:"oversall",
   name:"Blazing Flames Orange", type:"gloss", article:"TPU3174",
   color:"Orange", finish:"Глянец",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Blazing Flames Orange."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9815-600x600.webp", description:"OVERSALL Blazing Flames Orange."
 },
 {
   id:"oversall-tpu4001", collection:"oversall",
   name:"Liquid Metallic Mousse White", type:"gloss", article:"TPU4001",
   color:"White", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Mousse White."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9514-600x600.webp", description:"OVERSALL Liquid Metallic Mousse White."
 },
 {
   id:"oversall-tpu4002", collection:"oversall",
   name:"Liquid Metallic Coffee", type:"gloss", article:"TPU4002",
   color:"Brown", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Coffee."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9550-1-600x600.webp", description:"OVERSALL Liquid Metallic Coffee."
 },
 {
   id:"oversall-tpu4003", collection:"oversall",
   name:"Liquid Metallic Shell Pink", type:"gloss", article:"TPU4003",
   color:"Pink", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Shell Pink."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9619-600x600.webp", description:"OVERSALL Liquid Metallic Shell Pink."
 },
 {
   id:"oversall-tpu4004", collection:"oversall",
   name:"Liquid Metallic Jedi Pink", type:"gloss", article:"TPU4004",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Jedi Pink."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu4004-2.jpg", description:"OVERSALL Liquid Metallic Jedi Pink."
 },
 {
   id:"oversall-tpu4005", collection:"oversall",
   name:"Liquid Metallic Logan Berry", type:"gloss", article:"TPU4005",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Logan Berry."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu4005-3.jpg", description:"OVERSALL Liquid Metallic Logan Berry."
 },
 {
   id:"oversall-tpu4006", collection:"oversall",
   name:"Liquid Metallic Cherry Red", type:"gloss", article:"TPU4006",
   color:"Red", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Cherry Red."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9567-600x600.webp", description:"OVERSALL Liquid Metallic Cherry Red."
 },
 {
   id:"oversall-tpu4007", collection:"oversall",
   name:"Liquid Metallic Purple", type:"gloss", article:"TPU4007",
   color:"Purple", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Purple."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9571-1-600x600.webp", description:"OVERSALL Liquid Metallic Purple."
 },
 {
   id:"oversall-tpu4008", collection:"oversall",
   name:"Liquid Metallic Cangling Green", type:"gloss", article:"TPU4008",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Cangling Green."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9538-600x600.webp", description:"OVERSALL Liquid Metallic Cangling Green."
 },
 {
   id:"oversall-tpu4009", collection:"oversall",
   name:"Liquid Metallic Grace Green", type:"gloss", article:"TPU4009",
   color:"Green", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Grace Green."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9507-600x600.webp", description:"OVERSALL Liquid Metallic Grace Green."
 },
 // OVERSALL — партия 7 (50 позиций)
 {
@@ -3377,238 +3377,280 @@ const products = [
   name:"Liquid Metallic Stratosphere Blue", type:"gloss", article:"TPU4010",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Stratosphere Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9526-1-600x600.webp", description:"OVERSALL Liquid Metallic Stratosphere Blue."
 },
 {
   id:"oversall-tpu4011", collection:"oversall",
   name:"Liquid Metallic Interstellar Blue", type:"gloss", article:"TPU4011",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Interstellar Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/tpu4011-2.jpg", description:"OVERSALL Liquid Metallic Interstellar Blue."
 },
 {
   id:"oversall-tpu4012", collection:"oversall",
   name:"Liquid Metallic Tungsten Blue", type:"gloss", article:"TPU4012",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Tungsten Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9532-600x600.webp", description:"OVERSALL Liquid Metallic Tungsten Blue."
 },
 {
   id:"oversall-tpu4013", collection:"oversall",
   name:"Liquid Metallic Grayish Blue", type:"gloss", article:"TPU4013",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Grayish Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9531-1-600x600.webp", description:"OVERSALL Liquid Metallic Grayish Blue."
 },
 {
   id:"oversall-tpu4014", collection:"oversall",
   name:"Liquid Metallic Somato Blue", type:"gloss", article:"TPU4014",
   color:"Blue", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Somato Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9536-600x600.webp", description:"OVERSALL Liquid Metallic Somato Blue."
 },
 {
   id:"oversall-tpu4015", collection:"oversall",
   name:"Liquid Metallic High-grade Gray", type:"gloss", article:"TPU4015",
   color:"Silver", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic High-grade Gray."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9530-1-600x600.webp", description:"OVERSALL Liquid Metallic High-grade Gray."
 },
 {
   id:"oversall-tpu4016", collection:"oversall",
   name:"Liquid Metallic Ebony Gray", type:"gloss", article:"TPU4016",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Ebony Gray."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9535-1-600x600.webp", description:"OVERSALL Liquid Metallic Ebony Gray."
 },
 {
   id:"oversall-tpu4017", collection:"oversall",
   name:"Liquid Aluminum Mercury", type:"gloss", article:"TPU4017",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Aluminum Mercury."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9537-600x600.webp", description:"OVERSALL Liquid Aluminum Mercury."
 },
 {
   id:"oversall-tpu4018", collection:"oversall",
   name:"Liquid Metallic Titanium Silver", type:"gloss", article:"TPU4018",
   color:"Silver", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Titanium Silver."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9496-3-600x600.webp", description:"OVERSALL Liquid Metallic Titanium Silver."
 },
 {
   id:"oversall-tpu4019", collection:"oversall",
   name:"Liquid Metallic Tungsten Steel", type:"gloss", article:"TPU4019",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Tungsten Steel."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9581-600x600.webp", description:"OVERSALL Liquid Metallic Tungsten Steel."
 },
 {
   id:"oversall-tpu4020", collection:"oversall",
   name:"Liquid Metallic Bronze", type:"gloss", article:"TPU4020",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Bronze."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9550-600x600.webp", description:"OVERSALL Liquid Metallic Bronze."
 },
 {
   id:"oversall-tpu4021", collection:"oversall",
   name:"Liquid Metallic Coffee Gray", type:"gloss", article:"TPU4021",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Coffee Gray."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9637-600x600.webp", description:"OVERSALL Liquid Metallic Coffee Gray."
 },
 {
   id:"oversall-tpu4022", collection:"oversall",
   name:"Liquid Metallic Titanium Gray", type:"gloss", article:"TPU4022",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Titanium Gray."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9559-1-600x600.webp", description:"OVERSALL Liquid Metallic Titanium Gray."
 },
 {
   id:"oversall-tpu4023", collection:"oversall",
   name:"Liquid Metallic Gun Gray", type:"gloss", article:"TPU4023",
   color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Gun Gray."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9530-2-600x600.webp", description:"OVERSALL Liquid Metallic Gun Gray."
 },
 {
   id:"oversall-tpu4024", collection:"oversall",
   name:"Liquid Metallic Black", type:"gloss", article:"TPU4024",
   color:"Black", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Metallic Black."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9575-600x600.webp", description:"OVERSALL Liquid Metallic Black."
 },
 {
   id:"oversall-tpu4025", collection:"oversall",
   name:"Liquid Dark Silver", type:"gloss", article:"TPU4025",
-  color:"Silver", finish:"Глянец, Металлик",
+  color:"Gray", finish:"Глянец, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Liquid Dark Silver."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9562-600x600.webp", description:"OVERSALL Liquid Dark Silver."
+},
+{
+  id:"oversall-tpu4027", collection:"oversall",
+  name:"Liquid Metal Deep Gray", type:"gloss", article:"TPU4027",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9582-600x600.webp", description:"OVERSALL Liquid Metal Deep Gray."
+},
+{
+  id:"oversall-tpu4026", collection:"oversall",
+  name:"Liquid Metal Agate Green", type:"gloss", article:"TPU4026",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9561-600x600.webp", description:"OVERSALL Liquid Metal Deep Agate Green."
+},
+{
+  id:"oversall-tpu4028", collection:"oversall",
+  name:"Liquid Metal Star Silver", type:"gloss", article:"TPU4028",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9639-600x600.webp", description:"OVERSALL Liquid Metal Star Silver."
+},
+{
+  id:"oversall-tpu4029", collection:"oversall",
+  name:"Liquid Shadow Gold", type:"gloss", article:"TPU4029",
+  color:"Gold", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/06/tpu4029-1.jpg", description:"OVERSALL Liquid Shadow Gold."
 },
 {
   id:"oversall-tpu5001", collection:"oversall",
   name:"Matte Desert Yellow", type:"matte", article:"TPU5001",
   color:"Beige", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Desert Yellow."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9664-600x600.webp", description:"OVERSALL Matte Desert Yellow."
 },
 {
   id:"oversall-tpu5002", collection:"oversall",
   name:"Matte AMG Desert Yellow", type:"matte", article:"TPU5002",
   color:"Beige", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte AMG Desert Yellow."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5002-2-768x1024.jpg", description:"OVERSALL Matte AMG Desert Yellow."
 },
 {
   id:"oversall-tpu5003", collection:"oversall",
   name:"Matte Magic Flame Brazilian Green", type:"matte", article:"TPU5003",
   color:"Green", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Magic Flame Brazilian Green."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5003-3-768x576.jpg", description:"OVERSALL Matte Magic Flame Brazilian Green."
 },
 {
   id:"oversall-tpu5004", collection:"oversall",
   name:"Matte Capri Grayish Purple", type:"matte", article:"TPU5004",
   color:"Purple", finish:"Мат, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Capri Grayish Purple."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9620-600x600.webp", description:"OVERSALL Matte Capri Grayish Purple."
 },
 {
   id:"oversall-tpu5005", collection:"oversall",
   name:"Ultra-Matte Electroplate Purple", type:"satin", article:"TPU5005",
   color:"Red", finish:"Сатин",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Ultra-Matte Electroplate Purple."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5005-2-768x576.jpg", description:"OVERSALL Ultra-Matte Electroplate Purple."
 },
 {
   id:"oversall-tpu5006", collection:"oversall",
   name:"Matte Alexander Silver", type:"matte", article:"TPU5006",
   color:"Silver", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Alexander Silver."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5006-2-576x1024.jpg", description:"OVERSALL Matte Alexander Silver."
 },
 {
   id:"oversall-tpu5008", collection:"oversall",
   name:"Matte Liquid Metallic Somato Blue", type:"matte", article:"TPU5008",
   color:"Blue", finish:"Мат, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Liquid Metallic Somato Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9736-600x600.webp", description:"OVERSALL Matte Liquid Metallic Somato Blue."
 },
 {
   id:"oversall-tpu5009", collection:"oversall",
   name:"Satin Liquid Metallic Star Silver", type:"satin", article:"TPU5009",
   color:"Silver", finish:"Сатин, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Satin Liquid Metallic Star Silver."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5009-3-768x1024.jpg", description:"OVERSALL Satin Liquid Metallic Star Silver."
 },
 {
   id:"oversall-tpu5010", collection:"oversall",
   name:"Matte Blue Charm Gold", type:"matte", article:"TPU5010",
   color:"Gold", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Blue Charm Gold."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/5010-600x825.jpg", description:"OVERSALL Matte Blue Charm Gold."
 },
 {
   id:"oversall-tpu5011", collection:"oversall",
   name:"Matte Sports Yellow", type:"matte", article:"TPU5011",
   color:"Yellow", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Sports Yellow."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5011-3-600x600.jpg", description:"OVERSALL Matte Sports Yellow."
 },
 {
   id:"oversall-tpu5012", collection:"oversall",
   name:"Matte Shining Orange", type:"matte", article:"TPU5012",
   color:"Orange", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Shining Orange."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2026/12/IMG_9701-600x600.webp", description:"OVERSALL Matte Shining Orange."
 },
 {
   id:"oversall-tpu5013", collection:"oversall",
   name:"Matte Fantasy Grayish Green", type:"matte", article:"TPU5013",
   color:"Green", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Fantasy Grayish Green."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5013-3-576x1024.jpg", description:"OVERSALL Matte Fantasy Grayish Green."
 },
 {
   id:"oversall-tpu5014", collection:"oversall",
   name:"Matte Mysterious Green", type:"matte", article:"TPU5014",
   color:"Green", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Mysterious Green."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5014-2-600x600.jpg", description:"OVERSALL Matte Mysterious Green."
 },
 {
   id:"oversall-tpu5015", collection:"oversall",
   name:"Matte Shark Gray", type:"matte", article:"TPU5015",
   color:"Gray", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Shark Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5015-5.jpg", description:"OVERSALL Matte Shark Gray."
 },
 {
   id:"oversall-tpu5016", collection:"oversall",
   name:"Matte Metal Space Gray", type:"matte", article:"TPU5016",
   color:"Gray", finish:"Мат, Металлик",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Metal Space Gray."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5016-2-600x600.jpg", description:"OVERSALL Matte Metal Space Gray."
 },
 {
   id:"oversall-tpu5017", collection:"oversall",
   name:"Matte Purple Mist Silver", type:"matte", article:"TPU5017",
   color:"Purple", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Purple Mist Silver."
+  line:"chameleon", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5017-5.jpg", description:"OVERSALL Matte Purple Mist Silver."
 },
 {
   id:"oversall-tpu5018", collection:"oversall",
   name:"Satin Liquid Metallic Blue", type:"satin", article:"TPU5018",
   color:"Blue", finish:"Сатин",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Satin Liquid Metallic Blue."
+  line:"liquid-metallic", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5018-3-768x576.jpg", description:"OVERSALL Satin Liquid Metallic Blue."
 },
 {
   id:"oversall-tpu5019", collection:"oversall",
   name:"Matte Black Phantom Blue", type:"matte", article:"TPU5019",
   color:"Blue", finish:"Мат",
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
-  line:"", image:"", description:"OVERSALL Matte Black Phantom Blue."
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5019-2-768x432.jpg", description:"OVERSALL Matte Black Phantom Blue."
+},
+{
+  id:"oversall-tpu5020", collection:"oversall",
+  name:"Matte Midnight Black", type:"matte", article:"TPU5020",
+  color:"Black", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5020-2-768x1024.jpg", description:"OVERSALL Matte Midnight Black."
+},
+{
+  id:"oversall-tpu5021", collection:"oversall",
+  name:"Matte Deep Gray", type:"matte", article:"TPU5021",
+  color:"Gray", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu5021-2-768x512.jpg", description:"OVERSALL Matte Deep Gray."
 },
 {
   id:"oversall-tpu5022", collection:"oversall",
