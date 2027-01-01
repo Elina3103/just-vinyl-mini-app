@@ -5366,7 +5366,7 @@ function getProductColorGroup(p){
     return "transparent";
   }
 
-  if(p.type !== "color") return "";
+  if(p.type !== "color" && p.collection !== "oversall") return "";
 
   const colorGroups = {
     black: ["black"],
