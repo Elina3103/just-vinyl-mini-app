@@ -2073,10 +2073,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM06",
   color:"Satin Chrome Black",
-  finish:"Хром",
+  finish:"Сатин",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3637-3531-4639-b136-326665303331/18e3d61a522dccb33c298e34b56b5770.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность. Хром."
 },
 {
   id:"carlas-satin-chrome-light-black",
@@ -2085,10 +2085,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM06L",
   color:"Satin Chrome Light Black",
-  finish:"Хром",
+  finish:"Сатин",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3062-3232-4033-b536-623864626533/7b0e4311f033d56544817c4036ad72ec.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-chameleon-jialing-river-green",
@@ -2097,10 +2097,10 @@ const products = [
   type:"color",
   article:"CLS-TPURM04",
   color:"Matte Chrome Chameleon Jialing River Green",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3865-3264-4662-a437-663564363536/1bf250a3da14844da9b39c5167294935.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон. Хром."
 },
 {
   id:"carlas-matte-chrome-chameleon-lilac",
@@ -2109,10 +2109,10 @@ const products = [
   type:"color",
   article:"CLS-TPURM20",
   color:"Matte Chrome Chameleon Lilac",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3738-3533-4137-b862-656461396538/7f8ca464c01ae63ef143bf6159bad2b8.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон. Хром."
 },
 {
   id:"carlas-matte-chrome-metal-serenity-blue",
@@ -2121,10 +2121,10 @@ const products = [
   type:"color",
   article:"CLS-TPUM7105N",
   color:"Matte Chrome Metal Serenity Blue",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3831-3466-4133-b466-333834666362/188368f29b8056f27fa58d595ca40967.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-liquid-metal-lotus-orange",
@@ -2145,10 +2145,10 @@ const products = [
   type:"color",
   article:"CLS-TPU7120",
   color:"Chrome Metal Grape Purple",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3339-6239-4934-b562-623339613761/39dc14e147244ec3f255deae4750e534.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-grey-silver",
@@ -2157,10 +2157,10 @@ const products = [
   type:"color",
   article:"CLS-TPUMLD08S",
   color:"Matte Chrome Grey Silver",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6535-3665-4132-a230-363561316131/a123d4184e4b0e18b0b7fa985a4c6271.jpg",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-metal-grape-purple",
@@ -2169,10 +2169,10 @@ const products = [
   type:"color",
   article:"CLS-TPUM7120",
   color:"Matte Chrome Metal Grape Purple",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3937-3736-4564-b433-626261326465/5037f3382b259d6aef12227418cf49c2.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-chrome-metal-lotus-orange",
@@ -2181,10 +2181,10 @@ const products = [
   type:"color",
   article:"CLS-TPU7112F",
   color:"Chrome Metal Lotus Orange",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3532-3765-4136-b339-616663373732/3987a4027320e5314fa2bcf3a9b64651.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-metal-magenta",
@@ -2193,10 +2193,10 @@ const products = [
   type:"color",
   article:"CLS-TPUM7101Y",
   color:"Matte Chrome Metal Magenta",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3966-3138-4630-b565-393231393430/b3f3d352eb6deedcef7d93cffeb36fe2.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-chrome-metal-serenity-black",
@@ -2205,10 +2205,10 @@ const products = [
   type:"color",
   article:"CLS-TPU7105N",
   color:"Chrome Metal Serenity Black",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3231-3932-4434-b066-666138306666/26e1ca7cae1a8f543ea0ccda8690deea.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хамелеон."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хамелеон. Хром."
 },
 {
   id:"carlas-matte-super-chrome-emerald-green",
@@ -2217,10 +2217,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM04",
   color:"Matte Super Chrome Emerald Green",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6661-3637-4462-b834-323033643536/4dccb31878fc41b49e4cc22909005226.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-nile-blue",
@@ -2229,10 +2229,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM05",
   color:"Matte Super Chrome Nile Blue",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6334-3834-4031-a564-343565643837/56167087bcc289a72da5bdb19bce1551.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-begonia-red",
@@ -2241,10 +2241,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM01",
   color:"Matte Super Chrome Begonia Red",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3435-3937-4537-b835-306664343431/bf20225f28a645a8fc71d039548589b9.jpg",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-begonia-red",
@@ -2253,10 +2253,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD01",
   color:"Super Chrome Begonia Red",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/tild3861-3362-4238-a361-336634303732/TPU_Super_Chrome_Beg.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-emerald-green",
@@ -2265,10 +2265,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD04",
   color:"Super Chrome Emerald Green",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/tild6337-3635-4763-a161-343862663763/TPU_Super_Chrome_Eme.jpg",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-sunset-orange",
@@ -2277,10 +2277,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD12",
   color:"Super Chrome Sunset Orange",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/tild3630-3431-4262-b637-353566366164/TPU_Super_Chrome_Sun.jpg",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-rose-gold",
@@ -2289,10 +2289,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD02",
   color:"Super Chrome Rose Gold",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3333-3063-4666-b065-383762346631/a6bca9e776e2db4757dbc65320f5c457.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-gold",
@@ -2301,10 +2301,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD03W",
   color:"Super Chrome Gold",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3466-6665-4436-b433-653139363064/dd387c3a566e8fe7d4b7d5726b82bdc4.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-nile-blue",
@@ -2313,10 +2313,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD05",
   color:"Super Chrome Nile Blue",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3536-3731-4232-a431-613432323436/8bff73e63bf008d0d7e287d613e30b28.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-black",
@@ -2325,10 +2325,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD06",
   color:"Super Chrome Black",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6637-3134-4362-a533-613263386464/753904aff936ffecc65472318d21c9af.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-light-black",
@@ -2337,10 +2337,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD06L",
   color:"Super Chrome Light Black",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3936-6433-4337-b761-343236323930/c2d486c715544733afd1a69b5961dd15.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-glossy-chrome-bright-silver",
@@ -2349,10 +2349,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD08L",
   color:"Glossy Chrome Bright Silver",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3566-3938-4166-b532-643666646638/7beceb744a4e9f3f1eaa73f1c92e8d5b.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-silver",
@@ -2361,10 +2361,10 @@ const products = [
   type:"color",
   article:"CLS-TPUMLD08L",
   color:"Matte Super Chrome Silver",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6638-3337-4566-b431-386462646330/b827daf5c4281e0180072fd1774a0585.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-nicel-alloy",
@@ -2373,10 +2373,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD03L",
   color:"Super Chrome Nickel Alloy",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6562-6239-4463-b330-386261386264/5ed41dbf8fd26c8d307ebc24f2426e8f.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-metal-silver",
@@ -2385,10 +2385,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD08",
   color:"Super Chrome Metal Silver",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6631-3331-4438-b365-333661623965/af4d93f7f68615aa9cb44cb1becef2d0.jpg",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-satin-chrome-nickel-alloy",
@@ -2397,10 +2397,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM03L",
   color:"Satin Chrome Nickel Alloy",
-  finish:"Хром",
+  finish:"Сатин",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6530-3534-4030-a562-303333356234/f200f0b7d60a2e6da77444edab498d00.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность. Хром."
 },
 {
   id:"carlas-satin-chrome-marigold-gold",
@@ -2409,10 +2409,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM03W",
   color:"Satin Chrome Marigold Gold",
-  finish:"Хром",
+  finish:"Сатин",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3237-3935-4239-b963-623530323931/cd93cb939039243d086857d59622cb61.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Сатиновая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-metal-emerald-green",
@@ -2421,10 +2421,10 @@ const products = [
   type:"color",
   article:"CLS-TPUM7104",
   color:"Matte Chrome Metal Emerald Green",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3466-3035-4666-b036-613430353032/2240431ebd1d89c4010d8d1aa1be1e9c.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-chameleon-perfume-rose",
@@ -2433,10 +2433,10 @@ const products = [
   type:"color",
   article:"CLS-TPURM02",
   color:"Matte Chrome Chameleon Perfume Rose",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3835-3538-4436-b933-376433373163/ad3dd8f0e8eb7538d8f7965d236b33d3.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон. Хром."
 },
 {
   id:"carlas-chrome-metal-emerald-green",
@@ -2445,10 +2445,10 @@ const products = [
   type:"color",
   article:"CLS-TPU7104",
   color:"Chrome Metal Emerald Green",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3730-3465-4865-b766-623961383665/5bb1ccddf11b86979f3a168b651985cd.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-sunset-orange",
@@ -2457,10 +2457,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM12",
   color:"Matte Super Chrome Sunset Orange",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3532-3936-4933-b733-376130663634/7f4d797be891519a56c661ba1e9e2794.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-glossy-chrome-grey-silver",
@@ -2469,10 +2469,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD08S",
   color:"Glossy Chrome Grey Silver",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor6463-3864-4065-b236-663364616162/fb71be0cf91203e60d9495f90a82249d.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-pearl",
@@ -2481,10 +2481,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM01L",
   color:"Matte Super Chrome Pearl",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3436-6338-4261-b735-636135326631/126ef64aa52f7e012247bd2b46c4113b.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-smoke-green",
@@ -2493,10 +2493,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM04R",
   color:"Matte Super Chrome Smoke Green",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3436-3732-4362-a263-616432643433/e8b71ae6c00ddfb64f0a83d22307e270.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-teal-green",
@@ -2505,10 +2505,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM04Y",
   color:"Matte Super Chrome Teal Green",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3665-3738-4239-b633-616263396166/7e985eaeec1ea71959998aa93c260898.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-rainbow-blue",
@@ -2517,10 +2517,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM05D",
   color:"Matte Super Chrome Rainbow Blue",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3430-3166-4663-b133-373039303236/50fda5dac6f9d293262428f60a3dcad6.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон. Хром."
 },
 {
   id:"carlas-matte-super-chrome-metal-silver",
@@ -2529,10 +2529,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM08",
   color:"Matte Super Chrome Metal Silver",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3035-3438-4965-a162-613065313165/1352afe5b49ff0ee76e9bf88ae42971d.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-sun-orange",
@@ -2541,10 +2541,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM12N",
   color:"Matte Super Chrome Sun Orange",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3339-3337-4636-a465-343561306462/eb81fdedd8bad877f95d10abb30563b8.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-pink",
@@ -2553,10 +2553,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM13",
   color:"Matte Super Chrome Pink",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3033-3732-4232-b739-613362656536/2552672c8ac9361c37f6cd6ba36ee574.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-lotus-root-pink",
@@ -2565,10 +2565,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM13R",
   color:"Matte Super Chrome Lotus Root Pink",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3239-6332-4763-b962-636632383530/74f37dd250fb9b90989aab0353c8c304.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-plum-purple",
@@ -2577,10 +2577,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM20",
   color:"Matte Super Chrome Plum Purple",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3364-6230-4861-b636-663966663232/348df76785abb74bf364d1ba058300b0.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-matte-super-chrome-chestnut-brown",
@@ -2589,10 +2589,10 @@ const products = [
   type:"color",
   article:"CLS-TPULDM25",
   color:"Matte Super Chrome Chestnut Brown",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3864-6530-4638-a363-333961636665/de584d47a99d0ed2f9bd6bf88f642081.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-rainbow-blue",
@@ -2601,10 +2601,10 @@ const products = [
   type:"color",
   article:"CLS-TPULD05D",
   color:"Super Chrome Rainbow Blue",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3337-6439-4531-a663-343633376561/6f75ce5a2ca6f0c7869df4f8e9b64e87.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-super-chrome-brushed-silver",
@@ -2613,10 +2613,10 @@ const products = [
   type:"color",
   article:"CLS-TPULS08",
   color:"Super Chrome Brushed Silver",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3238-3662-4335-a662-306465343364/e85d737f4cd82ad6e6eea1115f6b8873.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-matte-chrome-metal-chromium-nickel-alloy",
@@ -2625,10 +2625,10 @@ const products = [
   type:"color",
   article:"CLS-TPUM7103L",
   color:"Chrome Metal Chromium Nickel Alloy",
-  finish:"Хром",
+  finish:"Мат",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3461-6364-4332-a335-376533373265/8594a09c5620c7201e113f3364e7e414.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хром."
 },
 {
   id:"carlas-chrome-metal-chromium-nickel-alloy",
@@ -2637,10 +2637,10 @@ const products = [
   type:"color",
   article:"CLS-TPU7103L",
   color:"Chrome Metal Chromium Nickel Alloy",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3832-3436-4563-b865-666235653935/9a6ead9996edd6927a6e3257f762165b.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-chrome-brushed-silver-printable",
@@ -2649,10 +2649,10 @@ const products = [
   type:"color",
   article:"CLS-TPULS150",
   color:"Chrome Brushed Silver Printable",
-  finish:"Хром",
+  finish:"Глянец",
   material:"TPU",
   image:"https://static.tildacdn.com/stor3436-3438-4162-a635-613038373564/e5e8dc03c0ca4adf5ba162ec02ab895e.png",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность."
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хром."
 },
 {
   id:"carlas-laser-black",
@@ -2699,7 +2699,7 @@ const products = [
   color:"Matte Green/Gold",
   finish:"Мат",
   material:"TPU",
-  image:"",
+  image:"https://static.tildacdn.com/stor6461-6534-4631-b165-613733333635/beb7f0aae1cc4c2a0dd1896b3536c41a.png",
   description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Хамелеон."
 },
 {
@@ -3231,52 +3231,580 @@ const products = [
   description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Diamond."
 },
 {
-  id:"carlas-",
+  id:"carlas-matte-liquid-metal-ruby-red",
   collection:"carlas",
-  name:"CARLAS ",
+  name:"CARLAS Matte Liquid Metal Ruby Red",
   type:"color",
-  article:"CLS-TPU",
-  color:"",
+  article:"CLS-TPUM7101B",
+  color:"Matte Liquid Metal Ruby Red",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3437-3939-4830-b766-646661306432/6960a55264268b2498567dbfd13915e5.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-matte-liquid-metal-gem-gold",
+  collection:"carlas",
+  name:"CARLAS Matte Liquid Metal Gem Gold",
+  type:"color",
+  article:"CLS-TPUM7103B",
+  color:"Matte Liquid Metal Gem Gold",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6366-6131-4262-a162-666665323536/891316c549fcb336b44d6d7c8c554d99.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-matte-liquid-metal-saphire-blue",
+  collection:"carlas",
+  name:"CARLAS Matte Liquid Metal Sapphire Blue",
+  type:"color",
+  article:"CLS-TPUM7105B",
+  color:"Matte Liquid Metal Sapphire Blue",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6565-6165-4136-b930-623563303461/f48af5c5bb35da3b92b7febc3370be12.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-matte-liquid-metal-bright-silver",
+  collection:"carlas",
+  name:"CARLAS Matte Liquid Metal Bright Silver",
+  type:"color",
+  article:"CLS-TPUM7108L",
+  color:"Matte Liquid Metal Bright Silver",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6637-6531-4636-b664-316333356233/e013c0458ef8b05ee1956c838fd6c158.jpg",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-matte-liquid-metal-moonlight-silver",
+  collection:"carlas",
+  name:"CARLAS Matte Liquid Metal Moonlight Silver",
+  type:"color",
+  article:"CLS-TPUM7108Y",
+  color:"Matte Liquid Metal Moonlight Silver",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6130-6563-4363-a231-303937636162/b7fac4fd33bc764c63b65acdf7b089e2.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-magenta",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Magenta",
+  type:"color",
+  article:"CLS-TPU7101Y",
+  color:"Liquid Metal Magenta",
   finish:"Глянец",
   material:"TPU",
-  image:"",
-  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Хамелеон."
+  image:"https://static.tildacdn.com/stor6162-3030-4163-b737-353231633130/fb96e1180a320dad7a5fc2926a588982.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
 },
 {
-  id:"carlas-matte-purple-gold",
+  id:"carlas-liquid-leaden-gray",
   collection:"carlas",
-  name:"CARLAS Matte Purple/Gold",
+  name:"CARLAS Liquid Leaden Gray",
   type:"color",
-  article:"CLS-TPUM8620E",
-  color:"Purple/Gold",
-  finish:"Матовая",
+  article:"CLS-TPU7107Q",
+  color:"Liquid Leaden Gray",
+  finish:"Глянец",
   material:"TPU",
-  image:"",
-  description:"Цветная полиуретановая плёнка CARLAS с эффектом перелива."
+  image:"https://static.tildacdn.com/stor3737-3834-4533-b366-613430656438/790775b7bceac79a729a751c16fa5671.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
 },
 {
-  id:"carlas-laser-black",
+  id:"carlas-liquid-iron-oxide-black",
   collection:"carlas",
-  name:"CARLAS Laser Black",
+  name:"CARLAS Liquid Iron Oxide Black",
   type:"color",
-  article:"CLS-TPU2606D",
-  color:"Laser Black",
-  finish:"Глянцевая",
+  article:"CLS-TPU7106W",
+  color:"Liquid Iron Oxide Black",
+  finish:"Глянец",
   material:"TPU",
-  image:"",
-  description:"Цветная полиуретановая плёнка CARLAS."
+  image:"https://static.tildacdn.com/tild3635-3834-4139-b466-386539303839/TPU_Liquid_Oxide_Bla.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
 },
 {
-  id:"carlas-diamond-silver",
+  id:"carlas-liquid-metal-saphire-blue",
   collection:"carlas",
-  name:"CARLAS Diamond Silver",
+  name:"CARLAS Liquid Metal Sapphire Blue",
   type:"color",
-  article:"CLS-TPU8136",
-  color:"Diamond Silver",
-  finish:"Глянцевая",
+  article:"CLS-TPU7105B",
+  color:"Liquid Metal Sapphire Blue",
+  finish:"Глянец",
   material:"TPU",
-  image:"",
-  description:"Цветная полиуретановая плёнка CARLAS с эффектом металлического оттенка."
+  image:"https://static.tildacdn.com/stor3962-6561-4539-b536-633137663131/fa9766b19aa69df400efe318db0e0518.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-ruby-orange",
+  collection:"carlas",
+  name:"CARLAS Liquid metal Ruby Orange",
+  type:"color",
+  article:"CLS-TPU7112B",
+  color:"Liquid metal Ruby Orange",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6563-3131-4338-a433-363139646461/78175b58001235c5b17ec21a3feb3903.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-ruby-red",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Ruby Red",
+  type:"color",
+  article:"CLS-TPU7101B",
+  color:"Liquid Metal Ruby Red",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3862-3436-4138-a436-336230323937/34ed65299f2a4c22df67693fc4f31373.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-gem-gold",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Gem Gold",
+  type:"color",
+  article:"CLS-TPU7103B",
+  color:"Liquid Metal Gem Gold",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3434-3136-4965-a461-373565313631/f73afdfc5ddccbe2743d20270f264826.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-bright-silver",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Bright Silver",
+  type:"color",
+  article:"CLS-TPU7108L",
+  color:"Liquid Metal Bright Silver",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3036-6130-4339-a639-353466663539/dc94997f7eb4fabdd2b3b545adb077ad.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянец поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-silver",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Silver",
+  type:"color",
+  article:"CLS-TPU7107F",
+  color:"Liquid Metal Silver",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3837-6439-4036-b039-366632653231/2970408511d891b901be98c5aa02b4ce.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянец поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-aluminium-mercury",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Aluminum Mercury",
+  type:"color",
+  article:"CLS-TPU7107L",
+  color:"Liquid Metal Aluminum Mercury",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3534-3531-4363-b734-333438323264/dadcd87450a03761b580ef098592714c.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянец поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-antique-bronze",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Antique Bronze",
+  type:"color",
+  article:"CLS-TPU7125",
+  color:"Liquid Metal Antique Bronze",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3534-3865-4865-b835-343764613765/67589d9b39cb7af3989c0755ae6e84a8.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянец поверхность. Liquid Metal."
+},
+{
+  id:"carlas-liquid-metal-cherry-red",
+  collection:"carlas",
+  name:"CARLAS Liquid Metal Cherry Red",
+  type:"color",
+  article:"CLS-TPU7101T",
+  color:"Liquid Metal Cherry Red",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6238-3734-4464-b538-373666303762/0e70a1f092b829bed80e9f3a03a57c21.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянец поверхность. Liquid Metal."
+},
+{
+  id:"carlas-matte-liquid-metal-saphire-orange",
+  collection:"carlas",
+  name:"CARLAS Matte Liquid Metal Sapphire Orange",
+  type:"color",
+  article:"CLS-TPUM7112B",
+  color:"Matte Liquid Metal Sapphire Orange",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3865-6337-4537-b761-623730383265/eba72aa8240210b036bfe423a0b16ba8.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Liquid Metal."
+},
+{
+  id:"carlas-5d-carbon-fiber-light-black",
+  collection:"carlas",
+  name:"CARLAS 5D Carbon Fiber Light Black",
+  type:"color",
+  article:"CLS-TPUTC06L",
+  color:"5D Carbon Fiber Light Black",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/tild3432-6665-4366-b237-636431376162/TPU_5D_Black_Carbon_.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-5d-light-clear-carbon-fiber",
+  collection:"carlas",
+  name:"CARLAS 5D Light Clear Carbon Fiber",
+  type:"color",
+  article:"CLS-TPU",
+  color:"5D Light Clear Carbon Fiber",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/tild3635-6463-4236-b838-366135613234/TPU_5D_Clear_Carbon_.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-clear-auspicious-cloud",
+  collection:"carlas",
+  name:"CARLAS Clear Auspicious Cloud",
+  type:"color",
+  article:"CLS-TPUXY10",
+  color:"Clear Auspicious Cloud",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3331-3863-4163-a330-386165303464/ff2454efe43e4d5082db75eb8ae2e176.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-blacstone-charcoal",
+  collection:"carlas",
+  name:"CARLAS Blackstone Charcoal",
+  type:"color",
+  article:"CLS-TPU7107",
+  color:"Blackstone Charcoal",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3434-6565-4462-b635-306632613761/c79ee8b5e1d485d7ad55b711b4714b19.jpg",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-clear-camouflage-black",
+  collection:"carlas",
+  name:"CARLAS Clear Camouflage Black",
+  type:"color",
+  article:"CLS-TPUCF10",
+  color:"Clear Camouflage Black",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6539-3764-4531-a235-376336383663/7b4eb940b30259ebcf916059f30b5cc1.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-camouflage-black",
+  collection:"carlas",
+  name:"CARLAS Camouflage Black",
+  type:"color",
+  article:"CLS-TPUCF06",
+  color:"Camouflage Black",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3133-6237-4564-a561-323134363835/bf484376998e220f8aeda1aa1c72b061.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-carbon-fiber-frost-red",
+  collection:"carlas",
+  name:"CARLAS Carbon Fiber Frost Red",
+  type:"color",
+  article:"CLS-TPUTC01B",
+  color:"Carbon Fiber Frost Red",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3238-6438-4330-a432-646563323261/498e9abc4d565471e95a20ba37612995.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-clear-forged-carbon",
+  collection:"carlas",
+  name:"CARLAS Clear Forged Carbon",
+  type:"color",
+  article:"CLS-TPUXK10D",
+  color:"Clear Forged Carbon",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3533-3335-4539-b431-313437393464/dc1d3d730c7810eb4742e22fe5208954.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-clear-forged-carbon",
+  collection:"carlas",
+  name:"CARLAS Clear Forged Carbon",
+  type:"color",
+  article:"CLS-TPUXK10D",
+  color:"Clear Forged Carbon",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3533-3335-4539-b431-313437393464/dc1d3d730c7810eb4742e22fe5208954.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-matte-5d-carbon-fiber-black",
+  collection:"carlas",
+  name:"CARLAS Matte 5D Carbon Fiber Black",
+  type:"color",
+  article:"CLS-TPUMTC06",
+  color:"Matte 5D Carbon Fiber Black",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6466-6265-4139-a534-623333333761/06d45d6a4cafa2c1ffd88e3f68dd55cb.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Карбон."
+},
+{
+  id:"carlas-matte-forged-carbon-black",
+  collection:"carlas",
+  name:"CARLAS Matte Forged Carbon Black",
+  type:"color",
+  article:"CLS-TPUMXK06D",
+  color:"Matte Forged Carbon Black",
+  finish:"Мат",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3431-6432-4262-b634-356236666139/9674c7a99d9b3cd3338f4439a41db072.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Матовая поверхность. Карбон."
+},
+{
+  id:"carlas-straw-carbon-red",
+  collection:"carlas",
+  name:"CARLAS Straw Carbon Red",
+  type:"color",
+  article:"CLS-TPUTC01",
+  color:"Straw Carbon Red",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3439-6530-4534-a466-636437636164/a7103da565f76b1c582b31a002b82a1e.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-metallic-carbon-fiber",
+  collection:"carlas",
+  name:"CARLAS Metallic Carbon Fiber",
+  type:"color",
+  article:"CLS-TPUTC03",
+  color:"Metallic Carbon Fiber",
+  finish:"Металлик",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3636-6332-4562-b336-623763363961/cf8c7bf628f3a55fee1b1ce12f241c5e.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-5d-carbon-fiber-light-grey",
+  collection:"carlas",
+  name:"CARLAS 5D Carbon Fiber Light Grey",
+  type:"color",
+  article:"CLS-TPUTC03L",
+  color:"5D Carbon Fiber Light Grey",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6561-3839-4531-a137-653833353439/cb32c6a4f865d5fca61bc498cf29e6c0.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-carbon-fiber-frost-silver",
+  collection:"carlas",
+  name:"CARLAS Carbon Fiber Frost Silver",
+  type:"color",
+  article:"CLS-TPUTC08B",
+  color:"Carbon Fiber Frost Silver",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6536-6261-4431-a236-346531653635/9b840e6c76d10f367c853b8ef4a5df7b.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-5d-clear-carbon-fiber",
+  collection:"carlas",
+  name:"CARLAS 5D Clear Carbon Fiber",
+  type:"color",
+  article:"CLS-TPUTC10",
+  color:"5D Clear Carbon Fiber",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3066-3462-4834-b133-333030656532/a5c33be2a694568c6ba2de070745b700.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-forged-carbon-red",
+  collection:"carlas",
+  name:"CARLAS Forged Carbon Red",
+  type:"color",
+  article:"CLS-TPUXK01D",
+  color:"Forged Carbon Red",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6166-6131-4330-b739-356566333964/d9e1884128a66c84da89000336417037.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-forged-carbon-black",
+  collection:"carlas",
+  name:"CARLAS Forged Carbon Black",
+  type:"color",
+  article:"CLS-TPUXK06D",
+  color:"Forged Carbon Black",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3735-3737-4366-a336-323232643961/876766477655895c610c360ebf8ae5d6.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-5d-carbon-fiber",
+  collection:"carlas",
+  name:"CARLAS 5D Carbon Fiber",
+  type:"color",
+  article:"N-TC06",
+  color:"5D Carbon Fiber",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3061-3031-4365-a132-393137343738/9f08be3c07ec4dc8c431051ca70b99d8.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-5d-carbon-fiber-black-rough-pattern",
+  collection:"carlas",
+  name:"CARLAS 5D Carbon Fiber Black Rough Pattern",
+  type:"color",
+  article:"CLS-TPUTC06C",
+  color:"5D Carbon Fiber Black Rough Pattern",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3330-3432-4536-b066-656535303761/e3fbb594eee0517a1df345de14f82d86.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-straw-carbon-silver",
+  collection:"carlas",
+  name:"CARLAS Straw Carbon Silver",
+  type:"color",
+  article:"CLS-TPUTC08",
+  color:"Straw Carbon Silver",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6664-6139-4864-b263-613031373738/be77f9052a6e6957ff11a4b70896562b.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-metallic-carbon-fiber-ruby-red",
+  collection:"carlas",
+  name:"CARLAS Metallic Carbon Fiber Ruby Red",
+  type:"color",
+  article:"CLS-TPUTX01B",
+  color:"Metallic Carbon Fiber Ruby Red",
+  finish:"Металлик",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6132-3631-4466-b939-393366306330/369895cc28f3253f6a49aa8576fd3ce5.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-metallic-carbon-fiber-blue-purple",
+  collection:"carlas",
+  name:"CARLAS Metallic Carbon Fiber Blue-Purple-Red",
+  type:"color",
+  article:"CLS-TPUTX05",
+  color:"Metallic Carbon Fiber Blue-Purple-Red",
+  finish:"Металлик",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3964-3833-4436-a134-313034376561/b139962d9d1ff9b4a697d810e3c9e22e.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-metallic-carbon-fiber-green-blue-purple",
+  collection:"carlas",
+  name:"CARLAS Metallic Carbon Fiber Green-Blue-Purple",
+  type:"color",
+  article:"CLS-TPUTX04",
+  color:"Metallic Carbon Fiber Green-Blue-Purple",
+  finish:"Металлик",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3935-3562-4337-a632-333232396463/cc5348aada2f1a676822591825f8048f.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-metallic-carbon-fiber-serene-blue",
+  collection:"carlas",
+  name:"CARLAS Metallic Carbon Fiber Serene Blue",
+  type:"color",
+  article:"CLS-TPUTX05N",
+  color:"Metallic Carbon Fiber Serene Blue",
+  finish:"Металлик",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6231-3034-4166-b237-646364316364/157dfbe1af51363cd29e09cfb09da946.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-metallic-carbon-fiber-holographic-black",
+  collection:"carlas",
+  name:"CARLAS Metallic Carbon Fiber Holographic Black",
+  type:"color",
+  article:"CLS-TPUTX06D",
+  color:"Metallic Carbon Fiber Holographic Black",
+  finish:"Металлик",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3039-3966-4334-b037-383538373839/7f5ac95d9c816b78566d75f75041f4ae.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Карбон."
+},
+{
+  id:"carlas-auspicious-cloud-red",
+  collection:"carlas",
+  name:"CARLAS Auspicious Cloud Red",
+  type:"color",
+  article:"CLS-TPUXY01",
+  color:"Auspicious Cloud Red",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3733-3538-4530-a630-636133303531/cab2134035a254b84182fd3de6bd0e7b.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-auspicious-clouds-black",
+  collection:"carlas",
+  name:"CARLAS Auspicious Clouds Black",
+  type:"color",
+  article:"CLS-TPUXY06",
+  color:"Auspicious Clouds Black",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor3836-6531-4837-b530-613038333463/af951d85804262c8fe3268946f2ef488.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-barbarian-flower-stone",
+  collection:"carlas",
+  name:"CARLAS Barbarian Flower Stone",
+  type:"color",
+  article:"CLS-TPUAR07D",
+  color:"Barbarian Flower Stone",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6665-6538-4365-a164-613333653866/e522299c4aa798bde7b2179f0023a703.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
+},
+{
+  id:"carlas-cloud-peak-stone",
+  collection:"carlas",
+  name:"CARLAS Cloud Peak Stone",
+  type:"color",
+  article:"CLS-TPUAR09",
+  color:"Cloud Peak Stone",
+  finish:"Глянец",
+  material:"TPU",
+  image:"https://static.tildacdn.com/stor6632-3832-4361-a161-633361313137/b4db64aac129b9cf1c6333052ab0c472.png",
+  description:"Цветная полиуретановая плёнка CARLAS. Глянцевая поверхность. Фактура."
 },
   {
     id:"nar-color",
