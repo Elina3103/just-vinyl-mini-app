@@ -1157,39 +1157,21 @@ const products = [
     {
       format: "cut",
       label: "Отрез",
-      article: "",
-      price: 2700
+      article: "J69227-1",
+      price: 3000
     },
     {
       format: "roll",
       label: "Рулон 1,524 × 15 м",
-      article: "",
-      price: 40500
+      article: "J69227",
+      price: 32000
     }
-  ]
-},
-  {
-  id:"crystal-hybrid-tph",
-  collection:"crystal",
-  name:"Crystal Hybrid TPH",
-  type:"gloss",
-  article:"",
-  color:"Прозрачная",
-  finish:"Глянец",
-  thickness:"170 мкм",
-  roll:"1.52 × 15 м",
-  material:"TPH",
-  image:"",
-  description:"Гибридная антигравийная плёнка с мягким верхним слоем.",
-  variants:[
-    {format:"cut",label:"Отрез",article:"Z83125",price:1200},
-    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z69916",price:13900}
   ]
 },
 {
   id:"crystal-210",
   collection:"crystal",
-  name:"Crystal 210",
+  name:"Crystal PPF 210мкм",
   type:"gloss",
   article:"",
   color:"Прозрачная",
@@ -1197,10 +1179,9 @@ const products = [
   thickness:"217 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
-  description:"Антигравийная плёнка с мягким верхним слоем.",
-  variants:[
-    {format:"cut",label:"Отрез",article:"Z19318",price:3800},
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
+  description:"Антигравийная плёнка с мягким Top Coat.",
+  variants:[,
     {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z74675",price:60000}
   ]
 },
@@ -1215,7 +1196,7 @@ const products = [
   thickness:"190 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Матовая антигравийная полиуретановая плёнка.",
   variants:[
     {format:"cut",label:"Отрез",article:"Z76225",price:4000},
@@ -1233,7 +1214,7 @@ const products = [
   thickness:"197 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Антигравийная плёнка со средним верхним слоем.",
   variants:[
     {format:"cut",label:"Отрез",article:"Z26384",price:3300},
@@ -1251,7 +1232,7 @@ const products = [
   thickness:"197 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Обновлённая версия антигравийной плёнки Crystal Pro.",
   variants:[
     {format:"cut",label:"Отрез",article:"Z26384-1",price:3500},
@@ -1269,7 +1250,7 @@ const products = [
   thickness:"190 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Антигравийная плёнка со средним верхним слоем.",
   variants:[
     {format:"cut",label:"Отрез",article:"J93169",price:3500},
@@ -1287,7 +1268,7 @@ const products = [
   thickness:"",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Глянцевая антигравийная плёнка с твёрдым верхним слоем.",
   variants:[
     {format:"cut",label:"Отрез",article:"Z59769",price:3800},
@@ -1305,7 +1286,7 @@ const products = [
   thickness:"190 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Антигравийная плёнка с мягким верхним слоем.",
   variants:[
     {format:"cut",label:"Отрез",article:"Z69451",price:3800},
@@ -1323,7 +1304,7 @@ const products = [
   thickness:"190 мкм",
   roll:"1.52 × 15 м",
   material:"PPF",
-  image:"",
+  image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Обновлённая версия антигравийной плёнки Ultra Gloss.",
   variants:[
     {format:"cut",label:"Отрез",article:"J63863",price:4000},
