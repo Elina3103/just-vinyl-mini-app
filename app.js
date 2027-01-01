@@ -5700,7 +5700,7 @@ const oversallLineFilterRow = document.querySelector("#oversallLineFilterRow");
 if(oversallLineFilterRow){
   oversallLineFilterRow.querySelectorAll(".oversall-line-filter").forEach(btn=>{
     btn.addEventListener("click",()=>{
-      activeLine = btn.dataset.line;
+      activeOversallLine = btn.dataset.line;
 
       oversallLineFilterRow.querySelectorAll(".oversall-line-filter").forEach(b=>{
         b.classList.toggle("active", b === btn);
