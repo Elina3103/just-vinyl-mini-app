@@ -1169,19 +1169,167 @@ const products = [
   ]
 },
   {
-    id:"crystal-gloss",
-    collection:"crystal",
-    name:"Crystal Gloss",
-    type:"gloss",
-    article:"",
-    color:"Прозрачная",
-    finish:"Глянец",
-    thickness:"",
-    roll:"",
-    material:"PPF",
-    image:"",
-    description:"Прозрачная глянцевая защитная плёнка."
-  },
+  id:"crystal-hybrid-tph",
+  collection:"crystal",
+  name:"Crystal Hybrid TPH",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"170 мкм",
+  roll:"1.52 × 15 м",
+  material:"TPH",
+  image:"",
+  description:"Гибридная антигравийная плёнка с мягким верхним слоем.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z83125",price:1200},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z69916",price:13900}
+  ]
+},
+{
+  id:"crystal-210",
+  collection:"crystal",
+  name:"Crystal 210",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"217 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Антигравийная плёнка с мягким верхним слоем.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z19318",price:3800},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z74675",price:60000}
+  ]
+},
+{
+  id:"crystal-matte",
+  collection:"crystal",
+  name:"Crystal Matte",
+  type:"matte",
+  article:"",
+  color:"Прозрачная",
+  finish:"Мат",
+  thickness:"190 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Матовая антигравийная полиуретановая плёнка.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z76225",price:4000},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z42998",price:59000}
+  ]
+},
+{
+  id:"crystal-pro",
+  collection:"crystal",
+  name:"Crystal Pro",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"197 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Антигравийная плёнка со средним верхним слоем.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z26384",price:3300},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z23142",price:51000}
+  ]
+},
+{
+  id:"crystal-pro-v2",
+  collection:"crystal",
+  name:"Crystal Pro V2",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"197 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Обновлённая версия антигравийной плёнки Crystal Pro.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z26384-1",price:3500},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z23142-1",price:51000}
+  ]
+},
+{
+  id:"crystal-soft",
+  collection:"crystal",
+  name:"Crystal Soft",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"190 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Антигравийная плёнка со средним верхним слоем.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"J93169",price:3500},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"J52441",price:35900}
+  ]
+},
+{
+  id:"crystal-solid-gloss",
+  collection:"crystal",
+  name:"Crystal Solid Gloss",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Глянцевая антигравийная плёнка с твёрдым верхним слоем.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z59769",price:3800},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z88452",price:54000}
+  ]
+},
+{
+  id:"crystal-ultra-gloss",
+  collection:"crystal",
+  name:"Crystal Ultra Gloss",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"190 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Антигравийная плёнка с мягким верхним слоем.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"Z69451",price:3800},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z42457",price:58000}
+  ]
+},
+{
+  id:"crystal-ultra-gloss-v2",
+  collection:"crystal",
+  name:"Crystal Ultra Gloss V2",
+  type:"gloss",
+  article:"",
+  color:"Прозрачная",
+  finish:"Глянец",
+  thickness:"190 мкм",
+  roll:"1.52 × 15 м",
+  material:"PPF",
+  image:"",
+  description:"Обновлённая версия антигравийной плёнки Ultra Gloss.",
+  variants:[
+    {format:"cut",label:"Отрез",article:"J63863",price:4000},
+    {format:"roll",label:"Рулон 1.52 × 15 м",article:"J98374",price:54000}
+  ]
+},
   ...spectrollProducts,
   {
     id:"oversall-color",
