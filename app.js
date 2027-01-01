@@ -699,8 +699,6 @@ const spectrollProducts = [
       }
     ]
   },
-  
-,
 {
   id: "spectroll-hrs-05",
   collection: "spectroll",
@@ -717,14 +715,14 @@ const spectrollProducts = [
   finish: "Тонировочная",
   thickness: "",
   roll: "1,52 × 30 м",
-  image: "",
+  image: "https://just-vinyl.ru/wp-content/uploads/2023/01/xSpectroll-HRS-5-CHARCOAL.webp.pagespeed.ic.pt137sx5Jp.webp",
   description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 6%. Гарантия 5 лет.",
   variants: [
     {
       format: "roll",
       label: "Рулон 1,52 × 30 м",
-      article: "с0468",
-      price: 0
+      article: "Z61138",
+      price: 10500
     }
   ]
 },
@@ -744,41 +742,14 @@ const spectrollProducts = [
   finish: "Тонировочная",
   thickness: "",
   roll: "1,52 × 30 м",
-  image: "",
+  image: "https://just-vinyl.ru/wp-content/uploads/2023/01/xSpectroll-HRS-15-CHARCOAL.webp.pagespeed.ic.9H7ff0yt6_.webp",
   description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 12%. Гарантия 5 лет.",
   variants: [
     {
       format: "roll",
       label: "Рулон 1,52 × 30 м",
-      article: "с0469",
-      price: 0
-    }
-  ]
-},
-{
-  id: "spectroll-hrs-20",
-  collection: "spectroll",
-  name: "Spectroll HRS 20 CHARCOAL",
-  type: "tinting",
-  spectrollType: "tinting",
-  materialGroup: "metallized",
-  finishGroup: "tinting",
-  colorGroup: "charcoal",
-  width: "1.52",
-  vlt: 21,
-  material: "Металлизированная плёнка",
-  color: "Charcoal",
-  finish: "Тонировочная",
-  thickness: "",
-  roll: "1,52 × 30 м",
-  image: "",
-  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 21%. Гарантия 5 лет.",
-  variants: [
-    {
-      format: "roll",
-      label: "Рулон 1,52 × 30 м",
-      article: "с0470",
-      price: 0
+      article: "Z66327",
+      price: 10500
     }
   ]
 },
@@ -792,47 +763,20 @@ const spectrollProducts = [
   finishGroup: "tinting",
   colorGroup: "charcoal",
   width: "1.52",
-  vlt: 36,
+  vlt: 35,
   material: "Металлизированная плёнка",
   color: "Charcoal",
   finish: "Тонировочная",
   thickness: "",
   roll: "1,52 × 30 м",
   image: "",
-  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 36%. Гарантия 5 лет.",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 35%. Гарантия 5 лет.",
   variants: [
     {
       format: "roll",
       label: "Рулон 1,52 × 30 м",
-      article: "с0471",
-      price: 0
-    }
-  ]
-},
-{
-  id: "spectroll-hrs-50",
-  collection: "spectroll",
-  name: "Spectroll HRS 50 CHARCOAL",
-  type: "tinting",
-  spectrollType: "tinting",
-  materialGroup: "metallized",
-  finishGroup: "tinting",
-  colorGroup: "charcoal",
-  width: "1.52",
-  vlt: 51,
-  material: "Металлизированная плёнка",
-  color: "Charcoal",
-  finish: "Тонировочная",
-  thickness: "",
-  roll: "1,52 × 30 м",
-  image: "",
-  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 51%. Гарантия 5 лет.",
-  variants: [
-    {
-      format: "roll",
-      label: "Рулон 1,52 × 30 м",
-      article: "с0472",
-      price: 0
+      article: "Z74833",
+      price: 10500
     }
   ]
 },
@@ -858,8 +802,8 @@ const spectrollProducts = [
     {
       format: "roll",
       label: "Рулон 1,52 × 30 м",
-      article: "с0473",
-      price: 0
+      article: "79444",
+      price: 10500
     }
   ]
 }
