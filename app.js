@@ -4189,13 +4189,13 @@ function productCard(p){
 
   const finishGroup = getProductFinishGroup(p);
   const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
-  const productLine = p.collection === "carlas"
-    ? getProductLine(p)
-    : null;
+  const productLines = p.collection === "carlas"
+  ? getProductLines(p)
+  : [];
 
-  const lineBadge = productLine
-    ? `<span class="line-badge line-${productLine.id}">${productLine.name}</span>`
-    : "";
+const lineBadges = productLines.map(line =>
+  `<span class="line-badge line-${line.id}">${line.name}</span>`
+).join("");
 
   const finishBadge = finishGroup
     ? `<span class="finish-label">${finishName}</span>`
@@ -4267,7 +4267,7 @@ PREVIEW</span>`
       <small>${c?.name || "COLLECTION"}</small>
       <h3>${p.name}</h3>
     <div class="product-badges">
-  ${lineBadge}
+ ${lineBadges}
   ${finishBadge}
 </div>
       <p>${p.article ? "Артикул: "+p.article+" · " : ""}${p.finish || "Защитная поверхность"} <span>·</span> Подробнее ↗</p>
