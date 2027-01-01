@@ -4375,7 +4375,7 @@ function matchesProductFinish(p, filter){
 
   return words.some(word => finish.includes(word));
 }
-function getProductLine(p) {
+function getProductLines(p) {
   const description = (p.description || "").toLowerCase();
 
   const lines = [
@@ -4383,12 +4383,14 @@ function getProductLine(p) {
     { id: "chameleon", name: "Хамелеон", words: ["хамелеон", "chameleon"] },
     { id: "phantom", name: "Phantom", words: ["phantom"] },
     { id: "flash", name: "Flash", words: ["flash"] },
-    { id: "chrome", name: "Хром", words: ["хром", "chrome"] }
+    { id: "chrome", name: "Хром", words: ["хром", "chrome"] },
+    { id: "texture", name: "Фактура", words: ["фактура", "texture"] },
+    { id: "carbon", name: "Карбон", words: ["карбон", "carbon"] }
   ];
 
-  return lines.find(line =>
+  return lines.filter(line =>
     line.words.some(word => description.includes(word))
-  ) || null;
+  );
 }
 function matchesSpectrollFilters(p){
   if(p.collection !== "spectroll") return true;
@@ -4418,9 +4420,9 @@ function renderProducts(){
             matchesProductFinish(p, activeFilter) &&
             (activeColor === "all" ||
               getProductColorGroup(p) === activeColor) &&
-            (p.collection !== "carlas" ||
-              activeLine === "all" ||
-              getProductLine(p)?.id === activeLine)
+           (p.collection !== "carlas" ||
+  activeLine === "all" ||
+  getProductLines(p).some(line => line.id === activeLine))
           )
     ) &&
 
