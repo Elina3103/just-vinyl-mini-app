@@ -5178,6 +5178,9 @@ function syncCollectionFilters(){
   const lineFilters = document.querySelector(
     "#lineFilterSection"
   );
+  const oversallLineFilters = document.querySelector(
+  "#oversallLineFilterSection"
+);
 
   const spectrollSection = document.querySelector(
     "#spectrollFilterSection"
