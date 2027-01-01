@@ -175,7 +175,7 @@ const spectrollProducts = [
     ]
   },
   {
-  id: "spectroll-hl35",
+  id: "spectroll-hl35-06",
   collection: "spectroll",
   name: "Spectroll HL 35 0,6м",
   type: "gloss",
