@@ -682,7 +682,7 @@ const spectrollProducts = [
     finish: "Мат",
     thickness: "180 микрон",
     roll: "1,52 × 15 м",
-    image: "https://just-vinyl.ru/wp-content/uploads/2023/01/xspectroll-tph-black-600x600.webp.pagespeed.ic.27mmMNbRgu.webp",
+    image: "https://just-vinyl.ru/wp-content/uploads/2023/01/xSpectroll-PPF-TPH-MATTE1-600x600.webp.pagespeed.ic.7vYXu3UbZd.webp",
     description: "Прозрачная матовая гибридная антигравийная плёнка Spectroll для защиты кузова.",
     variants: [
       {
