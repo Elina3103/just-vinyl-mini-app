@@ -3337,6 +3337,357 @@ const products = [
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
   line:"", image:"", description:"OVERSALL Liquid Metallic Grace Green."
 },
+// OVERSALL — партия 7 (50 позиций)
+{
+  id:"oversall-tpu4010", collection:"oversall",
+  name:"Liquid Metallic Stratosphere Blue", type:"gloss", article:"TPU4010",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Stratosphere Blue."
+},
+{
+  id:"oversall-tpu4011", collection:"oversall",
+  name:"Liquid Metallic Interstellar Blue", type:"gloss", article:"TPU4011",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Interstellar Blue."
+},
+{
+  id:"oversall-tpu4012", collection:"oversall",
+  name:"Liquid Metallic Tungsten Blue", type:"gloss", article:"TPU4012",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Tungsten Blue."
+},
+{
+  id:"oversall-tpu4013", collection:"oversall",
+  name:"Liquid Metallic Grayish Blue", type:"gloss", article:"TPU4013",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Grayish Blue."
+},
+{
+  id:"oversall-tpu4014", collection:"oversall",
+  name:"Liquid Metallic Somato Blue", type:"gloss", article:"TPU4014",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Somato Blue."
+},
+{
+  id:"oversall-tpu4015", collection:"oversall",
+  name:"Liquid Metallic High-grade Gray", type:"gloss", article:"TPU4015",
+  color:"Silver", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic High-grade Gray."
+},
+{
+  id:"oversall-tpu4016", collection:"oversall",
+  name:"Liquid Metallic Ebony Gray", type:"gloss", article:"TPU4016",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Ebony Gray."
+},
+{
+  id:"oversall-tpu4017", collection:"oversall",
+  name:"Liquid Aluminum Mercury", type:"gloss", article:"TPU4017",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Aluminum Mercury."
+},
+{
+  id:"oversall-tpu4018", collection:"oversall",
+  name:"Liquid Metallic Titanium Silver", type:"gloss", article:"TPU4018",
+  color:"Silver", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Titanium Silver."
+},
+{
+  id:"oversall-tpu4019", collection:"oversall",
+  name:"Liquid Metallic Tungsten Steel", type:"gloss", article:"TPU4019",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Tungsten Steel."
+},
+{
+  id:"oversall-tpu4020", collection:"oversall",
+  name:"Liquid Metallic Bronze", type:"gloss", article:"TPU4020",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Bronze."
+},
+{
+  id:"oversall-tpu4021", collection:"oversall",
+  name:"Liquid Metallic Coffee Gray", type:"gloss", article:"TPU4021",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Coffee Gray."
+},
+{
+  id:"oversall-tpu4022", collection:"oversall",
+  name:"Liquid Metallic Titanium Gray", type:"gloss", article:"TPU4022",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Titanium Gray."
+},
+{
+  id:"oversall-tpu4023", collection:"oversall",
+  name:"Liquid Metallic Gun Gray", type:"gloss", article:"TPU4023",
+  color:"Gray", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Gun Gray."
+},
+{
+  id:"oversall-tpu4024", collection:"oversall",
+  name:"Liquid Metallic Black", type:"gloss", article:"TPU4024",
+  color:"Black", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Black."
+},
+{
+  id:"oversall-tpu4025", collection:"oversall",
+  name:"Liquid Dark Silver", type:"gloss", article:"TPU4025",
+  color:"Silver", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Dark Silver."
+},
+{
+  id:"oversall-tpu5001", collection:"oversall",
+  name:"Matte Desert Yellow", type:"matte", article:"TPU5001",
+  color:"Beige", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Desert Yellow."
+},
+{
+  id:"oversall-tpu5002", collection:"oversall",
+  name:"Matte AMG Desert Yellow", type:"matte", article:"TPU5002",
+  color:"Beige", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte AMG Desert Yellow."
+},
+{
+  id:"oversall-tpu5003", collection:"oversall",
+  name:"Matte Magic Flame Brazilian Green", type:"matte", article:"TPU5003",
+  color:"Green", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Magic Flame Brazilian Green."
+},
+{
+  id:"oversall-tpu5004", collection:"oversall",
+  name:"Matte Capri Grayish Purple", type:"matte", article:"TPU5004",
+  color:"Purple", finish:"Мат, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Capri Grayish Purple."
+},
+{
+  id:"oversall-tpu5005", collection:"oversall",
+  name:"Ultra-Matte Electroplate Purple", type:"satin", article:"TPU5005",
+  color:"Red", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Ultra-Matte Electroplate Purple."
+},
+{
+  id:"oversall-tpu5006", collection:"oversall",
+  name:"Matte Alexander Silver", type:"matte", article:"TPU5006",
+  color:"Silver", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Alexander Silver."
+},
+{
+  id:"oversall-tpu5008", collection:"oversall",
+  name:"Matte Liquid Metallic Somato Blue", type:"matte", article:"TPU5008",
+  color:"Blue", finish:"Мат, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Liquid Metallic Somato Blue."
+},
+{
+  id:"oversall-tpu5009", collection:"oversall",
+  name:"Satin Liquid Metallic Star Silver", type:"satin", article:"TPU5009",
+  color:"Silver", finish:"Сатин, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Liquid Metallic Star Silver."
+},
+{
+  id:"oversall-tpu5010", collection:"oversall",
+  name:"Matte Blue Charm Gold", type:"matte", article:"TPU5010",
+  color:"Gold", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Blue Charm Gold."
+},
+{
+  id:"oversall-tpu5011", collection:"oversall",
+  name:"Matte Sports Yellow", type:"matte", article:"TPU5011",
+  color:"Yellow", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Sports Yellow."
+},
+{
+  id:"oversall-tpu5012", collection:"oversall",
+  name:"Matte Shining Orange", type:"matte", article:"TPU5012",
+  color:"Orange", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Shining Orange."
+},
+{
+  id:"oversall-tpu5013", collection:"oversall",
+  name:"Matte Fantasy Grayish Green", type:"matte", article:"TPU5013",
+  color:"Green", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Fantasy Grayish Green."
+},
+{
+  id:"oversall-tpu5014", collection:"oversall",
+  name:"Matte Mysterious Green", type:"matte", article:"TPU5014",
+  color:"Green", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Mysterious Green."
+},
+{
+  id:"oversall-tpu5015", collection:"oversall",
+  name:"Matte Shark Gray", type:"matte", article:"TPU5015",
+  color:"Gray", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Shark Gray."
+},
+{
+  id:"oversall-tpu5016", collection:"oversall",
+  name:"Matte Metal Space Gray", type:"matte", article:"TPU5016",
+  color:"Gray", finish:"Мат, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Metal Space Gray."
+},
+{
+  id:"oversall-tpu5017", collection:"oversall",
+  name:"Matte Purple Mist Silver", type:"matte", article:"TPU5017",
+  color:"Purple", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Purple Mist Silver."
+},
+{
+  id:"oversall-tpu5018", collection:"oversall",
+  name:"Satin Liquid Metallic Blue", type:"satin", article:"TPU5018",
+  color:"Blue", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Liquid Metallic Blue."
+},
+{
+  id:"oversall-tpu5019", collection:"oversall",
+  name:"Matte Black Phantom Blue", type:"matte", article:"TPU5019",
+  color:"Blue", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Black Phantom Blue."
+},
+{
+  id:"oversall-tpu5022", collection:"oversall",
+  name:"Satin Ceramic White", type:"satin", article:"TPU5022",
+  color:"White", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Ceramic White."
+},
+{
+  id:"oversall-tpu5023", collection:"oversall",
+  name:"Matte Mineral White", type:"matte", article:"TPU5023",
+  color:"White", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Mineral White."
+},
+{
+  id:"oversall-tpu5024", collection:"oversall",
+  name:"Matte Dawning White", type:"matte", article:"TPU5024",
+  color:"White", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Dawning White."
+},
+{
+  id:"oversall-tpu5025", collection:"oversall",
+  name:"Satin Aluminum Mercury", type:"satin", article:"TPU5025",
+  color:"Gray", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Aluminum Mercury."
+},
+{
+  id:"oversall-tpu5026", collection:"oversall",
+  name:"Matte Electroplated Tungsten Steel", type:"matte", article:"TPU5026",
+  color:"Gray", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Electroplated Tungsten Steel."
+},
+{
+  id:"oversall-tpu5027", collection:"oversall",
+  name:"Matte Dark Silver", type:"matte", article:"TPU5027",
+  color:"Gray", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Dark Silver."
+},
+{
+  id:"oversall-tpu5028", collection:"oversall",
+  name:"Satin Liquid Metallic Silver", type:"satin", article:"TPU5028",
+  color:"Silver", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Liquid Metallic Silver."
+},
+{
+  id:"oversall-tpu5029", collection:"oversall",
+  name:"Matte Grayish Brown", type:"matte", article:"TPU5029",
+  color:"Beige", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Grayish Brown."
+},
+{
+  id:"oversall-tpu5030", collection:"oversall",
+  name:"Satin Gold Green", type:"satin", article:"TPU5030",
+  color:"Green", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Gold Green."
+},
+{
+  id:"oversall-tpu5031", collection:"oversall",
+  name:"Matte Liquid Combat Green", type:"matte", article:"TPU5031",
+  color:"Green", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Liquid Combat Green."
+},
+{
+  id:"oversall-tpu5032", collection:"oversall",
+  name:"Satin Twilight Gold", type:"satin", article:"TPU5032",
+  color:"Gold", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Twilight Gold."
+},
+{
+  id:"oversall-tpu5033", collection:"oversall",
+  name:"Satin Liquid Metallic Bronze", type:"satin", article:"TPU5033",
+  color:"Gold", finish:"Сатин, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Liquid Metallic Bronze."
+},
+{
+  id:"oversall-tpu5034", collection:"oversall",
+  name:"Satin Khaki Green", type:"matte", article:"TPU5034",
+  color:"Green", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Khaki Green."
+},
+{
+  id:"oversall-tpu5035", collection:"oversall",
+  name:"Satin Army Green", type:"satin", article:"TPU5035",
+  color:"Green", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Army Green."
+},
+{
+  id:"oversall-tpu5036", collection:"oversall",
+  name:"Matte Ghost Metallic Dark Green", type:"matte", article:"TPU5036",
+  color:"Green", finish:"Мат",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Matte Ghost Metallic Dark Green."
+},
+{
+  id:"oversall-tpu5037", collection:"oversall",
+  name:"Satin Venom Green", type:"satin", article:"TPU5037",
+  color:"Green", finish:"Сатин",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Satin Venom Green."
+},
   // ------------------------------------------
 // 2.2.4. CARLAS
 // ------------------------------------------
