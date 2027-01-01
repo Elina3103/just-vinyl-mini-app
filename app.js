@@ -1645,7 +1645,7 @@ const products = [
     roll:"1,52 × 15 м",
     material:"Полиуретан TPU",
     line:"",
-    image:"https://vinyl-plus.ru/wp-content/uploads/2026/03/IMG_3881-255x300.jpeg",
+    image:"https://vinyl-plus.ru/wp-content/uploads/2025/10/tpu2001-1-742x1024.jpg",
     description:"Матовая полиуретановая плёнка OVERSALL AMG Mountain Gray с металлическим эффектом."
   },
   {
