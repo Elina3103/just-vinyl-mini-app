@@ -1012,3 +1012,7 @@ touch-action: manipulation;
   pointer-events: auto !important;
   z-index: 30;
 }
+#lineFilterSection[hidden],
+#oversallLineFilterSection[hidden] {
+  display: none !important;
+}
