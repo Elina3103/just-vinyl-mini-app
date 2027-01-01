@@ -7755,9 +7755,19 @@ function productCard(p){
 
   const finishGroup = getProductFinishGroup(p);
   const finishName = finishNames[finishGroup] || "ЗАЩИТНАЯ";
-  const productLines = ["carlas", "oversall"].includes(p.collection)
+  const productLines = p.collection === "carlas"
   ? getProductLines(p)
-  : [];
+  : p.collection === "oversall" && p.line
+    ? [{
+        id: p.line,
+        name: {
+          "liquid-metallic": "Liquid Metallic",
+          "diamond": "Diamond",
+          "chameleon": "Хамелеон",
+          "carbon": "Карбон"
+        }[p.line] || p.line
+      }]
+    : [];
 
 const lineBadges = productLines.map(line =>
   `<span class="line-badge line-${line.id}">${line.name}</span>`
