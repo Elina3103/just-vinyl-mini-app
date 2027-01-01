@@ -889,7 +889,7 @@ const spectrollProducts = [
       price: 16000
     }
   ]
-},
+}
 ];
 const products = [
   {
