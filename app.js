@@ -5158,6 +5158,13 @@ function renderSpectrollFilters(){
 function syncCollectionFilters(){
   const isSpectroll = selectedCollection === "spectroll";
   const isCarlas = selectedCollection === "carlas";
+  const isOversall = selectedCollection === "oversall";
+
+  const showColor =
+    selectedCollection === "all" ||
+    isCarlas ||
+    selectedCollection === "nar-color" ||
+    isOversall;
 
   const standardFilters = document.querySelector(
     ".products-section > .filter-row"
@@ -5175,22 +5182,43 @@ function syncCollectionFilters(){
     "#spectrollFilterSection"
   );
 
+  // Фильтр поверхности
   if(standardFilters){
     standardFilters.hidden = isSpectroll;
   }
 
+  // Фильтр цвета
   if(colorFilters){
-    colorFilters.hidden = isSpectroll;
+    colorFilters.hidden = isSpectroll || !showColor;
   }
 
+  // Фильтр линеек пока оставляем CARLAS
   if(lineFilters){
     lineFilters.hidden = !isCarlas;
   }
 
+  // Специальные фильтры Spectroll
   if(spectrollSection){
     spectrollSection.hidden = !isSpectroll;
   }
 
+  // Сбрасываем цвет, если в коллекции он не используется
+  if(!showColor || isSpectroll){
+    activeColor = "all";
+
+    const colorFilterRow = document.querySelector("#colorFilterRow");
+
+    if(colorFilterRow){
+      colorFilterRow.querySelectorAll(".color-filter").forEach(btn=>{
+        btn.classList.toggle(
+          "active",
+          btn.dataset.color === "all"
+        );
+      });
+    }
+  }
+
+  // Сбрасываем линейки вне CARLAS
   if(!isCarlas){
     activeLine = "all";
 
@@ -5198,7 +5226,10 @@ function syncCollectionFilters(){
 
     if(lineFilterRow){
       lineFilterRow.querySelectorAll(".line-filter").forEach(btn=>{
-        btn.classList.toggle("active", btn.dataset.line === "all");
+        btn.classList.toggle(
+          "active",
+          btn.dataset.line === "all"
+        );
       });
     }
   }
