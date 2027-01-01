@@ -5230,11 +5230,10 @@ categoryGrid.querySelectorAll("button").forEach(btn=>btn.addEventListener("click
   syncCollectionFilters();
   renderProducts();
 
-if(
-  selectedCollection === "spectroll" ||
-  selectedCollection === "carlas"
-){
-  document.querySelector("#productsSection").scrollIntoView({
+const productsSection = document.querySelector("#productsSection");
+
+if(productsSection){
+  productsSection.scrollIntoView({
     behavior: "smooth",
     block: "start"
   });
