@@ -1765,7 +1765,7 @@ const products = [
     roll:"1,52 × 15 м",
     material:"Полиуретан TPU",
     line:"",
-    image:"https://vinyl-plus.ru/wp-content/uploads/2026/03/IMG_3881-255x300.jpeg",
+    image:"https://vinyl-plus.ru/wp-content/uploads/2025/07/tpu2009-3-768x410.jpg",
     description:"Глянцевая полиуретановая плёнка OVERSALL Sky Blue."
   },
   {
