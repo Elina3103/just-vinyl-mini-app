@@ -5549,7 +5549,7 @@ function renderProducts(){
     activeOversallLine === "all" ||
     p.line === activeOversallLine)
 )
-    ) &&
+    )) &&
 
     (!favoritesOnly || favorites.has(p.id))
   );
