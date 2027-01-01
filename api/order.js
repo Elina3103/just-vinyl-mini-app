@@ -16,11 +16,12 @@ export default async function handler(req, res) {
     }
 
     const message =
-      `НОВАЯ ЗАЯВКА JUST VINYL\n\n` +
-      `Имя: ${name}\n` +
-      `Телефон: ${phone}\n\n` +
-      `ЗАКАЗ:\n${items.join("\n")}\n\n` +
-      `Всего рулонов: ${total}`;
+  `НОВАЯ ЗАЯВКА JUST VINYL\n\n` +
+  `Имя: ${name}\n` +
+  `Телефон: ${phone}\n\n` +
+  `ЗАКАЗ:\n${items.join("\n")}\n\n` +
+  `Всего позиций: ${items.length}\n` +
+  `ИТОГО К ОПЛАТЕ: ${Number(total || 0).toLocaleString("ru-RU")} ₽`;
 
     const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
 const chatId = process.env.TELEGRAM_CHAT_ID?.trim();
