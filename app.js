@@ -5241,9 +5241,24 @@ function syncCollectionFilters(){
     }
   }
 
-  if(isSpectroll){
-    renderSpectrollFilters();
+  if(!isOversall){
+  activeOversallLine = "all";
+
+  const oversallRow = document.querySelector("#oversallLineFilterRow");
+
+  if(oversallRow){
+    oversallRow.querySelectorAll(".oversall-line-filter").forEach(btn=>{
+      btn.classList.toggle(
+        "active",
+        btn.dataset.line === "all"
+      );
+    });
   }
+}
+
+if(isSpectroll){
+  renderSpectrollFilters();
+}
 }
 function renderCategories(query=""){
   const q=query.toLowerCase().trim();
