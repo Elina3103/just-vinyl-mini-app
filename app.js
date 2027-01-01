@@ -5257,9 +5257,7 @@ function bindProductCards(){
       const product = products.find(p=>p.id===productId);
 
       const variantIndex = Number(button.dataset.variantIndex || 0);
-      const variant = product?.collection === "spectroll"
-        ? product.variants?.[variantIndex]
-        : null;
+      const variant = product?.variants?.[variantIndex] || null;
 
       const cartId = variant
         ? productId + "-" + variant.format
