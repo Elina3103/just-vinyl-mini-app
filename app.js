@@ -5016,6 +5016,7 @@ let selectedCollection="all",
     activeFilter="all",
     activeColor="all",
     activeLine="all",
+    activeOversallLine="all",
     favorites=new Set(),
     favoritesOnly=false;
 
