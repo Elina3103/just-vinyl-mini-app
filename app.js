@@ -1181,7 +1181,7 @@ const products = [
   material:"PPF",
   image:"https://maxkon.ru/wp-content/uploads/2025/02/Crystal-Pro-и-Matt.jpg",
   description:"Антигравийная плёнка с мягким Top Coat.",
-  variants:[,
+  variants:[
     {format:"roll",label:"Рулон 1.52 × 15 м",article:"Z74675",price:60000}
   ]
 },
