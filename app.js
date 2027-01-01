@@ -4624,3 +4624,52 @@ window.addEventListener("load", () => {
     }, 3200);
   }
 });
+// Управление стрелками прокрутки фильтров
+function setupFilterScroll(rowId, leftId, rightId) {
+  const row = document.getElementById(rowId);
+  const left = document.getElementById(leftId);
+  const right = document.getElementById(rightId);
+
+  if (!row || !left || !right) return;
+
+  function updateArrows() {
+    const maxScroll = row.scrollWidth - row.clientWidth;
+
+    left.disabled = row.scrollLeft <= 2;
+    right.disabled = row.scrollLeft >= maxScroll - 2;
+  }
+
+  left.addEventListener("click", () => {
+    row.scrollBy({
+      left: -Math.max(180, row.clientWidth * 0.7),
+      behavior: "smooth"
+    });
+  });
+
+  right.addEventListener("click", () => {
+    row.scrollBy({
+      left: Math.max(180, row.clientWidth * 0.7),
+      behavior: "smooth"
+    });
+  });
+
+  row.addEventListener("scroll", updateArrows, { passive: true });
+  window.addEventListener("resize", updateArrows);
+
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(updateArrows).observe(row);
+  }
+
+  requestAnimationFrame(updateArrows);
+}
+
+function initFilterScroll() {
+  setupFilterScroll("lineFilterRow", "lineScrollLeft", "lineScrollRight");
+  setupFilterScroll("colorFilterRow", "colorScrollLeft", "colorScrollRight");
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initFilterScroll);
+} else {
+  initFilterScroll();
+}
