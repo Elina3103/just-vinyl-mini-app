@@ -2986,6 +2986,357 @@ const products = [
   thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
   line:"", image:"", description:"OVERSALL Brooklyn Gray."
 },
+// OVERSALL — партия 6 (50 позиций)
+{
+  id:"oversall-tpu3128", collection:"oversall",
+  name:"Berina Gray", type:"gloss", article:"TPU3128",
+  color:"Gray", finish:"Глянец, с шиммером",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Berina Gray."
+},
+{
+  id:"oversall-tpu3129", collection:"oversall",
+  name:"Blue Crystal Black", type:"gloss", article:"TPU3129",
+  color:"Black", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Blue Crystal Black."
+},
+{
+  id:"oversall-tpu3130", collection:"oversall",
+  name:"High Elegant White", type:"gloss", article:"TPU3130",
+  color:"White", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL High Elegant White."
+},
+{
+  id:"oversall-tpu3131", collection:"oversall",
+  name:"Pepper White", type:"gloss", article:"TPU3131",
+  color:"Beige", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Pepper White."
+},
+{
+  id:"oversall-tpu3132", collection:"oversall",
+  name:"Rock Gray", type:"gloss", article:"TPU3132",
+  color:"Gray", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Rock Gray."
+},
+{
+  id:"oversall-tpu3133", collection:"oversall",
+  name:"Gotland Green", type:"gloss", article:"TPU3133",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Gotland Green."
+},
+{
+  id:"oversall-tpu3134", collection:"oversall",
+  name:"Sonoma Green", type:"gloss", article:"TPU3134",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Sonoma Green."
+},
+{
+  id:"oversall-tpu3135", collection:"oversall",
+  name:"Sepang Blue", type:"gloss", article:"TPU3135",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Sepang Blue."
+},
+{
+  id:"oversall-tpu3136", collection:"oversall",
+  name:"Navarre Blue", type:"gloss", article:"TPU3136",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Navarre Blue."
+},
+{
+  id:"oversall-tpu3137", collection:"oversall",
+  name:"Nardo Gray", type:"gloss", article:"TPU3137",
+  color:"Gray", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Nardo Gray."
+},
+{
+  id:"oversall-tpu3138", collection:"oversall",
+  name:"Tourmaline Gray", type:"gloss", article:"TPU3138",
+  color:"Gray", finish:"Глянец, с шиммером",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Tourmaline Gray."
+},
+{
+  id:"oversall-tpu3139", collection:"oversall",
+  name:"Combat Green", type:"gloss", article:"TPU3139",
+  color:"Green", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Combat Green."
+},
+{
+  id:"oversall-tpu3140", collection:"oversall",
+  name:"Viper Green", type:"gloss", article:"TPU3140",
+  color:"Green", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Viper Green."
+},
+{
+  id:"oversall-tpu3141", collection:"oversall",
+  name:"Lizard Green", type:"gloss", article:"TPU3141",
+  color:"Green", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Lizard Green."
+},
+{
+  id:"oversall-tpu3142", collection:"oversall",
+  name:"Hell Green", type:"gloss", article:"TPU3142",
+  color:"Green", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Hell Green."
+},
+{
+  id:"oversall-tpu3143", collection:"oversall",
+  name:"Battleship Gray", type:"gloss", article:"TPU3143",
+  color:"Gray", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Battleship Gray."
+},
+{
+  id:"oversall-tpu3144", collection:"oversall",
+  name:"Brigh Dark Gray", type:"gloss", article:"TPU3144",
+  color:"Gray", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Brigh Dark Gray."
+},
+{
+  id:"oversall-tpu3147", collection:"oversall",
+  name:"Nano Gray", type:"gloss", article:"TPU3147",
+  color:"Gray", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Nano Gray."
+},
+{
+  id:"oversall-tpu3149", collection:"oversall",
+  name:"Martin Racing Green", type:"gloss", article:"TPU3149",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Martin Racing Green."
+},
+{
+  id:"oversall-tpu3150", collection:"oversall",
+  name:"Hardlin Green", type:"gloss", article:"TPU3150",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Hardlin Green."
+},
+{
+  id:"oversall-tpu3151", collection:"oversall",
+  name:"Rainbow Emerald", type:"gloss", article:"TPU3151",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Rainbow Emerald."
+},
+{
+  id:"oversall-tpu3152", collection:"oversall",
+  name:"Shark Blue", type:"gloss", article:"TPU3152",
+  color:"Blue", finish:"Глянец, с шиммером",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Shark Blue."
+},
+{
+  id:"oversall-tpu3153", collection:"oversall",
+  name:"Royal Indigo", type:"gloss", article:"TPU3153",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Royal Indigo."
+},
+{
+  id:"oversall-tpu3154", collection:"oversall",
+  name:"Diamond Blue", type:"gloss", article:"TPU3154",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Diamond Blue."
+},
+{
+  id:"oversall-tpu3155", collection:"oversall",
+  name:"Silver Fox Gray", type:"gloss", article:"TPU3155",
+  color:"Silver", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Silver Fox Gray."
+},
+{
+  id:"oversall-tpu3156", collection:"oversall",
+  name:"Racing Green", type:"gloss", article:"TPU3156",
+  color:"Green", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Racing Green."
+},
+{
+  id:"oversall-tpu3157", collection:"oversall",
+  name:"Cold Crystal Light Blue", type:"gloss", article:"TPU3157",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Cold Crystal Light Blue."
+},
+{
+  id:"oversall-tpu3158", collection:"oversall",
+  name:"Brilliant Magenta", type:"gloss", article:"TPU3158",
+  color:"Red", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Brilliant Magenta."
+},
+{
+  id:"oversall-tpu3159", collection:"oversall",
+  name:"Parrot Green", type:"gloss", article:"TPU3159",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Parrot Green."
+},
+{
+  id:"oversall-tpu3160", collection:"oversall",
+  name:"Colorful Ice Blue", type:"gloss", article:"TPU3160",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Colorful Ice Blue."
+},
+{
+  id:"oversall-tpu3161", collection:"oversall",
+  name:"Paint RS Pearl Grape Purple", type:"gloss", article:"TPU3161",
+  color:"Purple", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Paint RS Pearl Grape Purple."
+},
+{
+  id:"oversall-tpu3162", collection:"oversall",
+  name:"Crystal Sapphire Blue", type:"gloss", article:"TPU3162",
+  color:"Blue", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Crystal Sapphire Blue."
+},
+{
+  id:"oversall-tpu3163", collection:"oversall",
+  name:"Shadow Blue", type:"gloss", article:"TPU3163",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Shadow Blue."
+},
+{
+  id:"oversall-tpu3164", collection:"oversall",
+  name:"Paint Passion Pink", type:"gloss", article:"TPU3164",
+  color:"Pink", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Paint Passion Pink."
+},
+{
+  id:"oversall-tpu3165", collection:"oversall",
+  name:"Paint Burgundy Red", type:"gloss", article:"TPU3165",
+  color:"Red", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Paint Burgundy Red."
+},
+{
+  id:"oversall-tpu3166", collection:"oversall",
+  name:"Glass Blue", type:"gloss", article:"TPU3166",
+  color:"Blue", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Glass Blue."
+},
+{
+  id:"oversall-tpu3168", collection:"oversall",
+  name:"Ultra Violet", type:"gloss", article:"TPU3168",
+  color:"Purple", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Ultra Violet."
+},
+{
+  id:"oversall-tpu3170", collection:"oversall",
+  name:"Crystal Olive Green", type:"gloss", article:"TPU3170",
+  color:"Green", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Crystal Olive Green."
+},
+{
+  id:"oversall-tpu3171", collection:"oversall",
+  name:"Mokami", type:"gloss", article:"TPU3171",
+  color:"Gold", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Mokami."
+},
+{
+  id:"oversall-tpu3173", collection:"oversall",
+  name:"Yanwei Purple", type:"gloss", article:"TPU3173",
+  color:"Purple", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Yanwei Purple."
+},
+{
+  id:"oversall-tpu3174", collection:"oversall",
+  name:"Blazing Flames Orange", type:"gloss", article:"TPU3174",
+  color:"Orange", finish:"Глянец",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Blazing Flames Orange."
+},
+{
+  id:"oversall-tpu4001", collection:"oversall",
+  name:"Liquid Metallic Mousse White", type:"gloss", article:"TPU4001",
+  color:"White", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Mousse White."
+},
+{
+  id:"oversall-tpu4002", collection:"oversall",
+  name:"Liquid Metallic Coffee", type:"gloss", article:"TPU4002",
+  color:"Brown", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Coffee."
+},
+{
+  id:"oversall-tpu4003", collection:"oversall",
+  name:"Liquid Metallic Shell Pink", type:"gloss", article:"TPU4003",
+  color:"Pink", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Shell Pink."
+},
+{
+  id:"oversall-tpu4004", collection:"oversall",
+  name:"Liquid Metallic Jedi Pink", type:"gloss", article:"TPU4004",
+  color:"Purple", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Jedi Pink."
+},
+{
+  id:"oversall-tpu4005", collection:"oversall",
+  name:"Liquid Metallic Logan Berry", type:"gloss", article:"TPU4005",
+  color:"Purple", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Logan Berry."
+},
+{
+  id:"oversall-tpu4006", collection:"oversall",
+  name:"Liquid Metallic Cherry Red", type:"gloss", article:"TPU4006",
+  color:"Red", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Cherry Red."
+},
+{
+  id:"oversall-tpu4007", collection:"oversall",
+  name:"Liquid Metallic Purple", type:"gloss", article:"TPU4007",
+  color:"Purple", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Purple."
+},
+{
+  id:"oversall-tpu4008", collection:"oversall",
+  name:"Liquid Metallic Cangling Green", type:"gloss", article:"TPU4008",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Cangling Green."
+},
+{
+  id:"oversall-tpu4009", collection:"oversall",
+  name:"Liquid Metallic Grace Green", type:"gloss", article:"TPU4009",
+  color:"Green", finish:"Глянец, Металлик",
+  thickness:"", roll:"1,52 × 15 м", material:"Полиуретан TPU",
+  line:"", image:"", description:"OVERSALL Liquid Metallic Grace Green."
+},
   // ------------------------------------------
 // 2.2.4. CARLAS
 // ------------------------------------------
