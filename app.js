@@ -5131,7 +5131,7 @@ const lineBadges = productLines.map(line =>
   const finishBadge = finishGroup
     ? `<span class="finish-label">${finishName}</span>`
     : "";
-  if (p.collection === "spectroll" && p.variants?.length) {
+  if (p.variants?.length) {
     const firstVariant = p.variants[0];
 
     return `<article class="product-card" data-id="${p.id}">
