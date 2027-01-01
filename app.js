@@ -699,6 +699,171 @@ const spectrollProducts = [
       }
     ]
   },
+  
+,
+{
+  id: "spectroll-hrs-05",
+  collection: "spectroll",
+  name: "Spectroll HRS 05 CHARCOAL",
+  type: "tinting",
+  spectrollType: "tinting",
+  materialGroup: "metallized",
+  finishGroup: "tinting",
+  colorGroup: "charcoal",
+  width: "1.52",
+  vlt: 6,
+  material: "Металлизированная плёнка",
+  color: "Charcoal",
+  finish: "Тонировочная",
+  thickness: "",
+  roll: "1,52 × 30 м",
+  image: "",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 6%. Гарантия 5 лет.",
+  variants: [
+    {
+      format: "roll",
+      label: "Рулон 1,52 × 30 м",
+      article: "с0468",
+      price: 0
+    }
+  ]
+},
+{
+  id: "spectroll-hrs-15",
+  collection: "spectroll",
+  name: "Spectroll HRS 15 CHARCOAL",
+  type: "tinting",
+  spectrollType: "tinting",
+  materialGroup: "metallized",
+  finishGroup: "tinting",
+  colorGroup: "charcoal",
+  width: "1.52",
+  vlt: 12,
+  material: "Металлизированная плёнка",
+  color: "Charcoal",
+  finish: "Тонировочная",
+  thickness: "",
+  roll: "1,52 × 30 м",
+  image: "",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 12%. Гарантия 5 лет.",
+  variants: [
+    {
+      format: "roll",
+      label: "Рулон 1,52 × 30 м",
+      article: "с0469",
+      price: 0
+    }
+  ]
+},
+{
+  id: "spectroll-hrs-20",
+  collection: "spectroll",
+  name: "Spectroll HRS 20 CHARCOAL",
+  type: "tinting",
+  spectrollType: "tinting",
+  materialGroup: "metallized",
+  finishGroup: "tinting",
+  colorGroup: "charcoal",
+  width: "1.52",
+  vlt: 21,
+  material: "Металлизированная плёнка",
+  color: "Charcoal",
+  finish: "Тонировочная",
+  thickness: "",
+  roll: "1,52 × 30 м",
+  image: "",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 21%. Гарантия 5 лет.",
+  variants: [
+    {
+      format: "roll",
+      label: "Рулон 1,52 × 30 м",
+      article: "с0470",
+      price: 0
+    }
+  ]
+},
+{
+  id: "spectroll-hrs-35",
+  collection: "spectroll",
+  name: "Spectroll HRS 35 CHARCOAL",
+  type: "tinting",
+  spectrollType: "tinting",
+  materialGroup: "metallized",
+  finishGroup: "tinting",
+  colorGroup: "charcoal",
+  width: "1.52",
+  vlt: 36,
+  material: "Металлизированная плёнка",
+  color: "Charcoal",
+  finish: "Тонировочная",
+  thickness: "",
+  roll: "1,52 × 30 м",
+  image: "",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 36%. Гарантия 5 лет.",
+  variants: [
+    {
+      format: "roll",
+      label: "Рулон 1,52 × 30 м",
+      article: "с0471",
+      price: 0
+    }
+  ]
+},
+{
+  id: "spectroll-hrs-50",
+  collection: "spectroll",
+  name: "Spectroll HRS 50 CHARCOAL",
+  type: "tinting",
+  spectrollType: "tinting",
+  materialGroup: "metallized",
+  finishGroup: "tinting",
+  colorGroup: "charcoal",
+  width: "1.52",
+  vlt: 51,
+  material: "Металлизированная плёнка",
+  color: "Charcoal",
+  finish: "Тонировочная",
+  thickness: "",
+  roll: "1,52 × 30 м",
+  image: "",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 51%. Гарантия 5 лет.",
+  variants: [
+    {
+      format: "roll",
+      label: "Рулон 1,52 × 30 м",
+      article: "с0472",
+      price: 0
+    }
+  ]
+},
+{
+  id: "spectroll-hrs-70",
+  collection: "spectroll",
+  name: "Spectroll HRS 70 CHARCOAL",
+  type: "tinting",
+  spectrollType: "tinting",
+  materialGroup: "metallized",
+  finishGroup: "tinting",
+  colorGroup: "charcoal",
+  width: "1.52",
+  vlt: 70,
+  material: "Металлизированная плёнка",
+  color: "Charcoal",
+  finish: "Тонировочная",
+  thickness: "",
+  roll: "1,52 × 30 м",
+  image: "",
+  description: "Металлизированная тонировочная плёнка Spectroll HRS с угольным оттенком. Светопропускание 70%. Гарантия 5 лет.",
+  variants: [
+    {
+      format: "roll",
+      label: "Рулон 1,52 × 30 м",
+      article: "с0473",
+      price: 0
+    }
+  ]
+}
+
 ];
 const products = [
   {
