@@ -887,6 +887,39 @@ const spectrollProducts = [
       price: 16000
     }
   ]
+},
+{
+  id: "spectroll-windshield",
+  collection: "spectroll",
+  name: "Spectroll WINDSHIELD",
+  type: "windshield",
+  spectrollType: "windshield",
+  materialGroup: "pet",
+  finishGroup: "windshield",
+  colorGroup: "transparent",
+  width: "1.22",
+  vlt: "",
+  material: "Многослойная защитная плёнка",
+  color: "Прозрачный",
+  finish: "Защита лобового стекла",
+  thickness: "120 микрон",
+  roll: "1,22 × 30 м",
+  image: "",
+  description: "Многослойная защитная плёнка Spectroll для лобового стекла. Гидрофобная поверхность, UVR 99%, защита от сколов, песка и царапин.",
+  variants: [
+    {
+      format: "cut",
+      label: "Отрез",
+      article: "",
+      price: 0
+    },
+    {
+      format: "roll",
+      label: "Рулон 1,22 × 30 м",
+      article: "",
+      price: 0
+    }
+  ]
 }
 ];
 const products = [
