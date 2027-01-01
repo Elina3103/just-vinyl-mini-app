@@ -926,3 +926,81 @@ body {
   border-color: #e4c17e;
   background: linear-gradient(180deg, #f0d49d, #d1a85d);
 }
+/* Горизонтальная прокрутка фильтров */
+
+.filter-scroll-wrap {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.line-filter-row,
+.color-filter-row {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 8px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 4px 34px 8px;
+}
+
+.line-filter-row::-webkit-scrollbar,
+.color-filter-row::-webkit-scrollbar {
+  display: none;
+}
+
+.line-filter-row > *,
+.color-filter-row > * {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.filter-scroll-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 30px;
+  height: 38px;
+  border: 1px solid rgba(201, 168, 104, 0.45);
+  border-radius: 9px;
+  background: rgba(25, 25, 25, 0.94);
+  color: #d7b56d;
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.filter-scroll-arrow.left {
+  left: 0;
+}
+
+.filter-scroll-arrow.right {
+  right: 0;
+}
+
+.filter-scroll-arrow:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.line-filter,
+.color-filter {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.line-filter {
+  min-width: max-content;
+}
+
+.color-filter small {
+  white-space: nowrap;
+}
