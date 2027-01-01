@@ -5692,6 +5692,23 @@ if(lineFilterRow){
     });
   });
 }
+
+// Фильтры линеек OVERSALL
+const oversallLineFilterRow = document.querySelector("#oversallLineFilterRow");
+
+if(oversallLineFilterRow){
+  oversallLineFilterRow.querySelectorAll(".oversall-line-filter").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      activeLine = btn.dataset.line;
+
+      oversallLineFilterRow.querySelectorAll(".oversall-line-filter").forEach(b=>{
+        b.classList.toggle("active", b === btn);
+      });
+
+      renderProducts();
+    });
+  });
+}
 searchInput.addEventListener("input",()=>{
   const q=searchInput.value.toLowerCase().trim();renderCategories(q);
   if(q){
