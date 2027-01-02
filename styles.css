@@ -1027,3 +1027,21 @@ touch-action: manipulation;
 #oversallLineFilterSection[hidden] {
   display: none !important;
 }
+/* FINAL HEADER LOGO SIZE */
+
+.topbar {
+  height: 90px !important;
+}
+
+.brand-mark {
+  width: 170px !important;
+  height: 90px !important;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 170px !important;
+  height: 86px !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
